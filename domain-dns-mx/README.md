@@ -7,8 +7,8 @@ Each domain's mail exchangers from its MX records, with their priorities, one re
 | ID | `domain_dns_mx_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 341,065,556 entries, 2.41 GB as CSV, on 2026-11-22 |
-| This sample | 100 rows from the 2026-11-22 build |
+| Full database | 347,967,210 entries, 2.40 GB as CSV, on 2026-11-29 |
+| This sample | 100 rows from the 2026-11-29 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Domain+DNS+Database+evaluation&products=Domain+DNS+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=domain-dns-mx) |
 | Docs | [docs.internetdata.io/database/domain-dns/domain-dns-mx](https://docs.internetdata.io/database/domain-dns/domain-dns-mx?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=domain-dns-mx) |
 
@@ -34,7 +34,7 @@ A `host` of `.` is a null MX (RFC 7505): the domain publishes that it accepts no
 | `name` | `string` | The domain or host name, lowercase, internationalized names in punycode (xn--). | `0---------------------------------------...` |
 | `priority` | `integer` | The MX preference: mail goes to the lowest first. | `10` |
 | `host` | `string` | The mail exchanger's host name, following any CNAME on the name. A single . is a null MX: the domain accepts no mail. | `mail.domainit.com` |
-| `last_seen` | `date` | The most recent day this record was observed. | `2026-10-29` |
+| `last_seen` | `date` | The most recent day this record was observed. | `2026-11-23` |
 
 ## The full database
 

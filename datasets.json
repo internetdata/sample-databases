@@ -355,7 +355,7 @@
             "docs": "https://docs.internetdata.io/database/dcproxy-ip/dcproxy-ip-1d",
             "page": "https://internetdata.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-11-30",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-1d/dcproxy_ip_1d_v1.sample.csv",
@@ -364,10 +364,10 @@
                 }
             },
             "database": {
-                "entries": 714798,
+                "entries": 726712,
                 "size": {
-                    "csvgz": 2054127,
-                    "mmdb": 703288
+                    "csvgz": 2083733,
+                    "mmdb": 724736
                 }
             },
             "columns": {
@@ -394,7 +394,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -420,7 +420,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -443,7 +443,7 @@
             "docs": "https://docs.internetdata.io/database/dcproxy-ip/dcproxy-ip-7d",
             "page": "https://internetdata.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-11-30",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-7d/dcproxy_ip_7d_v1.sample.csv",
@@ -452,10 +452,10 @@
                 }
             },
             "database": {
-                "entries": 844183,
+                "entries": 822632,
                 "size": {
-                    "csvgz": 2840409,
-                    "mmdb": 2653070
+                    "csvgz": 2769445,
+                    "mmdb": 2642288
                 }
             },
             "columns": {
@@ -482,7 +482,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -508,7 +508,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -531,7 +531,7 @@
             "docs": "https://docs.internetdata.io/database/dcproxy-ip/dcproxy-ip-14d",
             "page": "https://internetdata.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-11-30",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-14d/dcproxy_ip_14d_v1.sample.csv",
@@ -540,10 +540,10 @@
                 }
             },
             "database": {
-                "entries": 915081,
+                "entries": 935807,
                 "size": {
-                    "csvgz": 3378647,
-                    "mmdb": 4314942
+                    "csvgz": 3470171,
+                    "mmdb": 4511499
                 }
             },
             "columns": {
@@ -570,7 +570,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -596,7 +596,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -619,7 +619,7 @@
             "docs": "https://docs.internetdata.io/database/dcproxy-ip/dcproxy-ip-30d",
             "page": "https://internetdata.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-11-30",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-30d/dcproxy_ip_30d_v1.sample.csv",
@@ -628,10 +628,10 @@
                 }
             },
             "database": {
-                "entries": 1148649,
+                "entries": 1130272,
                 "size": {
-                    "csvgz": 5210213,
-                    "mmdb": 8449414
+                    "csvgz": 4897145,
+                    "mmdb": 7889714
                 }
             },
             "columns": {
@@ -658,7 +658,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -684,7 +684,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -707,7 +707,7 @@
             "docs": "https://docs.internetdata.io/database/dcproxy-ip/dcproxy-ip-60d",
             "page": "https://internetdata.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-11-30",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-60d/dcproxy_ip_60d_v1.sample.csv",
@@ -716,10 +716,10 @@
                 }
             },
             "database": {
-                "entries": 1345003,
+                "entries": 1343048,
                 "size": {
-                    "csvgz": 7085950,
-                    "mmdb": 15928379
+                    "csvgz": 6982346,
+                    "mmdb": 15981056
                 }
             },
             "columns": {
@@ -746,7 +746,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -772,7 +772,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -795,7 +795,7 @@
             "docs": "https://docs.internetdata.io/database/dcproxy-ip/dcproxy-ip-90d",
             "page": "https://internetdata.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-11-30",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-90d/dcproxy_ip_90d_v1.sample.csv",
@@ -804,10 +804,10 @@
                 }
             },
             "database": {
-                "entries": 1460185,
+                "entries": 1478544,
                 "size": {
-                    "csvgz": 8152153,
-                    "mmdb": 21169209
+                    "csvgz": 8231144,
+                    "mmdb": 21645965
                 }
             },
             "columns": {
@@ -834,7 +834,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -860,7 +860,7 @@
                     },
                     {
                         "name": "hits_days_pct",
-                        "type": "float"
+                        "type": "integer"
                     },
                     {
                         "name": "providers_num",
@@ -4141,7 +4141,7 @@
             "docs": "https://docs.internetdata.io/database/domain-dns/domain-dns-a",
             "page": "https://internetdata.io/databases/domain-dns",
             "sample": {
-                "cut": "2026-11-22",
+                "cut": "2026-11-29",
                 "rows": 100,
                 "files": {
                     "csv": "domain-dns-a/domain_dns_a_v1.sample.csv",
@@ -4149,9 +4149,9 @@
                 }
             },
             "database": {
-                "entries": 616716442,
+                "entries": 630886311,
                 "size": {
-                    "csvgz": 4827027195
+                    "csvgz": 4827027726
                 }
             },
             "columns": {
@@ -4184,7 +4184,7 @@
             "docs": "https://docs.internetdata.io/database/domain-dns/domain-dns-aaaa",
             "page": "https://internetdata.io/databases/domain-dns#domain-dns-aaaa",
             "sample": {
-                "cut": "2026-11-22",
+                "cut": "2026-11-29",
                 "rows": 100,
                 "files": {
                     "csv": "domain-dns-aaaa/domain_dns_aaaa_v1.sample.csv",
@@ -4192,9 +4192,9 @@
                 }
             },
             "database": {
-                "entries": 177204044,
+                "entries": 183044886,
                 "size": {
-                    "csvgz": 1805300954
+                    "csvgz": 1824107719
                 }
             },
             "columns": {
@@ -4227,7 +4227,7 @@
             "docs": "https://docs.internetdata.io/database/domain-dns/domain-dns-mx",
             "page": "https://internetdata.io/databases/domain-dns#domain-dns-mx",
             "sample": {
-                "cut": "2026-11-22",
+                "cut": "2026-11-29",
                 "rows": 100,
                 "files": {
                     "csv": "domain-dns-mx/domain_dns_mx_v1.sample.csv",
@@ -4235,9 +4235,9 @@
                 }
             },
             "database": {
-                "entries": 341065556,
+                "entries": 347967210,
                 "size": {
-                    "csvgz": 2584027317
+                    "csvgz": 2581454670
                 }
             },
             "columns": {
@@ -4274,7 +4274,7 @@
             "docs": "https://docs.internetdata.io/database/domain-dns/domain-dns-ns",
             "page": "https://internetdata.io/databases/domain-dns#domain-dns-ns",
             "sample": {
-                "cut": "2026-11-22",
+                "cut": "2026-11-29",
                 "rows": 100,
                 "files": {
                     "csv": "domain-dns-ns/domain_dns_ns_v1.sample.csv",
@@ -4282,9 +4282,9 @@
                 }
             },
             "database": {
-                "entries": 875832276,
+                "entries": 889099307,
                 "size": {
-                    "csvgz": 5675004190
+                    "csvgz": 5764502370
                 }
             },
             "columns": {
@@ -4317,7 +4317,7 @@
             "docs": "https://docs.internetdata.io/database/domain-dns/domain-dns-cname",
             "page": "https://internetdata.io/databases/domain-dns#domain-dns-cname",
             "sample": {
-                "cut": "2026-11-22",
+                "cut": "2026-11-29",
                 "rows": 100,
                 "files": {
                     "csv": "domain-dns-cname/domain_dns_cname_v1.sample.csv",
@@ -4325,9 +4325,9 @@
                 }
             },
             "database": {
-                "entries": 155262722,
+                "entries": 158722387,
                 "size": {
-                    "csvgz": 1560814598
+                    "csvgz": 1565897631
                 }
             },
             "columns": {
@@ -4360,7 +4360,7 @@
             "docs": "https://docs.internetdata.io/database/ip-hosted-domains",
             "page": "https://internetdata.io/databases/ip-hosted-domains",
             "sample": {
-                "cut": "2026-11-22",
+                "cut": "2026-11-29",
                 "rows": 100,
                 "files": {
                     "csv": "ip-hosted-domains/ip_hosted_domains_v1.sample.csv",
@@ -4368,9 +4368,9 @@
                 }
             },
             "database": {
-                "entries": 44000089,
+                "entries": 45598405,
                 "size": {
-                    "csvgz": 2102555578
+                    "csvgz": 2162477290
                 }
             },
             "columns": {
@@ -4403,7 +4403,7 @@
             "docs": "https://docs.internetdata.io/database/range-hosted-domains",
             "page": "https://internetdata.io/databases/range-hosted-domains",
             "sample": {
-                "cut": "2026-11-22",
+                "cut": "2026-11-29",
                 "rows": 100,
                 "files": {
                     "csv": "range-hosted-domains/range_hosted_domains_v1.sample.csv",
@@ -4411,9 +4411,9 @@
                 }
             },
             "database": {
-                "entries": 393179,
+                "entries": 395321,
                 "size": {
-                    "csvgz": 205034537
+                    "csvgz": 207500322
                 }
             },
             "columns": {
@@ -4450,7 +4450,7 @@
             "docs": "https://docs.internetdata.io/database/asn-hosted-domains",
             "page": "https://internetdata.io/databases/asn-hosted-domains",
             "sample": {
-                "cut": "2026-11-22",
+                "cut": "2026-11-29",
                 "rows": 100,
                 "files": {
                     "csv": "asn-hosted-domains/asn_hosted_domains_v1.sample.csv",
@@ -4458,9 +4458,9 @@
                 }
             },
             "database": {
-                "entries": 52990,
+                "entries": 53143,
                 "size": {
-                    "csvgz": 38626332
+                    "csvgz": 39071015
                 }
             },
             "columns": {
