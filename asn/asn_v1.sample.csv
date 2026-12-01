@@ -1,101 +1,101 @@
 asn,name,country,registry,allocated,domain,type,num_ips,num_prefixes4,num_prefixes6,rpki_valid,rpki_invalid,rpki_not_found
 1,"Level 3 Parent, LLC",US,arin,2001-09-20,level3.com,isp,6912,129,0,0,0,129
-1263,National Aeronautics and Space Administration,US,arin,1991-06-27,nasa.gov,government,0,0,0,0,0,0
-2588,"SIA ""BITE Latvija""",LV,ripe,1993-06-18,bite.lv,isp,68864,215,1,213,0,3
-3936,"NTT America, Inc.",US,arin,2001-01-31,ntt.net,isp,0,0,0,0,0,0
-5198,United States Department of Defense (DoD),US,arin,1995-05-09,mail.mil,government,0,0,0,0,0,0
-6526,King Communications,US,arin,1996-06-05,kingcomm.com,business,0,0,0,0,0,0
-7852,California Internet Services,US,arin,1997-01-27,pgtelecom.net,isp,0,0,0,0,0,0
-9392,APT MOBILE SATCOM LIMITED,CN,apnic,1998-08-27,apsatcom.com,isp,0,0,0,0,0,0
-10658,Kollektive lucid ephemeric kaptive syndrome socitey,US,arin,1997-10-17,apk.net,business,0,0,0,0,0,0
-11938,NCRYPTD LLC,US,arin,2023-01-25,ncryptd.co.za,hosting,0,0,1,0,0,1
-13568,Evertec,PR,arin,1999-07-02,evertecinc.com,business,0,0,0,0,0,0
-14850,"PACE, the suburban bus division of the Region Transportation Authority",US,arin,2010-03-25,pacebus.com,government,1280,2,0,0,0,2
-16470,WingNET Internet Services,US,arin,2000-05-01,wingnet.net,isp,256,1,0,0,0,1
-17753,DATA INGENIOUS GLOBAL LIMITED,IN,apnic,2001-05-15,datainfosys.net,business,6400,25,2,2,0,25
-19031,"CU*Answers, Inc.",US,arin,2000-11-10,cuanswers.com,business,3584,11,0,1,0,10
-20312,Fundación Centro Nacional de Innovación Tecnológica (CENIT),VE,lacnic,2001-04-20,cnti.gob.ve,government,294656,6,0,6,0,0
-21948,Avago Technologies U.S. Inc.,US,arin,2001-07-17,broadcom.com,business,0,0,0,0,0,0
-23230,Broadnet Teleservices LLC,US,arin,2011-12-08,broadnet.us,isp,2048,9,0,0,0,9
-24520,PT. Cyber Network Indonesia,ID,apnic,2006-01-12,cni.net.id,isp,0,0,0,0,0,0
-26117,Union Power,US,arin,2014-03-18,union-power.com,business,256,1,0,1,0,0
-27386,PSEG Long Island LLC,US,arin,2024-12-11,pseg.com,business,1024,4,0,0,0,4
-28852,"Aeris Communications, INC.",US,ripe,2012-02-23,aeris.net,business,2304,9,7,7,0,9
-30405,Capital Area Intermediate Unit,US,arin,2003-10-01,caiu.org,government,1536,7,4,0,0,11
-32014,Steadfast,US,arin,2004-02-10,,hosting,0,0,0,0,0,0
-33301,OpenMobile Inc.,CA,arin,2024-07-31,openmobile.ca,isp,0,0,0,0,0,0
-34868,2342 Verwaltungs GmbH,DE,ripe,2005-04-20,anycast.io,hosting,0,0,0,0,0,0
-36356,Charter Communications LLC,US,arin,2017-07-25,charter.com,isp,0,0,0,0,0,0
-37927,"Nomura Researth Institute, Ltd.",JP,apnic,2006-01-30,nri.co.jp,business,0,0,0,0,0,0
-39346,SIL-MIRO COM SRL,RO,ripe,2006-02-06,tfiber.ro,isp,256,1,0,1,0,0
-40722,California Institute of the Arts,US,arin,2011-04-15,calarts.edu,education,1024,4,0,0,0,4
-42205,Optiwella Kft.,HU,ripe,2007-01-12,optiwella.com,business,0,0,0,0,0,0
-43741,SETI WEBA LTD,RU,ripe,2012-05-07,weba.ru,isp,512,1,0,1,0,0
-45189,SYSTEM 3 NET TECHNOLOGIES PVT. LTD.,IN,apnic,2008-04-22,system3.net,business,1024,4,0,4,0,0
-46579,"ORION GROUP HOLDINGS, INC.",US,arin,2023-08-28,,business,0,0,0,0,0,0
-47933,Verifone (U.K.) Limited,GB,ripe,2008-09-18,verifone.com,business,0,0,0,0,0,0
-49356,SamaraEnergo PJSC,RU,ripe,2016-02-10,samaraenergo.ru,business,256,1,0,0,0,1
-50751,CHKS LLC,UA,ripe,2010-03-19,chuguev.net,isp,3328,7,0,5,0,2
-52126,DIGDEO SAS,FR,ripe,2020-11-06,digdeo.fr,hosting,8704,7,3,10,0,0
-53592,Kepos Capital LP,US,arin,2010-07-01,keposcapital.com,business,256,1,0,0,0,1
-54874,Red Lily Internet,CA,arin,2020-09-24,redlily.org,isp,256,1,1,2,0,0
-56292,"Beijing Sanxin Times Technology Co., Ltd.",CN,apnic,2011-05-19,ciii.com.cn,business,0,0,0,0,0,0
-57695,"Misaka Network, Inc.",US,ripe,2017-06-20,misaka.io,hosting,1280,11,27,3,0,35
-59104,Soka University,JP,apnic,2013-09-09,soka.ac.jp,education,65536,3,0,0,0,3
-60531,NACA PROJECT S.R.L.,RO,ripe,2013-07-01,nuamchefazi.ro,business,256,1,1,0,0,2
-61993,Bluefin Payment Systems Austria GmbH,AT,ripe,2014-04-01,tecs.at,business,768,3,0,0,0,3
-63303,TouchTone Communications,US,arin,2014-11-14,touchtone.net,isp,1024,4,0,4,0,0
-131282,ELEMENT FLEET SERVICES AUSTRALIA PTY LTD,AU,apnic,2016-07-06,customfleet.com.au,business,256,1,0,1,0,0
-132528,DIGICEL (AUS) PTY LTD,AU,apnic,2016-08-26,digicelgroup.com,isp,1024,1,0,1,0,0
-133795,"The Constant Company, LLC",JP,apnic,2014-11-18,vultr.com,hosting,0,0,0,0,0,0
-135044,Bihunkot Internet Private limited,NP,apnic,2025-04-04,bihunkotinternet.com.np,isp,256,1,0,1,0,0
-136301,Jetway Networks Private Limited,IN,apnic,2017-02-16,jetwaynetworks.in,isp,0,0,0,0,0,0
-137564,KUDOSHUB TECHNOLOGIES PRIVATE LIMITED,IN,apnic,2018-04-11,kudoshub.com,business,1280,2,0,2,0,0
-138817,Indonesia Network Information Center,ID,apnic,2019-02-21,idnic.net,business,0,0,0,0,0,0
-140078,MYDCHUB,BD,apnic,2020-02-03,mydchub.com,hosting,0,0,0,0,0,0
-141338,Infodex Solutions Pvt. Ltd.,IN,apnic,2020-10-09,infodexsolutions.com,business,512,2,0,2,0,0
-142587,Yardi Systems Pty Ltd,AU,apnic,2021-07-21,yardi.com,business,0,0,0,0,0,0
-143828,,CN,apnic,2021-05-07,,business,0,0,1,1,0,0
-145066,,CN,apnic,2021-05-07,,business,0,0,1,1,0,0
-146304,,CN,apnic,2021-05-07,,business,0,0,1,1,0,0
-147545,"Central University of Bihar, Patna",IN,apnic,2021-10-19,,education,0,0,0,0,0,0
-148783,"Seth Gordhandas Sunderdas Medical College, Mumbai",IN,apnic,2021-10-19,,education,0,0,0,0,0,0
-150031,SHREE SAI BROADBAND SERVICES PRIVATE LIMITED,IN,apnic,2022-07-05,,isp,0,0,0,0,0,0
-151281,"Xingyin Information Technology (Shanghai) Co., Ltd",CN,apnic,2023-05-08,xiaohongshu.com,business,0,0,0,0,0,0
-152531,Doctor Plus,IN,apnic,2024-02-16,doctorplusindia.co.in,business,0,0,0,0,0,0
-153788,Hong Kong LianShan Technology Limited,HK,apnic,2025-04-15,xhintech.com,business,768,2,1,3,0,0
-155034,Reverential Consultant Llp,IN,apnic,2026-10-19,,business,0,0,0,0,0,0
-197969,"Federal State Unitary Enterprise ""Morsviazsputnik""",RU,ripe,2011-07-26,marsat.ru,isp,2048,1,0,0,0,1
-199273,Anass Aayad trading as BlastVPS Services,BE,ripe,2026-04-09,blastvps.com,hosting,0,0,0,0,0,0
-200571,Forinvest Yazilim Ve Teknoloji Hizmetleri Anonim Sirketi,TR,ripe,2015-06-03,foreks.com,business,512,2,0,2,0,0
-201866,Alblasserdam Yachtbuilding B.V.,NL,ripe,2014-06-20,oceanco.nl,business,1024,1,0,1,0,0
-203166,Virtu Secure Webservices B.V.,NL,ripe,2016-03-17,,hosting,0,0,0,0,0,0
-204449,infra fuerth dienstleistung gmbh,DE,ripe,2022-06-23,infra-fuerth.de,isp,0,0,0,0,0,0
-205739,Allness IT Ltd,GB,ripe,2017-06-14,allness.it,isp,1024,4,1,5,0,0
-207043,DEDIK SERVICES LIMITED,GB,ripe,2025-06-12,dedik.io,hosting,12288,48,2,49,0,1
-208393,Dedcloud Network Ltd,GB,ripe,2019-08-12,dedcloud.com,hosting,256,1,0,1,0,0
-209706,M&A GOODS LLC,US,ripe,2025-05-06,magoods.org,hosting,256,1,0,1,0,0
-211018,Administration Communale Luxemberg,LU,ripe,2021-07-20,vdl.lu,government,256,1,1,2,0,0
-212346,Value IT SAS,FR,ripe,2020-11-17,value-info.fr,business,0,0,0,0,0,0
-213723,Transfer Networks Sweden AB,SE,ripe,2024-12-11,transfer.se,business,512,1,0,0,0,1
-215168,Akos Miklos,HU,ripe,2024-04-04,furit.systems,education,256,1,9,10,0,0
-218078,Hyeokjun Yang,KR,ripe,2026-11-13,notyet.com,business,0,0,1,1,0,0
-219339,Konrad Moson trading as OpenHades Cloud Services,PL,ripe,2026-06-26,openhades.com,hosting,256,1,1,2,0,0
-263459,Interlink Comunicacao Virtual LTDA ME,BR,lacnic,2013-12-16,interlinkvirtual.com.br,isp,2048,9,1,0,0,10
-264932,STAYNET SERVIÇOS DE INTERNET LTDA,BR,lacnic,2016-04-15,staynet.com.br,isp,1024,2,1,3,0,0
-266379,T GOMES CORREIA - ME,BR,lacnic,2016-11-23,abilitype.net.br,isp,1024,3,7,0,0,10
-267808,Empresa de Servicios de TV por Cable SA,AR,lacnic,2019-03-26,,isp,1024,5,0,5,0,0
-269227,P. R. DOS SANTOS SERVICOS DE COM MULT SCM,BR,lacnic,2019-08-14,,isp,1024,5,3,0,0,8
-270577,NET TOP,BR,lacnic,2020-03-30,nettop.com.br,isp,1024,4,2,6,0,0
-271973,MESTRE CORDERO ALBERTO JORGE (INTELINET ARGENTINA),AR,lacnic,2021-09-06,intelinet.com.ar,isp,256,1,1,2,0,0
-273385,VLM MACAUBAS LTDA,BR,lacnic,2023-11-14,vlmtelecom.com.br,business,0,0,1,0,0,1
-274705,PUMANET TELECOM LTDA,BR,lacnic,2024-11-27,,isp,0,0,0,0,0,0
-328344,STE Techplus SARL,CD,afrinic,2018-07-27,techplusys.com,isp,1536,6,0,5,0,1
-329713,Malakana Enterprises Proprietary Limited,BW,afrinic,2026-03-13,malakana.co.bw,isp,256,1,0,0,0,1
-394344,"NetActuate, Inc",US,arin,2015-08-14,netactuate.com,hosting,1280,5,2,3,0,4
-395623,"dough, Inc.",US,arin,2016-10-25,tastytrade.com,business,0,0,0,0,0,0
-396904,QualiSpace Inc,US,arin,2018-06-12,qualispace.com,hosting,2048,8,0,8,0,0
-398159,"RICE BELT TELEPHONE CO., INC.",US,arin,2019-11-13,smithville.com,isp,1024,1,0,1,0,0
-399424,Releasepoint,US,arin,2021-03-09,releasepoint.com,business,256,1,0,0,0,1
-400706,Heart of Iowa Communications Cooperative,US,arin,2022-05-04,heartofiowa.coop,isp,11776,18,7,0,0,25
-402012,Arkansas State University,US,arin,2025-09-23,,education,0,0,0,0,0,0
+1264,"Headquarters, USAISC",US,arin,1991-06-27,army.mil,government,0,0,0,0,0,0
+2590,Suntar Sp. z o.o.,PL,ripe,2015-11-24,suntar.pl,isp,3840,7,0,7,0,0
+3939,"NTT America, Inc.",US,arin,2001-01-31,ntt.net,isp,32,1,0,1,0,0
+5202,United States Department of Defense (DoD),US,arin,1995-05-09,mail.mil,government,0,0,0,0,0,0
+6531,Burlington USD #244,US,arin,2009-10-12,coffeycountyks.org,government,256,1,0,1,0,0
+7858,"Executive Telecard, S.A.",US,arin,1997-01-28,eglobe.com,isp,0,0,0,0,0,0
+9401,National Library of China,CN,apnic,1998-09-15,,government,0,2,0,0,2,0
+10667,"Fidelity National Information Services, Inc.",US,arin,1997-10-21,,business,0,0,0,0,0,0
+11948,"Development Group, Inc",US,arin,2011-07-19,development-group.net,isp,512,2,0,0,0,2
+13582,"Cowan Systems, LLC",US,arin,2018-11-01,cowansystems.com,business,256,1,0,0,0,1
+14863,Corban University,US,arin,2007-08-27,corban.edu,education,0,0,0,0,0,0
+16485,The Canadian Bar Association,CA,arin,2005-06-20,nitro.ca,business,0,0,0,0,0,0
+17771,Southern Online Bio Technologies Ltd,IN,apnic,2001-06-01,sol.net.in,isp,8192,32,33,65,0,0
+19048,"PEERLESS PRODUCTS, INC.",US,arin,2020-01-14,peerlessproducts.com,business,256,1,0,1,0,0
+20331,Onity Group Inc.,US,arin,2001-04-24,ocwen.com,business,256,1,0,0,0,1
+21967,HINES INTERESTS,US,arin,2001-07-19,hines.com,business,0,0,0,0,0,0
+23249,Avectra,US,arin,2002-02-14,abila.com,business,768,2,0,0,0,2
+24541,HostAway Pty Ltd,AU,apnic,2006-01-16,hostaway.net.au,hosting,7168,7,1,7,0,1
+26139,"ECR Internet Services, Inc.",US,arin,2011-02-09,ecr.net,isp,0,0,0,0,0,0
+27409,"Rockbridge Global Village, Inc.",US,arin,2003-02-27,rockbridge.net,isp,2048,1,0,0,0,1
+28891,CJSC City Telecom,RU,ripe,2003-03-27,cittel.ru,isp,3328,3,0,0,0,3
+30431,"Prefixx, Inc.",US,arin,2022-12-22,prefixx.net,isp,0,0,0,0,0,0
+32040,Trenton Telephone Company,US,arin,2012-01-18,tvn.net,isp,11520,26,0,0,0,26
+33327,DigitalSpeed Communications,US,arin,2004-11-23,digitalspeed.com,isp,12544,10,1,1,0,10
+34902,TAURON Dystrybucja S.A.,PL,ripe,2005-04-26,tauron.pl,business,256,1,0,0,0,1
+36385,Google LLC,US,arin,2005-12-19,google.com,hosting,256,1,0,1,0,0
+37958,"Beijing Blue I.T Technologies Co.,Ltd.",CN,apnic,2006-03-08,chinacache.com,hosting,0,0,0,0,0,0
+39384,"Dream Fusion - IT Services, Lda",PT,ripe,2018-01-15,webtuga.pt,hosting,3072,10,3,13,0,0
+40755,"ProTek Communications, LLC",US,arin,2021-07-20,protekweb.com,isp,12800,11,0,11,0,0
+42241,Mairena del Aljarafe city council,ES,ripe,2007-01-22,,government,2048,1,0,1,0,0
+43781,CORPORACIA HLEBNITSA LLC,RU,ripe,2007-09-27,2t.ru,business,256,1,0,0,0,1
+45235,GEOCITY NETWORK SOLUTIONS PVT LTD,IN,apnic,2008-06-19,geocity.co.in,isp,11264,11,2,13,0,0
+46616,Westinghouse Electric Company LLC,US,arin,2008-10-28,westinghouse.com,business,5120,9,1,10,0,0
+47976,Joint-Stock Company MARITIME BANK,RU,ripe,2008-09-23,maritimebank.com,business,256,1,0,0,0,1
+49400,PageMaster Ltd,RU,ripe,2009-06-03,pagehost.ru,hosting,768,3,0,0,0,3
+50795,Datis Arian Gheshm Software Company PJSC,IR,ripe,2015-01-07,dotin.ir,business,1280,5,0,5,0,0
+52172,Zagrebacki holding d.o.o.,HR,ripe,2011-01-19,zgh.hr,government,256,1,0,0,0,1
+53636,Xerio,US,arin,2010-10-08,xerio.com,hosting,768,3,0,3,0,0
+54918,"Infor (US), Inc",US,arin,2013-01-23,gtnexus.com,business,256,1,0,0,0,1
+56349,IP-Net s.r.o.,SK,ripe,2011-02-09,ip-net.eu,isp,2048,3,3,6,0,0
+57744,Security Monitoring Centre B.V.,NL,ripe,2012-01-30,smc-monitoring.com,business,256,1,0,0,0,1
+59152,Indonesia Network Information Center,ID,apnic,2013-09-09,idnic.net,business,0,0,0,0,0,0
+60589,Liquid Systems Sp. z o.o.,PL,ripe,2013-06-19,l-s.pl,isp,3328,4,0,0,0,4
+62047,Stowarzyszenie e-Poludnie,PL,ripe,2018-01-18,epix.net.pl,isp,2048,1,1,2,0,0
+63354,Saint Louis Zoo,US,arin,2014-12-16,stlzoo.org,business,256,1,0,0,0,1
+131335,Ordos UniCloud Technology Company Limited,CN,apnic,2011-06-24,,hosting,0,0,0,0,0,0
+132586,NODE1 Internet,AU,apnic,2013-01-22,node1.com.au,isp,0,0,0,0,0,0
+133854,X-press Technologies Limited.,BD,apnic,2014-11-21,xpress.ltd,isp,5120,20,1,21,0,0
+135106,CareTel Pty Ltd,AU,apnic,2016-02-17,caretel.com.au,business,256,1,1,1,0,1
+136361,Click4net Internet Services P Ltd,IN,apnic,2017-02-16,click4net.in,isp,1024,1,0,1,0,0
+137621,Servercake Webhosting India Pvt Ltd,IN,apnic,2018-04-12,servercake.in,hosting,0,0,0,0,0,0
+138876,CV. Saranaindo,ID,apnic,2019-02-21,saranaindo.com,hosting,512,3,0,3,0,0
+140139,ECON TELECOMMUNICATIONS PRIVATE LIMITED,IN,apnic,2020-02-14,econinternet.com,isp,1280,7,1,8,0,0
+141404,MAK BROADBAND,BD,apnic,2020-11-05,makbroadband.net,isp,512,1,0,1,0,0
+142652,,CN,apnic,2021-04-29,,business,0,0,1,1,0,0
+143891,,CN,apnic,2021-05-07,,business,0,0,1,1,0,0
+145130,,CN,apnic,2021-05-07,,business,0,0,1,1,0,0
+146369,,CN,apnic,2021-05-07,,business,0,0,1,1,0,0
+147611,"Veer Kunwar Singh University, Arrah",IN,apnic,2021-10-19,,education,0,0,0,0,0,0
+148850,"State Academy of Training, Imphal",IN,apnic,2021-10-19,,education,0,0,0,0,0,0
+150099,SPEED HEX TELE COMMUNICATIONS PVT LTD,IN,apnic,2022-07-05,speedhex.co.in,isp,512,2,1,3,0,0
+151353,Daffodil Online Ltd.,BD,apnic,2023-05-24,daffodilnet.com,isp,0,0,0,0,0,0
+152603,ResetData Pty Ltd,AU,apnic,2024-03-01,resetdata.com.au,hosting,0,0,0,0,0,0
+153861,NMB Bank Ltd.,NP,apnic,2025-05-06,nmb.com.np,business,512,3,0,3,0,0
+155109,CNIX Limited,HK,apnic,2026-11-15,cnix.com.cn,isp,0,0,0,0,0,0
+198031,Trustica s.r.o.,CZ,ripe,2011-09-08,trustica.net,hosting,1024,1,1,2,0,0
+199337,A-Systems Sp. z o.o.,PL,ripe,2026-04-09,1-ix.eu,isp,0,0,0,0,0,0
+200638,JH-Computers GmbH,DE,ripe,2022-12-09,jh-computers.de,hosting,512,2,1,3,0,0
+201935,Skylogic Mediterraneo s.r.l,IT,ripe,2014-05-27,eutelsat.com,isp,4608,5,0,4,0,1
+203238,Viken Fiber AS,NO,ripe,2016-03-02,altibox.no,isp,1024,1,0,0,0,1
+204521,Geus Gruppen AB,SE,ripe,2018-02-23,geusgruppen.se,business,512,2,0,1,0,1
+205815,SIX Group Services AG,CH,ripe,2017-05-26,six-group.com,business,256,1,0,1,0,0
+207117,ICU Solutions B.V.,NL,ripe,2022-04-10,icu-solutions.nl,business,0,0,0,0,0,0
+208473,Furrera For Telecommunication & Internet Services Co. Private Shareholding Company,PS,ripe,2019-07-29,furrera.ps,isp,512,2,0,0,0,2
+209788,LLC Cifrovie Seti Urala,RU,ripe,2018-12-03,convex.ru,isp,3072,11,0,10,1,0
+211104,BATI EGE BILISIM VE ILETISIM HIZMETLERI SANAYI VE TICARET LTD.STI.,TR,ripe,2021-06-28,eplanet.com.tr,isp,256,1,0,1,0,0
+212433,NICTECH I.K.E.,GR,ripe,2025-07-03,nictech.gr,isp,512,2,0,2,0,0
+213817,Provizo IP BV,NL,ripe,2024-11-22,provizoip.nl,business,256,1,0,1,0,0
+215267,Efekan Rasit Zeybek,TR,ripe,2024-03-21,nethiz.com,hosting,0,0,0,0,0,0
+218095,Akdeniznet Telekomunikasyon Limited Sirketi,TR,ripe,2026-11-12,akdeniznet.com.tr,isp,0,0,0,0,0,0
+219359,Edge Core FZE,AE,ripe,2026-06-24,edge-core.net,hosting,3840,15,1,16,0,0
+263483,DIRECT LAN TELECOMUNICAÇÕES SOROCABA LTDA,BR,lacnic,2013-12-19,directlan.com.br,isp,1792,6,1,7,0,0
+264957,Coopercitrus Cooperativa de Produtores Rurais,BR,lacnic,2016-05-09,coopercitrus.com.br,business,1024,4,1,0,0,5
+266405,fernanda cittadella alves -me,BR,lacnic,2016-12-06,cittadella.com.br,isp,1024,3,1,0,0,4
+267832,VELONET SAS,CO,lacnic,2019-04-16,velonet.co,isp,1792,10,1,11,0,0
+269255,JACINTO SILVEIRA COSTA ME,BR,lacnic,2019-08-21,conexaojknet.com.br,isp,1024,3,7,10,0,0
+270603,R R DE FRANCA SOUSA,BR,lacnic,2020-04-07,portalrrinformatica.com.br,isp,1024,3,2,0,0,5
+272000,CR SIG SMART INVESTMENTS GROUP SOCIEDAD ANONIMA,CR,lacnic,2021-10-22,ticofiber.cr,isp,0,0,0,0,0,0
+273416,NOVA BANDA LARGA TELECOMUNICAÇÃO LTDA,BR,lacnic,2023-12-21,novabandalarga.com.br,isp,512,1,1,2,0,0
+274734,LNS - Linux and Network Solutions LTDA,BR,lacnic,2025-01-03,lns.com.br,hosting,512,2,3,5,0,0
+328353,Methodist University College Ghana,GH,afrinic,2018-08-17,mucg.edu.gh,education,512,1,0,0,0,1
+329725,Transaction Junction (Pty) Ltd,ZA,afrinic,2026-04-10,switch.tj,business,0,0,0,0,0,0
+394350,"Cognius, LLC",US,arin,2015-08-18,smartertravel.com,business,0,0,0,0,0,0
+395630,Legacy Community Health Services,US,arin,2016-10-28,legacycommunityhealth.org,business,256,1,0,0,0,1
+396912,Community Mental Health Authority of Clinton-Eaton-Ingham Counties,US,arin,2018-06-13,ceicmh.org,government,256,1,1,0,0,2
+398168,Grand Island Regional Medical Center,US,arin,2019-11-14,giregional.org,business,256,1,0,0,0,1
+399435,Lipan Telephone Company,US,arin,2021-03-11,lipan.net,isp,1280,4,0,4,0,0
+400718,Fort Wayne Community Schools,US,arin,2022-05-06,fwcs.k12.in.us,education,8192,1,0,1,0,0
+402024,Bluenet Communication,PR,arin,2025-09-25,,isp,0,0,0,0,0,0
