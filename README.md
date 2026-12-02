@@ -82,9 +82,11 @@
 | [Domain DNS MX](domain-dns-mx/) | Each domain's mail exchangers from its MX records, with their priorities, one record per row. | CSV | Weekly |
 | [Domain DNS NS](domain-dns-ns/) | The nameservers each domain is delegated to, one per row. | CSV | Weekly |
 | [Domain DNS CNAME](domain-dns-cname/) | Every CNAME record seen on a domain or host name, with the name it points to, one per row. | CSV | Weekly |
-| [IP Hosted Domains](ip-hosted-domains/) | Every IP address registered domains resolve to, with how many there are and up to 1,000 of them, the most popular first, one address per row. | CSV | Weekly |
-| [Range Hosted Domains](range-hosted-domains/) | Every announced IP range registered domains resolve to, with its AS, how many domains there are and up to 1,000 of them, the most popular first, one range per row. | CSV | Weekly |
-| [ASN Hosted Domains](asn-hosted-domains/) | Every AS whose addresses registered domains resolve to, with how many domains there are and up to 1,000 of them, the most popular first, one AS per row. | CSV | Weekly |
+| [Reverse IP](reverse-ip/) | Every IP address registered domains resolve to, with how many there are and up to 1,000 of them, the most popular first, one address per row. | CSV | Weekly |
+| [Reverse IP Range](reverse-ip-range/) | Every announced IP range registered domains resolve to, with its AS, how many domains there are and up to 1,000 of them, the most popular first, one range per row. | CSV | Weekly |
+| [Reverse ASN](reverse-asn/) | Every AS whose addresses registered domains resolve to, with how many domains there are and up to 1,000 of them, the most popular first, one AS per row. | CSV | Weekly |
+| [Reverse NS](reverse-ns/) | Every nameserver registered domains name in their own NS records, with how many domains there are and up to 1,000 of them, the most popular first, one nameserver per row. | CSV | Weekly |
+| [Reverse MX](reverse-mx/) | Every mail server registered domains name in their own MX records, with how many domains there are and up to 1,000 of them, the most popular first, one mail server per row. | CSV | Weekly |
 | [Disposable Domain](disposable-domain/) | Every domain whose email addresses are disposable, rated high, medium or low, with the first and last day we saw it in use and the providers behind it, one domain per row. | CSV | Daily |
 
 ## Reading a sample

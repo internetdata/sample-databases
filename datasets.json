@@ -1615,7 +1615,7 @@
             "docs": "https://docs.internetdata.io/database/ip-company",
             "page": "https://internetdata.io/databases/ip-company",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "ip-company/ip_company_v1.sample.csv",
@@ -1624,10 +1624,10 @@
                 }
             },
             "database": {
-                "entries": 10862521,
+                "entries": 10837138,
                 "size": {
-                    "csvgz": 173487577,
-                    "mmdb": 321638279
+                    "csvgz": 173447275,
+                    "mmdb": 320468167
                 }
             },
             "columns": {
@@ -1722,7 +1722,7 @@
             "docs": "https://docs.internetdata.io/database/domain-ip-ranges/domain-ip-ranges",
             "page": "https://internetdata.io/databases/domain-ip-ranges",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "domain-ip-ranges/domain_ip_ranges_v1.sample.csv",
@@ -1730,9 +1730,9 @@
                 }
             },
             "database": {
-                "entries": 9057836,
+                "entries": 9084802,
                 "size": {
-                    "csvgz": 62968308
+                    "csvgz": 63519205
                 }
             },
             "columns": {
@@ -1769,7 +1769,7 @@
             "docs": "https://docs.internetdata.io/database/domain-ip-ranges/domain-ip-ranges-alias",
             "page": "https://internetdata.io/databases/domain-ip-ranges#domain-ip-ranges-alias",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "domain-ip-ranges-alias/domain_ip_ranges_alias_v1.sample.csv",
@@ -1777,9 +1777,9 @@
                 }
             },
             "database": {
-                "entries": 396676,
+                "entries": 443135,
                 "size": {
-                    "csvgz": 2998296
+                    "csvgz": 3307799
                 }
             },
             "columns": {
@@ -1909,7 +1909,7 @@
             "docs": "https://docs.internetdata.io/database/ip-whois",
             "page": "https://internetdata.io/databases/ip-whois",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "ip-whois/ip_whois_v1.sample.csv",
@@ -1918,10 +1918,10 @@
                 }
             },
             "database": {
-                "entries": 12349449,
+                "entries": 12349286,
                 "size": {
-                    "csvgz": 505175402,
-                    "mmdb": 753283727
+                    "csvgz": 505343092,
+                    "mmdb": 753529435
                 }
             },
             "columns": {
@@ -2455,7 +2455,7 @@
             "docs": "https://docs.internetdata.io/database/asn/asn-extended",
             "page": "https://internetdata.io/databases/asn-extended",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "asn-extended/asn_extended_v1.sample.csv",
@@ -2463,9 +2463,9 @@
                 }
             },
             "database": {
-                "entries": 123821,
+                "entries": 123930,
                 "size": {
-                    "csvgz": 7617278
+                    "csvgz": 7647381
                 }
             },
             "columns": {
@@ -2790,7 +2790,7 @@
             "docs": "https://docs.internetdata.io/database/ip-abuse-contact",
             "page": "https://internetdata.io/databases/ip-abuse-contact",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "ip-abuse-contact/ip_abuse_contact_v1.sample.csv",
@@ -2799,10 +2799,10 @@
                 }
             },
             "database": {
-                "entries": 4226374,
+                "entries": 4224278,
                 "size": {
-                    "csvgz": 72247641,
-                    "mmdb": 249609426
+                    "csvgz": 72242329,
+                    "mmdb": 249508094
                 }
             },
             "columns": {
@@ -3676,7 +3676,7 @@
             "docs": "https://docs.internetdata.io/database/bgp-route",
             "page": "https://internetdata.io/databases/bgp-route",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "bgp-route/bgp_route_v1.sample.csv",
@@ -3684,9 +3684,9 @@
                 }
             },
             "database": {
-                "entries": 1452931,
+                "entries": 1456015,
                 "size": {
-                    "csvgz": 6262946
+                    "csvgz": 6286931
                 }
             },
             "columns": {
@@ -4106,7 +4106,7 @@
             "docs": "https://docs.internetdata.io/database/domain-list",
             "page": "https://internetdata.io/databases/domain-list",
             "sample": {
-                "cut": "2026-11-24",
+                "cut": "2026-12-01",
                 "rows": 100,
                 "files": {
                     "csv": "domain-list/domain_list_v1.sample.csv",
@@ -4114,9 +4114,9 @@
                 }
             },
             "database": {
-                "entries": 366923094,
+                "entries": 367762696,
                 "size": {
-                    "csvgz": 1496091109
+                    "csvgz": 1499136148
                 }
             },
             "columns": {
@@ -4348,23 +4348,23 @@
             }
         },
         {
-            "id": "ip_hosted_domains_v1",
-            "name": "IP Hosted Domains",
+            "id": "reverse_ip_v1",
+            "name": "Reverse IP",
             "summary": "Every IP address registered domains resolve to, with how many there are and up to 1,000 of them, the most popular first, one address per row.",
-            "folder": "ip-hosted-domains",
+            "folder": "reverse-ip",
             "formats": [
                 "csvgz"
             ],
             "open": false,
             "update_frequency": "weekly",
-            "docs": "https://docs.internetdata.io/database/ip-hosted-domains",
-            "page": "https://internetdata.io/databases/ip-hosted-domains",
+            "docs": "https://docs.internetdata.io/database/reverse-ip",
+            "page": "https://internetdata.io/databases/reverse-ip",
             "sample": {
-                "cut": "2026-11-29",
+                "cut": "2026-12-02",
                 "rows": 100,
                 "files": {
-                    "csv": "ip-hosted-domains/ip_hosted_domains_v1.sample.csv",
-                    "csvgz": "ip-hosted-domains/ip_hosted_domains_v1.sample.csv.gz"
+                    "csv": "reverse-ip/reverse_ip_v1.sample.csv",
+                    "csvgz": "reverse-ip/reverse_ip_v1.sample.csv.gz"
                 }
             },
             "database": {
@@ -4391,29 +4391,29 @@
             }
         },
         {
-            "id": "range_hosted_domains_v1",
-            "name": "Range Hosted Domains",
+            "id": "reverse_ip_range_v1",
+            "name": "Reverse IP Range",
             "summary": "Every announced IP range registered domains resolve to, with its AS, how many domains there are and up to 1,000 of them, the most popular first, one range per row.",
-            "folder": "range-hosted-domains",
+            "folder": "reverse-ip-range",
             "formats": [
                 "csvgz"
             ],
             "open": false,
             "update_frequency": "weekly",
-            "docs": "https://docs.internetdata.io/database/range-hosted-domains",
-            "page": "https://internetdata.io/databases/range-hosted-domains",
+            "docs": "https://docs.internetdata.io/database/reverse-ip-range",
+            "page": "https://internetdata.io/databases/reverse-ip-range",
             "sample": {
-                "cut": "2026-11-29",
+                "cut": "2026-12-02",
                 "rows": 100,
                 "files": {
-                    "csv": "range-hosted-domains/range_hosted_domains_v1.sample.csv",
-                    "csvgz": "range-hosted-domains/range_hosted_domains_v1.sample.csv.gz"
+                    "csv": "reverse-ip-range/reverse_ip_range_v1.sample.csv",
+                    "csvgz": "reverse-ip-range/reverse_ip_range_v1.sample.csv.gz"
                 }
             },
             "database": {
                 "entries": 395321,
                 "size": {
-                    "csvgz": 207500322
+                    "csvgz": 207498171
                 }
             },
             "columns": {
@@ -4438,23 +4438,23 @@
             }
         },
         {
-            "id": "asn_hosted_domains_v1",
-            "name": "ASN Hosted Domains",
+            "id": "reverse_asn_v1",
+            "name": "Reverse ASN",
             "summary": "Every AS whose addresses registered domains resolve to, with how many domains there are and up to 1,000 of them, the most popular first, one AS per row.",
-            "folder": "asn-hosted-domains",
+            "folder": "reverse-asn",
             "formats": [
                 "csvgz"
             ],
             "open": false,
             "update_frequency": "weekly",
-            "docs": "https://docs.internetdata.io/database/asn-hosted-domains",
-            "page": "https://internetdata.io/databases/asn-hosted-domains",
+            "docs": "https://docs.internetdata.io/database/reverse-asn",
+            "page": "https://internetdata.io/databases/reverse-asn",
             "sample": {
-                "cut": "2026-11-29",
+                "cut": "2026-12-02",
                 "rows": 100,
                 "files": {
-                    "csv": "asn-hosted-domains/asn_hosted_domains_v1.sample.csv",
-                    "csvgz": "asn-hosted-domains/asn_hosted_domains_v1.sample.csv.gz"
+                    "csv": "reverse-asn/reverse_asn_v1.sample.csv",
+                    "csvgz": "reverse-asn/reverse_asn_v1.sample.csv.gz"
                 }
             },
             "database": {
@@ -4468,6 +4468,92 @@
                     {
                         "name": "asn",
                         "type": "integer"
+                    },
+                    {
+                        "name": "total",
+                        "type": "integer"
+                    },
+                    {
+                        "name": "domains",
+                        "type": "string"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "reverse_ns_v1",
+            "name": "Reverse NS",
+            "summary": "Every nameserver registered domains name in their own NS records, with how many domains there are and up to 1,000 of them, the most popular first, one nameserver per row.",
+            "folder": "reverse-ns",
+            "formats": [
+                "csvgz"
+            ],
+            "open": false,
+            "update_frequency": "weekly",
+            "docs": "https://docs.internetdata.io/database/reverse-ns",
+            "page": "https://internetdata.io/databases/reverse-ns",
+            "sample": {
+                "cut": "2026-12-02",
+                "rows": 100,
+                "files": {
+                    "csv": "reverse-ns/reverse_ns_v1.sample.csv",
+                    "csvgz": "reverse-ns/reverse_ns_v1.sample.csv.gz"
+                }
+            },
+            "database": {
+                "entries": 3259577,
+                "size": {
+                    "csvgz": 423467358
+                }
+            },
+            "columns": {
+                "csvgz": [
+                    {
+                        "name": "nameserver",
+                        "type": "string"
+                    },
+                    {
+                        "name": "total",
+                        "type": "integer"
+                    },
+                    {
+                        "name": "domains",
+                        "type": "string"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "reverse_mx_v1",
+            "name": "Reverse MX",
+            "summary": "Every mail server registered domains name in their own MX records, with how many domains there are and up to 1,000 of them, the most popular first, one mail server per row.",
+            "folder": "reverse-mx",
+            "formats": [
+                "csvgz"
+            ],
+            "open": false,
+            "update_frequency": "weekly",
+            "docs": "https://docs.internetdata.io/database/reverse-mx",
+            "page": "https://internetdata.io/databases/reverse-mx",
+            "sample": {
+                "cut": "2026-12-02",
+                "rows": 100,
+                "files": {
+                    "csv": "reverse-mx/reverse_mx_v1.sample.csv",
+                    "csvgz": "reverse-mx/reverse_mx_v1.sample.csv.gz"
+                }
+            },
+            "database": {
+                "entries": 51247403,
+                "size": {
+                    "csvgz": 552192753
+                }
+            },
+            "columns": {
+                "csvgz": [
+                    {
+                        "name": "mail_server",
+                        "type": "string"
                     },
                     {
                         "name": "total",
