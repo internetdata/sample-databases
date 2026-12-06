@@ -7,8 +7,8 @@ Every host that returned an SMTP greeting on TCP port 587, with the greeting ban
 | ID | `smtp_ip_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 3,289,919 entries, 51.0 MB as CSV, on 2026-11-28 |
-| This sample | 100 rows from the 2026-11-28 build |
+| Full database | 3,305,332 entries, 51.2 MB as CSV, on 2026-12-05 |
+| This sample | 100 rows from the 2026-12-05 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=SMTP+IP+Database+evaluation&products=SMTP+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=smtp-ip) |
 | Docs | [docs.internetdata.io/database/smtp-ip](https://docs.internetdata.io/database/smtp-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=smtp-ip) |
 
@@ -31,7 +31,7 @@ Every host that returned an SMTP greeting on TCP port 587, with the greeting it 
 | `port` | `integer` | The TCP port scanned (587, SMTP submission). | `587` |
 | `banner` | `string` | The SMTP greeting (220 line) the host returned, with any line breaks collapsed to spaces. | `220 zakix.com ESMTP` |
 | `session_ok` | `boolean` | Always 1: every row is a host that returned a greeting. A port that was open but silent is not shipped. | `1` |
-| `first_seen` | `date` | The first day in the 90-day window the port was observed open. | `2026-09-01` |
+| `first_seen` | `date` | The first day in the 90-day window the port was observed open. | `2026-09-08` |
 | `last_seen` | `date` | The most recent day the port was observed open. | `2026-09-08` |
 
 ## The full database

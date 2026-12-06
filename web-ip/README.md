@@ -7,8 +7,8 @@ Every host that answered a TLS handshake or HTTP request on TCP port 443 or 80, 
 | ID | `web_ip_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 89,343,194 entries, 3.77 GB as CSV, on 2026-11-28 |
-| This sample | 100 rows from the 2026-11-28 build |
+| Full database | 92,374,846 entries, 3.96 GB as CSV, on 2026-12-05 |
+| This sample | 100 rows from the 2026-12-05 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Web+IP+Database+evaluation&products=Web+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=web-ip) |
 | Docs | [docs.internetdata.io/database/web-ip](https://docs.internetdata.io/database/web-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=web-ip) |
 
@@ -33,24 +33,24 @@ Every host that answered a TLS handshake or an HTTP request on TCP port 443 or 8
 | `session_ok` | `boolean` | 1 if an HTTP response was read; empty for a 443 host that completed TLS but sent no HTTP response. | `1` |
 | `status_code` | `integer` | The HTTP status code of the first response (redirects not followed). | `403` |
 | `server` | `string` | The HTTP Server response header. | `cloudflare` |
-| `location` | `string` | The redirect Location header of the first response, if any. | `https://3.78.127.32:443/` |
-| `title` | `string` | The HTML <title> of the response body, if any. | `301 Moved Permanently` |
-| `set_cookie_names` | `string` | Space-separated names of the cookies the response set (names only, never values). | `PHPSESSID` |
-| `cert_subject_cn` | `string` | The TLS leaf certificate subject common name. | `*.kompasiana.com` |
-| `cert_subject_o` | `string` | The TLS leaf certificate subject organization. | `Amazon.com Inc.` |
-| `cert_issuer_dn` | `string` | The TLS leaf certificate issuer distinguished name. | `C=US, O=Amazon, CN=Amazon RSA 2048 M01` |
-| `cert_sans` | `string` | Space-separated subject alternative names on the TLS leaf certificate. | `*.kompasiana.com kompasiana.com` |
-| `cert_not_before` | `date` | The TLS leaf certificate validity start date. | `2026-01-22` |
-| `cert_not_after` | `date` | The TLS leaf certificate validity end date. | `2027-02-20` |
-| `cert_fp_sha256` | `string` | The SHA256 fingerprint of the TLS leaf certificate. | `06aaf566ccfe92ed9cc72b9e93bef7cf18286c95...` |
+| `location` | `string` | The redirect Location header of the first response, if any. | `https://5.78.196.223/` |
+| `title` | `string` | The HTML <title> of the response body, if any. | `ERROR: The request could not be satisfie...` |
+| `set_cookie_names` | `string` | Space-separated names of the cookies the response set (names only, never values). | `AWSALB AWSALBCORS` |
+| `cert_subject_cn` | `string` | The TLS leaf certificate subject common name. | `kube-apiserver` |
+| `cert_subject_o` | `string` | The TLS leaf certificate subject organization. | `Arjo AB (publ)` |
+| `cert_issuer_dn` | `string` | The TLS leaf certificate issuer distinguished name. | `CN=kubernetes` |
+| `cert_sans` | `string` | Space-separated subject alternative names on the TLS leaf certificate. | `10.0.56.23 10.100.0.1 100.64.10.167 dbe7...` |
+| `cert_not_before` | `date` | The TLS leaf certificate validity start date. | `2026-11-22` |
+| `cert_not_after` | `date` | The TLS leaf certificate validity end date. | `2027-11-22` |
+| `cert_fp_sha256` | `string` | The SHA256 fingerprint of the TLS leaf certificate. | `1dd523396f89a9be78c357353eb554029e01ef82...` |
 | `cert_self_signed` | `boolean` | 1 if the TLS leaf certificate subject equals its issuer (self-signed). | `1` |
 | `cert_browser_trusted` | `boolean` | 1 if the TLS certificate chain validates to a browser-trusted root. | `1` |
-| `ja3s` | `string` | The JA3S fingerprint of the TLS ServerHello. | `5b6463dd350887aa64bc1c6419563ac9` |
-| `tls_version` | `string` | The negotiated TLS version (e.g. TLSv1.3). | `TLSv1.2` |
-| `tls_cipher` | `string` | The negotiated TLS cipher suite (e.g. TLS_AES_128_GCM_SHA256). | `TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256` |
+| `ja3s` | `string` | The JA3S fingerprint of the TLS ServerHello. | `475c9302dc42b2751db9edcac3b74891` |
+| `tls_version` | `string` | The negotiated TLS version (e.g. TLSv1.3). | `TLSv1.3` |
+| `tls_cipher` | `string` | The negotiated TLS cipher suite (e.g. TLS_AES_128_GCM_SHA256). | `TLS_CHACHA20_POLY1305_SHA256` |
 | `http_version` | `string` | The negotiated HTTP version (e.g. HTTP/2.0, HTTP/1.1); on 443 this reflects the ALPN outcome. | `HTTP/1.1` |
 | `first_seen` | `date` | The first day in the 90-day window the port was observed open. | `2026-09-06` |
-| `last_seen` | `date` | The most recent day the port was observed open. | `2026-11-22` |
+| `last_seen` | `date` | The most recent day the port was observed open. | `2026-11-30` |
 
 ## The full database
 

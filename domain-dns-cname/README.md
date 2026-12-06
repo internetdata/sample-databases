@@ -7,8 +7,8 @@ Every CNAME record seen on a domain or host name, with the name it points to, on
 | ID | `domain_dns_cname_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 158,722,387 entries, 1.46 GB as CSV, on 2026-11-29 |
-| This sample | 100 rows from the 2026-11-29 build |
+| Full database | 159,474,721 entries, 1.48 GB as CSV, on 2026-12-06 |
+| This sample | 100 rows from the 2026-12-06 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Domain+DNS+Database+evaluation&products=Domain+DNS+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=domain-dns-cname) |
 | Docs | [docs.internetdata.io/database/domain-dns/domain-dns-cname](https://docs.internetdata.io/database/domain-dns/domain-dns-cname?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=domain-dns-cname) |
 
