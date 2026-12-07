@@ -7,8 +7,8 @@ Each domain's IPv6 addresses from its AAAA records, with CNAMEs followed, one ad
 | ID | `domain_dns_aaaa_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 183,044,886 entries, 1.70 GB as CSV, on 2026-11-29 |
-| This sample | 100 rows from the 2026-11-29 build |
+| Full database | 185,616,213 entries, 1.74 GB as CSV, on 2026-12-06 |
+| This sample | 100 rows from the 2026-12-06 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Domain+DNS+Database+evaluation&products=Domain+DNS+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=domain-dns-aaaa) |
 | Docs | [docs.internetdata.io/database/domain-dns/domain-dns-aaaa](https://docs.internetdata.io/database/domain-dns/domain-dns-aaaa?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=domain-dns-aaaa) |
 
