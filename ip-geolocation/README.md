@@ -7,8 +7,8 @@ Every IP range mapped to continent, country, region and city, with the city's co
 | ID | `ip_geolocation_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 13,553,173 entries, 160 MB as CSV and 94.5 MB as MMDB, on 2026-12-01 |
-| This sample | 100 rows from the 2026-12-01 build |
+| Full database | 13,276,628 entries, 158 MB as CSV and 95.4 MB as MMDB, on 2026-12-08 |
+| This sample | 100 rows from the 2026-12-08 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=IP+Geolocation+Database+evaluation&products=IP+Geolocation+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-geolocation) |
 | Docs | [docs.internetdata.io/database/ip-geolocation](https://docs.internetdata.io/database/ip-geolocation?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-geolocation) |
 
@@ -52,7 +52,7 @@ The continent, the country, the timezone, the currency and the flag of every ran
 | `geoname_id` | `string` | GeoNames ID of the city. | `2174003` |
 | `accuracy_radius` | `integer` | Radius in km around the latitude and longitude that holds the true location with 67% confidence; 20000 for an anycast range, which answers from many places. | `20000` |
 | `last_changed` | `date` | Date the range's location (country, region, city or coordinates) last changed. The earliest date in the file means on or before that day. | `2026-10-13` |
-| `dma_code` | `string` | The city's US TV market (DMA, designated market area) as its 3-digit code: 501 is New York, 803 Los Angeles. Empty outside the US. | `649` |
+| `dma_code` | `string` | The city's US TV market (DMA, designated market area) as its 3-digit code: 501 is New York, 803 Los Angeles. Empty outside the US. | `716` |
 
 ### MMDB (`mmdb`)
 
@@ -73,7 +73,7 @@ Each record is looked up by IP address and holds:
 | `geoname_id` | `string` | GeoNames ID of the city. | `2174003` |
 | `accuracy_radius` | `integer` | Radius in km around the latitude and longitude that holds the true location with 67% confidence; 20000 for an anycast range, which answers from many places. | `20000` |
 | `last_changed` | `date` | Date the range's location (country, region, city or coordinates) last changed. The earliest date in the file means on or before that day. | `2026-10-13` |
-| `dma_code` | `string` | The city's US TV market (DMA, designated market area) as its 3-digit code: 501 is New York, 803 Los Angeles. Empty outside the US. | `649` |
+| `dma_code` | `string` | The city's US TV market (DMA, designated market area) as its 3-digit code: 501 is New York, 803 Los Angeles. Empty outside the US. | `716` |
 
 ## The full database
 

@@ -7,8 +7,8 @@ Satellite internet address space, with the operator, its orbit and market, the s
 | ID | `satellite_ip_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 4,442 entries, 40.4 KB as CSV and 94.9 KB as MMDB, on 2026-11-30 |
-| This sample | 100 rows from the 2026-11-30 build |
+| Full database | 4,458 entries, 40.5 KB as CSV and 95.2 KB as MMDB, on 2026-12-07 |
+| This sample | 100 rows from the 2026-12-07 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Satellite+IP+Database+evaluation&products=Satellite+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=satellite-ip) |
 | Docs | [docs.internetdata.io/database/satellite-ip/satellite-ip](https://docs.internetdata.io/database/satellite-ip/satellite-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=satellite-ip) |
 
