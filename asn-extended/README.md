@@ -7,8 +7,8 @@ ASN with each AS number's upstreams, peers and downstreams, its customer cone, i
 | ID | `asn_extended_v1` |
 | Formats | `csvgz` |
 | Update frequency | Daily |
-| Full database | 123,930 entries, 7.29 MB as CSV, on 2026-12-01 |
-| This sample | 100 rows from the 2026-12-01 build |
+| Full database | 124,008 entries, 7.33 MB as CSV, on 2026-12-08 |
+| This sample | 100 rows from the 2026-12-08 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=ASN+Extended+Database+evaluation&products=ASN+Extended+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=asn-extended) |
 | Docs | [docs.internetdata.io/database/asn/asn-extended](https://docs.internetdata.io/database/asn/asn-extended?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=asn-extended) |
 
@@ -49,18 +49,18 @@ An AS number seen in no AS path keeps its row, with no rank and zeros elsewhere.
 | `rpki_valid` | `integer` | Announcements an RPKI ROA authorizes. | `0` |
 | `rpki_invalid` | `integer` | Announcements RPKI ROAs contradict: a wrong origin, or more specific than allowed. | `0` |
 | `rpki_not_found` | `integer` | Announcements no RPKI ROA covers. | `129` |
-| `rank` | `integer` | The ASN's place among all ASNs in global routing by the size of its customer cone, 1 the largest. Empty for an ASN seen in no AS path. | `6945` |
+| `rank` | `integer` | The ASN's place among all ASNs in global routing by the size of its customer cone, 1 the largest. Empty for an ASN seen in no AS path. | `6935` |
 | `tier1` | `boolean` | 1 when the ASN is one of the transit-free networks at the top of the routing hierarchy, which get transit from no one and peer with each other (Tier 1), else empty. |  |
-| `transit_degree` | `integer` | Distinct neighbors the ASN carries routes between: ASNs seen on either side of it in an AS path. 0 for a network that carries no one's routes. | `4` |
+| `transit_degree` | `integer` | Distinct neighbors the ASN carries routes between: ASNs seen on either side of it in an AS path. 0 for a network that carries no one's routes. | `6` |
 | `customer_cone_asns` | `integer` | ASNs in the ASN's customer cone: itself, its customers, their customers and so on down. 0 for an ASN seen in no AS path. | `3` |
 | `customer_cone_ips` | `integer` | IPv4 addresses the ASNs of its customer cone originate. | `8448` |
 | `customer_cone_prefixes4` | `integer` | IPv4 prefixes the ASNs of its customer cone announce. | `138` |
 | `customer_cone_prefixes6` | `integer` | IPv6 prefixes the ASNs of its customer cone announce. | `7` |
 | `num_upstreams` | `integer` | Upstream providers: the networks the ASN gets transit from, which carry its routes to the rest of the internet. | `6` |
-| `num_peers` | `integer` | Peers: the networks the ASN exchanges its own and its customers' routes with. | `2` |
+| `num_peers` | `integer` | Peers: the networks the ASN exchanges its own and its customers' routes with. | `4` |
 | `num_downstreams` | `integer` | Downstream customers: the networks the ASN provides transit to. | `2` |
-| `upstreams` | `string` | ASNs of its upstream providers, pipe-separated in ascending order (e.g. "174\|3356"). Empty when it has none. | `7046\|29132\|262544\|263309\|264773\|396455` |
-| `peers` | `string` | ASNs of its peers, pipe-separated in ascending order. Empty when it has none. | `11537\|58689` |
+| `upstreams` | `string` | ASNs of its upstream providers, pipe-separated in ascending order (e.g. "174\|3356"). Empty when it has none. | `7046\|29132\|30619\|262544\|263309\|396455` |
+| `peers` | `string` | ASNs of its peers, pipe-separated in ascending order. Empty when it has none. | `11537\|37697\|58689\|264773` |
 | `downstreams` | `string` | ASNs of its downstream customers, pipe-separated in ascending order. Empty when it has none. | `54043\|154799` |
 | `num_siblings` | `integer` | Other ASNs the same organization holds, as its registry's records name it. | `39` |
 | `siblings` | `string` | Those ASNs, pipe-separated in ascending order. Empty when it has none. A sibling is in none of upstreams, peers and downstreams. | `189\|199\|200\|201\|202\|203\|279\|281\|560\|594\|...` |

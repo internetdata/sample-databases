@@ -7,8 +7,8 @@ The domains whose home page redirects to an organization's in Domain IP Ranges, 
 | ID | `domain_ip_ranges_alias_v1` |
 | Formats | `csvgz` |
 | Update frequency | Daily |
-| Full database | 443,135 entries, 3.15 MB as CSV, on 2026-12-01 |
-| This sample | 100 rows from the 2026-12-01 build |
+| Full database | 522,067 entries, 4.15 MB as CSV, on 2026-12-09 |
+| This sample | 100 rows from the 2026-12-09 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Domain+IP+Ranges+Database+evaluation&products=Domain+IP+Ranges+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=domain-ip-ranges-alias) |
 | Docs | [docs.internetdata.io/database/domain-ip-ranges/domain-ip-ranges-alias](https://docs.internetdata.io/database/domain-ip-ranges/domain-ip-ranges-alias?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=domain-ip-ranges-alias) |
 
@@ -29,8 +29,9 @@ A domain with ranges of its own can be here too, as a brand acquired by another 
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `domain` | `string` | A domain whose home page redirects to the home page of an organization's domain in Domain IP Ranges, as one of that organization's own domains. Lowercase, internationalized names in punycode (xn--). | `0-60pc.com` |
-| `redirects_to` | `string` | The organization's domain it redirects to: the domain to look up in Domain IP Ranges for its ranges. | `asktheitsource.com` |
+| `domain` | `string` | One of an organization's own domains: one whose home page redirects to the home page of an organization's domain in Domain IP Ranges, or another domain that organization's ranges are listed under there. Lowercase, internationalized names in punycode (xn--). | `0-60pc.com` |
+| `redirects_to` | `string` | The organization's domain it redirects to. Empty where the domain is listed only as one of the organization's domains in Domain IP Ranges. | `asktheitsource.com` |
+| `canonical` | `string` | The domain to look up in Domain IP Ranges for this domain's organization: the organization's main domain, the same for each of its domains that hold ranges there. Where the domain holds ranges of its own and no other main domain is known, the domain itself. A Domain IP Ranges domain this file does not list is its own. | `asktheitsource.com` |
 
 ## The full database
 

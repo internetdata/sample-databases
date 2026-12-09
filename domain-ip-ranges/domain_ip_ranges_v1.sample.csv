@@ -1,101 +1,101 @@
 range,domain,name,country
 199.242.132.0/24,0-1.com,"Zero & One Engineering, Inc.",US
-188.21.60.88/29,a1.net,A1 Telekom Austria AG,AT
-74.205.37.200/29,advoca.com,Advoca.com,CA
-182.72.143.160/27,airtel.in,Bharti Airtel Limited,IN
-66.161.135.0/27,altafiber.com,Altafiber,US
-12.151.79.248/29,apercen.com,APERCEN PARTNERS LLC,US
-124.34.229.128/29,arteria-net.com,ARTERIA Networks Corporation,JP
-148.253.177.188/30,aspirets.com,Aspire Technology Solutions Ltd,GB
-12.90.40.0/23,att.com,"AT&T Enterprises, LLC",US
-12.228.228.64/29,att.com,"AT&T Enterprises, LLC",US
-65.69.185.16/29,att.com,"AT&T Enterprises, LLC",US
-69.107.162.192/28,att.com,"AT&T Enterprises, LLC",US
-71.159.39.0/29,att.com,"AT&T Enterprises, LLC",US
-99.10.246.0/27,att.com,"AT&T Enterprises, LLC",US
-104.3.161.32/29,att.com,"AT&T Enterprises, LLC",US
-2001:1890:136f:8500::/56,att.com,"AT&T Enterprises, LLC",US
-2001:1890:18f4:5900::/56,att.com,"AT&T Enterprises, LLC",US
-89.147.191.224/31,awasr.com,Awaser Oman LLC,OM
-139.142.51.0/24,bell.ca,Bell Canada,CA
-149.126.109.64/26,boeing.com,Boeing Defence UK Ltd,GB
-2a00:2000:4602::/47,bt.net,British Telecom BTnet Management container,GB
-87.129.151.112/29,bund.de,Bundessozialgericht,DE
-82.210.36.94/31,celeste.fr,Celeste SAS,FR
-24.199.217.0/29,charter.com,Charter Communications Inc,US
-71.40.181.128/26,charter.com,Charter Communications Inc,US
-98.103.35.48/28,charter.com,Charter Communications Inc,US
-2600:6001:fddd::/48,charter.com,Charter Communications Inc,US
-116.228.65.68/30,chinatelecom.cn,CHINANET Shanghai province network,CN
-122.228.106.192/27,chinatelecom.com.cn,CHINANET Zhejiang province network,CN
-123.58.244.220/30,chinaunicom.cn,CHINA UNICOM CLOUD DATA COMPANY LIMITED,CN
-2a02:758:903::/48,citycom-austria.com,Citycom Telekommunikation GmbH,AT
-38.120.100.32/27,cogentco.com,"Cogent Communications, LLC",US
-50.78.46.8/29,comcast.com,"Comcast Cable Communications, LLC",US
-75.147.185.128/28,comcast.com,"Comcast Cable Communications, LLC",US
-202.150.137.96/27,comnet.net.id,PT. Comtronics Systems,ID
-2001:1890:181a:3700::/56,countrywide.com,COUNTRYWIDE HOME LOANS CPS-B,US
-115.242.215.182/32,dacl.co.in,DIAMINES AND CHEMICALS LIMITED,IN
-93.93.169.0/29,digicom.al,Digicom SHPK,AL
-216.70.167.176/28,e7studio.net,Playa Vista Jobs,US
-189.3.210.0/28,embratel.com.br,CLARO S.A.,BR
-217.149.148.128/28,equinix.com,EQUINIX (SPAIN) ENTERPRISES SLU,ES
-65.82.98.64/28,ezscaffold.com,EZ Scaffold Corp,US
-66.60.111.0/28,firstdigital.com,"FirstDigital Communications, LLC",US
-172.81.168.32/29,gablehousebowl.com,Gable House Bowl,US
-138.124.67.0/24,globconnex.com,GLOBAL CONNECTIVITY SOLUTIONS LLP,NL
-122.186.56.184/29,gtt.net,GTT EMEA LTD.,IN
-176.9.208.128/27,hetzner.com,Hetzner Online GmbH,DE
-2a01:4f8:222:388::/62,hetzner.com,Hetzner Online GmbH,DE
-118.143.58.137/32,hgc.com.hk,HGC Global Communications Limited,HK
-12.231.214.104/29,homedepot.com,HOME DEPOT,US
-2a0e:46c4:22ae::/47,ifog.ch,iFog GmbH,CH
-216.16.140.84/30,integratedcontrols.com,Integrated Controls Inc.,US
-82.167.135.208/28,itc.sa,Electronic Resources Company Ltd,SA
-62.134.76.112/28,karlstorz.com,karl storz gmbh co kg,DE
-46.145.107.36/30,kpn.com,KPN B.V.,NL
-203.241.120.0/22,kreonet.net,KISTI,KR
-2001:1890:13b0:f400::/56,level10gc.com,ACC-LEVEL 10 CONSTRUCTION,US
-12.108.240.96/29,lowes.com,"LOWES COMPANIES, INC.",US
-66.77.94.192/26,lumen.com,"CenturyLink Communications, LLC",US
-62.99.184.240/29,magenta.at,T-Mobile Austria GmbH,AT
-80.239.247.208/30,mckinsey.org,McKinsey and Company,SE
-90.80.235.249/32,milleis.fr,MILLEIS BANQUE,FR
-186.115.119.176/28,movistar.com.co,COLOMBIA TELECOMUNICACIONES S.A. ESP BIC,CO
-36.140.118.175/32,nbszyy.com.cn,宁波市中医院（浙江中医药大学附属宁波市中医院、宁波市中医药研究院）,CN
-216.169.149.0/24,nextlink.team,Nextlink Broadband,US
-194.219.172.48/29,nova.gr,Nova Telecommunications & Media Single Member S.A,GR
-62.177.218.128/27,odido.nl,Odido Netherlands B.V.,NL
-62.160.158.240/31,orange.com,Orange S.A.,FR
-2a02:1630:ca00:1fb::/64,ordituramillefanti.it,ORDITURA MILLEFANTI,IT
-212.250.93.184/30,ovivowater.com,Ovivo-uk,GB
-169.130.128.82/31,piedmontservicegroup.com,PIEDMONT SERVICE GROUP,US
-2001:4450:4c02:c2b:0:10::/92,pldt.com,Philippine Long Distance Telephone Co.,PH
-193.141.172.72/29,prolepha.nl,Prolepha Research,NL
-98.129.190.96/27,rackspace.com,Rackspace Hosting,US
-173.209.244.0/23,reply.com,"REPLY!, INC.",US
-87.190.249.104/29,roba.com,Roba Music Verlag GmbH,DE
-2600:6c3a:43e::/48,samsclub.com,SAMS CLUB,US
-90.102.58.10/32,sephora.fr,SEPHORA,FR
-46.228.5.224/29,ska.ru,"CJSC ""Hockey club SKA""",RU
-32.133.19.16/30,spectrotel.com,SPECTROTEL HOLDING COMPANY LL,US
-46.140.246.112/28,sunrise.ch,Sunrise GmbH,CH
-85.38.56.200/29,tanksinternational.it,TANKS INTERNATIONAL SRL,IT
-195.84.191.64/26,tele2.com,Tele2 Sverige AB,SE
-81.123.93.248/29,telecomitalia.it,Telecom Italia S.p.A.,IT
-195.31.129.40/29,telecomitalia.it,Telecom Italia S.p.A.,IT
-2804:7f3:2125:40::/58,telefonica.com.br,TELEFÔNICA BRASIL S.A,BR
-217.6.31.160/28,telekom.com,Deutsche Telekom AG,DE
-80.239.5.224/29,telia.no,Telia Norge AS,NO
-190.120.31.56/30,tigo.com,Navega.com El Salvador,SV
-100.43.211.244/30,tpx.com,TPx Communications,US
-2a02:1630:ce00:4162::/64,twt.it,UNIDATA S.p.A.,IT
-40.138.253.68/30,uniti.com,Windstream Communications LLC,US
-97.66.131.96/27,uniti.com,Windstream Communications LLC,US
-192.130.72.200/29,vaasan.fi,Vaasan Oy,FI
-65.215.50.0/27,verizon.com,Verizon Business,US
-208.250.11.252/30,verizon.com,Verizon Business,US
-62.176.102.164/30,vivacom.bg,Vivacom Bulgaria EAD,BG
-2001:41f0:a82::/48,vodafone.nl,Vodafone Libertel B.V.,NL
-177.126.112.140/30,webfoco.net.br,WEBFOCO TELECOMUNICACOES LTDA,BR
-45.118.192.0/21,www.nic.in,National Informatics Centre Services Incorporated,IN
+188.21.108.16/29,a1.net,A1 Telekom Austria AG,AT
+193.132.125.240/28,aecom.com,AECOM LIMITED,GB
+182.72.217.184/29,airtel.in,Bharti Airtel Limited,IN
+66.161.135.232/30,altafiber.com,Altafiber,US
+50.73.49.0/29,apcomputers.us,AP COMPUTERS,US
+124.34.168.64/28,arteria-net.com,ARTERIA Networks Corporation,JP
+159.242.95.104/32,aspirets.com,Aspire Technology Solutions Ltd,GB
+12.89.11.116/30,att.com,"AT&T Enterprises, LLC",US
+12.228.199.176/29,att.com,"AT&T Enterprises, LLC",US
+65.70.37.144/28,att.com,"AT&T Enterprises, LLC",US
+69.109.153.208/28,att.com,"AT&T Enterprises, LLC",US
+74.254.113.91/32,att.com,"AT&T Enterprises, LLC",US
+99.18.208.112/28,att.com,"AT&T Enterprises, LLC",US
+104.181.93.0/25,att.com,"AT&T Enterprises, LLC",US
+2001:1890:13e3:9e00::/56,att.com,"AT&T Enterprises, LLC",US
+2001:1890:1953:404::/62,att.com,"AT&T Enterprises, LLC",US
+190.181.35.128/27,axsbolivia.com,AXS Bolivia S. A.,BO
+198.164.244.0/22,bellaliant.ca,"Bell Aliant Regional Communications, Inc.",CA
+209.197.43.160/29,bonejointsurgeons.com,Bone and Joint Surgeons,US
+2a00:2381:2d33:400::/54,bt.net,British Telecom BTNET Management container,GB
+79.244.201.216/29,bv.com,Black & Veatch,DE
+95.35.37.248/29,cellcom.co.il,Cellcom Fixed Line Communication L.P,IL
+24.240.174.32/28,charter.com,Charter Communications LLC,US
+71.45.240.0/23,charter.com,"Charter Communications, Inc",US
+98.152.209.192/29,charter.com,Charter Communications Inc,US
+2600:6c2e:618::/48,charter.com,Charter Communications LLC,US
+180.168.103.48/28,chinatelecom.cn,CHINANET SHANGHAI PROVINCE NETWORK,CN
+183.65.13.9/32,chinatelecom.com.cn,CHINANET Chongqing Province Network,CN
+175.43.158.96/29,chinaunicom.cn,China Unicom Fujian Province Network,CN
+80.168.244.0/24,clara.net,Claranet Limited,GB
+66.28.223.0/24,cogentco.com,"Cogent Communications, LLC",US
+50.193.51.0/29,comcast.com,"Comcast Cable Communications, LLC",US
+96.87.165.0/25,comcast.com,"Comcast Cable Communications, LLC",US
+217.222.77.0/29,comune.aviano.pn.it,COMUNE DI AVIANO,IT
+68.112.41.192/26,cpgagency.com,CPG MO,US
+216.74.33.0/26,datacanopy.com,"Sidus Group, LLC",US
+64.50.58.0/25,dinomilano.com,Dino Di Milano Corp.,US
+62.26.192.248/30,ecotel.de,ecotel communication ag,DE
+200.247.118.80/28,embratel.com.br,CLARO S.A.,BR
+204.186.81.68/30,essabank.com,ESSA Bank & Trust,US
+123.51.200.216/29,fareastone.com.tw,"New Century InfoComm Tech. Co., Ltd.",TW
+2001:df2:c9c0::/48,flashnetid.com,PT Flashnet Inovasi Teknologi,ID
+209.97.33.64/26,gannett.com,GANNETT MEDIA TECHNOLOGIES INTERNATIONAL,US
+94.77.246.232/29,go.com.sa,Etihad GO Company For communications,SA
+212.221.59.248/29,gtt.net,GTT Communications Inc.,GB
+2a01:4f8:10a:240::/64,hetzner.com,Hetzner Online GmbH,DE
+2a01:4f8:241:4a48::/61,hetzner.com,Hetzner Online GmbH,DE
+88.116.100.68/30,himberg.gv.at,Marktgemeinde Himberg,AT
+181.13.23.48/28,hospitalprivado.com.ar,HOSPITAL PRIVADO CENTRO MEDICODE CORDOBA S.A.,AR
+211.120.227.176/30,ii-okinawa.ad.jp,"OTNet CO.,Inc",JP
+213.206.205.0/27,interconnect.net,InterConnect Services BV,NL
+217.218.213.168/29,ito.gov.ir,Iran Information Technology Company PJSC,IR
+216.70.142.184/29,kd70.com,KD70 LLC,US
+62.207.68.40/29,kpn.com,KPN B.V.,NL
+121.154.176.0/21,kt.com,Korea Telecom,KR
+2a02:f90:300::/40,lew.de,LEW TelNet GmbH,DE
+76.74.105.160/28,lspowergrid.com,LS Power Grid New York Corporation,US
+67.129.223.0/24,lumen.com,"CenturyLink Communications, LLC",US
+85.125.211.176/29,magenta.at,T-Mobile Austria GmbH,AT
+168.101.136.0/22,mecon.ar,Ministery Of Economy,AR
+82.188.226.88/29,minitoolscoating.com,MINI TOOLS COATING SRL,IT
+190.253.85.120/29,movistar.com.co,COLOMBIA TELECOMUNICACIONES S.A. ESP BIC,CO
+203.174.156.96/29,nearmap.com,NEARMAP PTY LTD,AU
+12.34.184.64/29,nhcgrp.com,NEW HORIZON COMMUNICATIONS CO,US
+186.224.221.192/30,novvacore.com,JR & JS ENGENHARIA E COMÉRCIO LTDA,BR
+62.177.194.192/29,odido.nl,Odido Netherlands B.V.,NL
+8.243.124.40/30,orange.com,ORANGE BUSINESS SERVICES U.S. INC,PE
+208.245.195.128/26,ore-cal.com,Ore-Cal Corporation,US
+192.95.60.16/29,ovhcloud.com,"OVH Hosting, Inc.",CA
+131.153.30.80/29,phoenixnap.com,PhoenixNAP,US
+124.107.160.184/29,pldt.com,Philippine Long Distance Telephone Co.,PH
+207.79.150.0/24,prodigy.com,Global Securities Information Inc.,US
+89.234.23.128/27,rackspace.com,Rackspace Ltd.,GB
+195.198.48.152/30,remondis.se,Remondis Sweden AB,SE
+88.52.249.48/28,rivieradelconero.biz,RIVIERA DEL CONERO SRL,IT
+129.77.0.0/16,salesforce.com,"Salesforce, Inc.",US
+70.61.35.104/29,selectmedical.com,SELECT MEDICAL,US
+203.126.145.160/29,singnet.com.sg,SingNet Pte Ltd,SG
+12.172.60.224/29,southwest.com,SOUTHWEST AIRLINES CO,US
+41.218.48.0/22,sudatel.sd,Sudatel (Sudan Telecom Co. Ltd),SD
+170.64.0.248/29,ta-petro.com,Travel Centers of America,US
+66.142.69.200/29,tefinc.com,Tef-Job Corps,US
+80.207.32.0/24,telecomitalia.it,Telecom Italia S.p.A.,IT
+94.95.4.48/28,telecomitalia.it,Telecom Italia S.p.A.,IT
+2804:7f2:11c3:4000::/50,telefonica.com.br,TELEFÔNICA BRASIL S.A,BR
+195.243.12.176/29,telekom.com,Deutsche Telekom AG,DE
+194.251.115.45/32,telia.fi,Telia Finland Oyj,FI
+82.22.204.0/24,tier.net,Tier.Net Technologies LLC,US
+69.178.161.136/29,tpx.com,TPx Communications,US
+2a02:1630:c300:421b::/64,twt.it,UNIDATA S.p.A.,IT
+40.135.220.24/29,uniti.com,Windstream Communications LLC,US
+75.77.8.240/31,uniti.com,Windstream Communications LLC,US
+66.113.93.168/30,utilitytelephone.com,"Utility Telecom Group, LLC",US
+65.208.198.0/24,verizon.com,Verizon Business,US
+208.245.20.0/22,verizon.com,Verizon Business,US
+203.131.142.160/29,vitrodc.com,VITRO INC.,PH
+2001:41f0:3a4::/48,vodafone.nl,Vodafone Libertel B.V.,NL
+72.29.83.34/31,webline-services.com,Webline Services,US
+24.124.51.120/29,wylietrucking.com,E W WYLIE CORPORATION,US
