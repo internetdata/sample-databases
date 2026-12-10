@@ -4205,6 +4205,65 @@
             }
         },
         {
+            "id": "newly_registered_domains_v1",
+            "name": "Newly Registered Domains",
+            "summary": "Every domain added to the generic top-level domains in the last 30 days, updated daily, with the day it was added, the day it was removed if it was, the last day it was listed before, its nameservers and its IPv4 addresses, one row each time a domain is added.",
+            "folder": "newly-registered-domains",
+            "formats": [
+                "csvgz"
+            ],
+            "open": false,
+            "update_frequency": "daily",
+            "docs": "https://docs.internetdata.io/database/newly-registered-domains",
+            "page": "https://internetdata.io/databases/newly-registered-domains",
+            "sample": {
+                "cut": "2026-12-09",
+                "rows": 100,
+                "files": {
+                    "csv": "newly-registered-domains/newly_registered_domains_v1.sample.csv",
+                    "csvgz": "newly-registered-domains/newly_registered_domains_v1.sample.csv.gz"
+                }
+            },
+            "database": {
+                "entries": 2359186,
+                "size": {
+                    "csvgz": 32818650
+                }
+            },
+            "columns": {
+                "csvgz": [
+                    {
+                        "name": "domain",
+                        "type": "string"
+                    },
+                    {
+                        "name": "tld",
+                        "type": "string"
+                    },
+                    {
+                        "name": "added",
+                        "type": "date"
+                    },
+                    {
+                        "name": "removed",
+                        "type": "date"
+                    },
+                    {
+                        "name": "prev_seen",
+                        "type": "date"
+                    },
+                    {
+                        "name": "ns",
+                        "type": "string"
+                    },
+                    {
+                        "name": "a",
+                        "type": "string"
+                    }
+                ]
+            }
+        },
+        {
             "id": "domain_dns_a_v1",
             "name": "Domain DNS A",
             "summary": "Each domain's IPv4 addresses from its A records, with CNAMEs followed, one address per row.",

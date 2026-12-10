@@ -78,6 +78,7 @@
 | Database | What it holds | Formats | Updated |
 | --- | --- | --- | --- |
 | [Domain List](domain-list/) | Every registered domain in the generic top-level domains, .com, .net and .org among them, and in .fr, .se, .sk and a few other country codes, with the domains in use under the rest, .de and .uk among them, one name per row. | CSV | Weekly |
+| [Newly Registered Domains](newly-registered-domains/) | Every domain added to the generic top-level domains in the last 30 days, updated daily, with the day it was added, the day it was removed if it was, the last day it was listed before, its nameservers and its IPv4 addresses, one row each time a domain is added. | CSV | Daily |
 | [Domain DNS A](domain-dns-a/) | Each domain's IPv4 addresses from its A records, with CNAMEs followed, one address per row. | CSV | Weekly |
 | [Domain DNS AAAA](domain-dns-aaaa/) | Each domain's IPv6 addresses from its AAAA records, with CNAMEs followed, one address per row. | CSV | Weekly |
 | [Domain DNS MX](domain-dns-mx/) | Each domain's mail exchangers from its MX records, with their priorities, one record per row. | CSV | Weekly |
