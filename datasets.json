@@ -1579,7 +1579,7 @@
             "docs": "https://docs.internetdata.io/database/bot-ip/bot-ip",
             "page": "https://internetdata.io/databases/bot-ip",
             "sample": {
-                "cut": "2026-12-05",
+                "cut": "2026-12-12",
                 "rows": 100,
                 "files": {
                     "csv": "bot-ip/bot_ip_v1.sample.csv",
@@ -1588,10 +1588,10 @@
                 }
             },
             "database": {
-                "entries": 38629,
+                "entries": 46871,
                 "size": {
-                    "csvgz": 363231,
-                    "mmdb": 1228287
+                    "csvgz": 456777,
+                    "mmdb": 1595224
                 }
             },
             "columns": {
@@ -2973,7 +2973,7 @@
             "docs": "https://docs.internetdata.io/database/ip-rdns",
             "page": "https://internetdata.io/databases/ip-rdns",
             "sample": {
-                "cut": "2026-12-05",
+                "cut": "2026-12-12",
                 "rows": 100,
                 "files": {
                     "csv": "ip-rdns/ip_rdns_v1.sample.csv",
@@ -2981,9 +2981,9 @@
                 }
             },
             "database": {
-                "entries": 1272854370,
+                "entries": 1285967294,
                 "size": {
-                    "csvgz": 10474561497
+                    "csvgz": 9916361860
                 }
             },
             "columns": {
@@ -3807,7 +3807,7 @@
             "docs": "https://docs.internetdata.io/database/ssh-ip",
             "page": "https://internetdata.io/databases/ssh-ip",
             "sample": {
-                "cut": "2026-12-05",
+                "cut": "2026-12-12",
                 "rows": 100,
                 "files": {
                     "csv": "ssh-ip/ssh_ip_v1.sample.csv",
@@ -3815,9 +3815,9 @@
                 }
             },
             "database": {
-                "entries": 25037329,
+                "entries": 25509053,
                 "size": {
-                    "csvgz": 1030125331
+                    "csvgz": 1056484147
                 }
             },
             "columns": {
@@ -3866,7 +3866,7 @@
             "docs": "https://docs.internetdata.io/database/smtp-ip",
             "page": "https://internetdata.io/databases/smtp-ip",
             "sample": {
-                "cut": "2026-12-05",
+                "cut": "2026-12-12",
                 "rows": 100,
                 "files": {
                     "csv": "smtp-ip/smtp_ip_v1.sample.csv",
@@ -3874,9 +3874,9 @@
                 }
             },
             "database": {
-                "entries": 3305332,
+                "entries": 3308043,
                 "size": {
-                    "csvgz": 53675319
+                    "csvgz": 55319727
                 }
             },
             "columns": {
@@ -3921,7 +3921,7 @@
             "docs": "https://docs.internetdata.io/database/dns-resolver-ip",
             "page": "https://internetdata.io/databases/dns-resolver-ip",
             "sample": {
-                "cut": "2026-12-05",
+                "cut": "2026-12-12",
                 "rows": 100,
                 "files": {
                     "csv": "dns-resolver-ip/dns_resolver_ip_v1.sample.csv",
@@ -3929,9 +3929,9 @@
                 }
             },
             "database": {
-                "entries": 6768408,
+                "entries": 6767585,
                 "size": {
-                    "csvgz": 38528779
+                    "csvgz": 40029852
                 }
             },
             "columns": {
@@ -3980,7 +3980,7 @@
             "docs": "https://docs.internetdata.io/database/web-ip",
             "page": "https://internetdata.io/databases/web-ip",
             "sample": {
-                "cut": "2026-12-05",
+                "cut": "2026-12-12",
                 "rows": 100,
                 "files": {
                     "csv": "web-ip/web_ip_v1.sample.csv",
@@ -3988,9 +3988,9 @@
                 }
             },
             "database": {
-                "entries": 92374846,
+                "entries": 89897297,
                 "size": {
-                    "csvgz": 4248284353
+                    "csvgz": 4116577085
                 }
             },
             "columns": {
@@ -4452,7 +4452,7 @@
             "docs": "https://docs.internetdata.io/database/domain-dns/domain-dns-cname",
             "page": "https://internetdata.io/databases/domain-dns#domain-dns-cname",
             "sample": {
-                "cut": "2026-12-06",
+                "cut": "2026-12-13",
                 "rows": 100,
                 "files": {
                     "csv": "domain-dns-cname/domain_dns_cname_v1.sample.csv",
@@ -4460,9 +4460,9 @@
                 }
             },
             "database": {
-                "entries": 159474721,
+                "entries": 160182313,
                 "size": {
-                    "csvgz": 1587111154
+                    "csvgz": 1594980695
                 }
             },
             "columns": {
