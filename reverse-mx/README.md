@@ -7,8 +7,8 @@ Every mail server registered domains name in their own MX records, with how many
 | ID | `reverse_mx_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 51,247,403 entries, 527 MB as CSV, on 2026-12-02 |
-| This sample | 100 rows from the 2026-12-02 build |
+| Full database | 51,739,067 entries, 531 MB as CSV, on 2026-12-13 |
+| This sample | 100 rows from the 2026-12-13 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Reverse+MX+Database+evaluation&products=Reverse+MX+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-mx) |
 | Docs | [docs.internetdata.io/database/reverse-mx](https://docs.internetdata.io/database/reverse-mx?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-mx) |
 
@@ -33,9 +33,9 @@ To find the domains that share a domain's mail servers, look up its MX records i
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `mail_server` | `string` | The mail server's host name, as the domains' own MX records name it. Lowercase, internationalized names in punycode (xn--). | `!mx.yandex.ru` |
+| `mail_server` | `string` | The mail server's host name, as the domains' own MX records name it. Lowercase, internationalized names in punycode (xn--). | `0-0-0-0-0.ir` |
 | `total` | `integer` | How many registered domains name the mail server in their own MX records, each counted once. | `1` |
-| `domains` | `string` | Those domains, comma-separated, the most popular first: all of them, or the 1,000 most popular where there are more. Lowercase, internationalized names in punycode (xn--). | `vosraipo.com` |
+| `domains` | `string` | Those domains, comma-separated, the most popular first: all of them, or the 1,000 most popular where there are more. Lowercase, internationalized names in punycode (xn--). | `0-0-0-0-0.ir` |
 
 ## The full database
 

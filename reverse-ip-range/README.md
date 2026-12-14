@@ -7,8 +7,8 @@ Every announced IP range registered domains resolve to, with its AS, how many do
 | ID | `reverse_ip_range_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 395,321 entries, 198 MB as CSV, on 2026-12-02 |
-| This sample | 100 rows from the 2026-12-02 build |
+| Full database | 397,079 entries, 200 MB as CSV, on 2026-12-13 |
+| This sample | 100 rows from the 2026-12-13 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Reverse+IP+Range+Database+evaluation&products=Reverse+IP+Range+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-ip-range) |
 | Docs | [docs.internetdata.io/database/reverse-ip-range](https://docs.internetdata.io/database/reverse-ip-range?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-ip-range) |
 
@@ -37,7 +37,7 @@ Reverse IP Range was named Range Hosted Domains until December 2, 2026. Its old 
 | --- | --- | --- | --- |
 | `prefix` | `string` | An announced IPv4 or IPv6 prefix, as a CIDR. | `1.0.0.0/24` |
 | `asn` | `integer` | The Autonomous System Number announcing the prefix. | `13335` |
-| `total` | `integer` | How many registered domains resolve to an address in the prefix, through their own A or AAAA record or their www host's, each counted once. | `163` |
+| `total` | `integer` | How many registered domains resolve to an address in the prefix, through their own A or AAAA record or their www host's, each counted once. | `164` |
 | `domains` | `string` | Those domains, comma-separated, the most popular first: all of them, or the 1,000 most popular where there are more. Lowercase, internationalized names in punycode (xn--). | `municipio.gob.pa,mealeysfurniture.com,yi...` |
 
 ## The full database
