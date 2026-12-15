@@ -7,8 +7,8 @@ Announced IPv4 and IPv6 space mapped to its origin AS, with the holder and RPKI 
 | ID | `ip_asn_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 1,511,740 entries, 20.6 MB as CSV and 78.8 MB as MMDB, on 2026-12-08 |
-| This sample | 100 rows from the 2026-12-08 build |
+| Full database | 1,515,034 entries, 20.6 MB as CSV and 79.0 MB as MMDB, on 2026-12-15 |
+| This sample | 100 rows from the 2026-12-15 build |
 | License | This sample and the full database: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Docs | [docs.internetdata.io/database/ip-asn](https://docs.internetdata.io/database/ip-asn?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-asn) |
 

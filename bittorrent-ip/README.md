@@ -7,8 +7,8 @@ Every address where a BitTorrent client was seen in the last 90 days, flagged ve
 | ID | `bittorrent_ip_v1` |
 | Formats | `csvgz` |
 | Update frequency | Daily |
-| Full database | 99,596,802 entries, 1.27 GB as CSV, on 2026-12-07 |
-| This sample | 100 rows from the 2026-12-07 build |
+| Full database | 111,035,294 entries, 1.43 GB as CSV, on 2026-12-14 |
+| This sample | 100 rows from the 2026-12-14 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=BitTorrent+IP+Database+evaluation&products=BitTorrent+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bittorrent-ip) |
 | Docs | [docs.internetdata.io/database/bittorrent-ip](https://docs.internetdata.io/database/bittorrent-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bittorrent-ip) |
 

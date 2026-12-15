@@ -7,8 +7,8 @@ Every IP range mapped to an IANA timezone, with its country.
 | ID | `ip_timezone_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 2,654,270 entries, 18.2 MB as CSV and 8.59 MB as MMDB, on 2026-12-08 |
-| This sample | 100 rows from the 2026-12-08 build |
+| Full database | 2,621,932 entries, 18.0 MB as CSV and 8.53 MB as MMDB, on 2026-12-15 |
+| This sample | 100 rows from the 2026-12-15 build |
 | License | This sample and the full database: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Docs | [docs.internetdata.io/database/ip-timezone](https://docs.internetdata.io/database/ip-timezone?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-timezone) |
 
