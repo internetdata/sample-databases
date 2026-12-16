@@ -2,6 +2,614 @@
     "license": "CC BY-SA 4.0",
     "datasets": [
         {
+            "id": "ip_geolocation_v1",
+            "name": "IP Geolocation",
+            "summary": "Every IP range mapped to continent, country, region and city, with the city's coordinates, timezone, postal code and GeoNames ID, an accuracy radius, the date the location last changed, and a US range's DMA code.",
+            "folder": "ip-geolocation",
+            "formats": [
+                "csvgz",
+                "mmdb"
+            ],
+            "open": false,
+            "update_frequency": "daily",
+            "docs": "https://docs.internetdata.io/database/ip-geolocation",
+            "page": "https://internetdata.io/databases/ip-geolocation",
+            "sample": {
+                "cut": "2026-12-15",
+                "rows": 100,
+                "files": {
+                    "csv": "ip-geolocation/ip_geolocation_v1.sample.csv",
+                    "csvgz": "ip-geolocation/ip_geolocation_v1.sample.csv.gz",
+                    "mmdb": "ip-geolocation/ip_geolocation_v1.sample.mmdb"
+                }
+            },
+            "database": {
+                "entries": 13016812,
+                "size": {
+                    "csvgz": 164389902,
+                    "mmdb": 100899745
+                }
+            },
+            "columns": {
+                "csvgz": [
+                    {
+                        "name": "start_ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "end_ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "continent",
+                        "type": "string"
+                    },
+                    {
+                        "name": "country",
+                        "type": "string"
+                    },
+                    {
+                        "name": "country_name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "region_code",
+                        "type": "string"
+                    },
+                    {
+                        "name": "region",
+                        "type": "string"
+                    },
+                    {
+                        "name": "city",
+                        "type": "string"
+                    },
+                    {
+                        "name": "latitude",
+                        "type": "float"
+                    },
+                    {
+                        "name": "longitude",
+                        "type": "float"
+                    },
+                    {
+                        "name": "timezone",
+                        "type": "string"
+                    },
+                    {
+                        "name": "postal_code",
+                        "type": "string"
+                    },
+                    {
+                        "name": "geoname_id",
+                        "type": "string"
+                    },
+                    {
+                        "name": "accuracy_radius",
+                        "type": "integer"
+                    },
+                    {
+                        "name": "last_changed",
+                        "type": "date"
+                    },
+                    {
+                        "name": "dma_code",
+                        "type": "string"
+                    }
+                ],
+                "mmdb": [
+                    {
+                        "name": "continent",
+                        "type": "string"
+                    },
+                    {
+                        "name": "country",
+                        "type": "string"
+                    },
+                    {
+                        "name": "country_name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "region_code",
+                        "type": "string"
+                    },
+                    {
+                        "name": "region",
+                        "type": "string"
+                    },
+                    {
+                        "name": "city",
+                        "type": "string"
+                    },
+                    {
+                        "name": "latitude",
+                        "type": "float"
+                    },
+                    {
+                        "name": "longitude",
+                        "type": "float"
+                    },
+                    {
+                        "name": "timezone",
+                        "type": "string"
+                    },
+                    {
+                        "name": "postal_code",
+                        "type": "string"
+                    },
+                    {
+                        "name": "geoname_id",
+                        "type": "string"
+                    },
+                    {
+                        "name": "accuracy_radius",
+                        "type": "integer"
+                    },
+                    {
+                        "name": "last_changed",
+                        "type": "date"
+                    },
+                    {
+                        "name": "dma_code",
+                        "type": "string"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "ip_place_v1",
+            "name": "IP Place",
+            "summary": "The venue each IP range serves, from airports and hotels to stadiums and campuses, with its name, brand, point, city and country, an airport's IATA code and a confidence.",
+            "folder": "ip-place",
+            "formats": [
+                "csvgz",
+                "mmdb"
+            ],
+            "open": false,
+            "update_frequency": "daily",
+            "docs": "https://docs.internetdata.io/database/ip-place",
+            "page": "https://internetdata.io/databases/ip-place",
+            "sample": {
+                "cut": "2026-12-16",
+                "rows": 100,
+                "files": {
+                    "csv": "ip-place/ip_place_v1.sample.csv",
+                    "csvgz": "ip-place/ip_place_v1.sample.csv.gz",
+                    "mmdb": "ip-place/ip_place_v1.sample.mmdb"
+                }
+            },
+            "database": {
+                "entries": 1069314,
+                "size": {
+                    "csvgz": 23792345,
+                    "mmdb": 69939556
+                }
+            },
+            "columns": {
+                "csvgz": [
+                    {
+                        "name": "start_ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "end_ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "category",
+                        "type": "string"
+                    },
+                    {
+                        "name": "name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "brand",
+                        "type": "string"
+                    },
+                    {
+                        "name": "latitude",
+                        "type": "float"
+                    },
+                    {
+                        "name": "longitude",
+                        "type": "float"
+                    },
+                    {
+                        "name": "city",
+                        "type": "string"
+                    },
+                    {
+                        "name": "country",
+                        "type": "string"
+                    },
+                    {
+                        "name": "iata",
+                        "type": "string"
+                    },
+                    {
+                        "name": "confidence",
+                        "type": "string"
+                    }
+                ],
+                "mmdb": [
+                    {
+                        "name": "category",
+                        "type": "string"
+                    },
+                    {
+                        "name": "name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "brand",
+                        "type": "string"
+                    },
+                    {
+                        "name": "latitude",
+                        "type": "float"
+                    },
+                    {
+                        "name": "longitude",
+                        "type": "float"
+                    },
+                    {
+                        "name": "city",
+                        "type": "string"
+                    },
+                    {
+                        "name": "country",
+                        "type": "string"
+                    },
+                    {
+                        "name": "iata",
+                        "type": "string"
+                    },
+                    {
+                        "name": "confidence",
+                        "type": "string"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "ip_country_v1",
+            "name": "IP Country",
+            "summary": "Every IP range mapped to its continent and country, each as a code and a name, with its timezone and the country's currency and flag.",
+            "folder": "ip-country",
+            "formats": [
+                "csvgz",
+                "mmdb"
+            ],
+            "open": true,
+            "update_frequency": "daily",
+            "docs": "https://docs.internetdata.io/database/ip-country",
+            "page": "https://internetdata.io/databases/ip-country",
+            "sample": {
+                "cut": "2026-12-15",
+                "rows": 100,
+                "files": {
+                    "csv": "ip-country/ip_country_v1.sample.csv",
+                    "csvgz": "ip-country/ip_country_v1.sample.csv.gz",
+                    "mmdb": "ip-country/ip_country_v1.sample.mmdb"
+                }
+            },
+            "database": {
+                "entries": 2622075,
+                "size": {
+                    "csvgz": 22952655,
+                    "mmdb": 8962316
+                }
+            },
+            "columns": {
+                "csvgz": [
+                    {
+                        "name": "start_ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "end_ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "continent",
+                        "type": "string"
+                    },
+                    {
+                        "name": "continent_name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "country",
+                        "type": "string"
+                    },
+                    {
+                        "name": "country_name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "timezone",
+                        "type": "string"
+                    },
+                    {
+                        "name": "currency_code",
+                        "type": "string"
+                    },
+                    {
+                        "name": "currency_name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "currency_symbol",
+                        "type": "string"
+                    },
+                    {
+                        "name": "flag_emoji",
+                        "type": "string"
+                    },
+                    {
+                        "name": "flag_unicode",
+                        "type": "string"
+                    }
+                ],
+                "mmdb": [
+                    {
+                        "name": "continent",
+                        "type": "string"
+                    },
+                    {
+                        "name": "continent_name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "country",
+                        "type": "string"
+                    },
+                    {
+                        "name": "country_name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "timezone",
+                        "type": "string"
+                    },
+                    {
+                        "name": "currency_code",
+                        "type": "string"
+                    },
+                    {
+                        "name": "currency_name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "currency_symbol",
+                        "type": "string"
+                    },
+                    {
+                        "name": "flag_emoji",
+                        "type": "string"
+                    },
+                    {
+                        "name": "flag_unicode",
+                        "type": "string"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "ip_timezone_v1",
+            "name": "IP Timezone",
+            "summary": "Every IP range mapped to an IANA timezone, with its country.",
+            "folder": "ip-timezone",
+            "formats": [
+                "csvgz",
+                "mmdb"
+            ],
+            "open": true,
+            "update_frequency": "daily",
+            "docs": "https://docs.internetdata.io/database/ip-timezone",
+            "page": "https://internetdata.io/databases/ip-timezone",
+            "sample": {
+                "cut": "2026-12-15",
+                "rows": 100,
+                "files": {
+                    "csv": "ip-timezone/ip_timezone_v1.sample.csv",
+                    "csvgz": "ip-timezone/ip_timezone_v1.sample.csv.gz",
+                    "mmdb": "ip-timezone/ip_timezone_v1.sample.mmdb"
+                }
+            },
+            "database": {
+                "entries": 2621932,
+                "size": {
+                    "csvgz": 18914500,
+                    "mmdb": 8940314
+                }
+            },
+            "columns": {
+                "csvgz": [
+                    {
+                        "name": "start_ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "end_ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "timezone",
+                        "type": "string"
+                    },
+                    {
+                        "name": "country",
+                        "type": "string"
+                    }
+                ],
+                "mmdb": [
+                    {
+                        "name": "timezone",
+                        "type": "string"
+                    },
+                    {
+                        "name": "country",
+                        "type": "string"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "ip_country_flag_v1",
+            "name": "IP Country Flag",
+            "summary": "Every IP range mapped to its country's flag, as an emoji and its Unicode code points.",
+            "folder": "ip-country-flag",
+            "formats": [
+                "csvgz",
+                "mmdb"
+            ],
+            "open": true,
+            "update_frequency": "daily",
+            "docs": "https://docs.internetdata.io/database/ip-country-flag",
+            "page": "https://internetdata.io/databases/ip-country-flag",
+            "sample": {
+                "cut": "2026-12-15",
+                "rows": 100,
+                "files": {
+                    "csv": "ip-country-flag/ip_country_flag_v1.sample.csv",
+                    "csvgz": "ip-country-flag/ip_country_flag_v1.sample.csv.gz",
+                    "mmdb": "ip-country-flag/ip_country_flag_v1.sample.mmdb"
+                }
+            },
+            "database": {
+                "entries": 972381,
+                "size": {
+                    "csvgz": 8111345,
+                    "mmdb": 4203000
+                }
+            },
+            "columns": {
+                "csvgz": [
+                    {
+                        "name": "start_ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "end_ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "country",
+                        "type": "string"
+                    },
+                    {
+                        "name": "country_name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "flag_emoji",
+                        "type": "string"
+                    },
+                    {
+                        "name": "flag_unicode",
+                        "type": "string"
+                    }
+                ],
+                "mmdb": [
+                    {
+                        "name": "country",
+                        "type": "string"
+                    },
+                    {
+                        "name": "country_name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "flag_emoji",
+                        "type": "string"
+                    },
+                    {
+                        "name": "flag_unicode",
+                        "type": "string"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "ip_country_currency_v1",
+            "name": "IP Country Currency",
+            "summary": "Every IP range mapped to its country's currency: the code, the name and the symbol.",
+            "folder": "ip-country-currency",
+            "formats": [
+                "csvgz",
+                "mmdb"
+            ],
+            "open": true,
+            "update_frequency": "daily",
+            "docs": "https://docs.internetdata.io/database/ip-country-currency",
+            "page": "https://internetdata.io/databases/ip-country-currency",
+            "sample": {
+                "cut": "2026-12-15",
+                "rows": 100,
+                "files": {
+                    "csv": "ip-country-currency/ip_country_currency_v1.sample.csv",
+                    "csvgz": "ip-country-currency/ip_country_currency_v1.sample.csv.gz",
+                    "mmdb": "ip-country-currency/ip_country_currency_v1.sample.mmdb"
+                }
+            },
+            "database": {
+                "entries": 972381,
+                "size": {
+                    "csvgz": 7318093,
+                    "mmdb": 4196324
+                }
+            },
+            "columns": {
+                "csvgz": [
+                    {
+                        "name": "start_ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "end_ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "country",
+                        "type": "string"
+                    },
+                    {
+                        "name": "currency_code",
+                        "type": "string"
+                    },
+                    {
+                        "name": "currency_name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "currency_symbol",
+                        "type": "string"
+                    }
+                ],
+                "mmdb": [
+                    {
+                        "name": "country",
+                        "type": "string"
+                    },
+                    {
+                        "name": "currency_code",
+                        "type": "string"
+                    },
+                    {
+                        "name": "currency_name",
+                        "type": "string"
+                    },
+                    {
+                        "name": "currency_symbol",
+                        "type": "string"
+                    }
+                ]
+            }
+        },
+        {
             "id": "vpn_ip_v1",
             "name": "VPN IP",
             "summary": "IPs operated as commercial VPN exit infrastructure.",
@@ -1687,7 +2295,7 @@
             "docs": "https://docs.internetdata.io/database/ip-company",
             "page": "https://internetdata.io/databases/ip-company",
             "sample": {
-                "cut": "2026-12-08",
+                "cut": "2026-12-15",
                 "rows": 100,
                 "files": {
                     "csv": "ip-company/ip_company_v1.sample.csv",
@@ -1696,10 +2304,10 @@
                 }
             },
             "database": {
-                "entries": 10829697,
+                "entries": 10872183,
                 "size": {
-                    "csvgz": 173910312,
-                    "mmdb": 320240772
+                    "csvgz": 175640227,
+                    "mmdb": 322476906
                 }
             },
             "columns": {
@@ -1794,7 +2402,7 @@
             "docs": "https://docs.internetdata.io/database/domain-ip-ranges/domain-ip-ranges",
             "page": "https://internetdata.io/databases/domain-ip-ranges",
             "sample": {
-                "cut": "2026-12-08",
+                "cut": "2026-12-15",
                 "rows": 100,
                 "files": {
                     "csv": "domain-ip-ranges/domain_ip_ranges_v1.sample.csv",
@@ -1802,9 +2410,9 @@
                 }
             },
             "database": {
-                "entries": 9180587,
+                "entries": 9349827,
                 "size": {
-                    "csvgz": 64886038
+                    "csvgz": 67221913
                 }
             },
             "columns": {
@@ -1985,7 +2593,7 @@
             "docs": "https://docs.internetdata.io/database/ip-whois",
             "page": "https://internetdata.io/databases/ip-whois",
             "sample": {
-                "cut": "2026-12-08",
+                "cut": "2026-12-15",
                 "rows": 100,
                 "files": {
                     "csv": "ip-whois/ip_whois_v1.sample.csv",
@@ -1994,10 +2602,10 @@
                 }
             },
             "database": {
-                "entries": 12357350,
+                "entries": 12406161,
                 "size": {
-                    "csvgz": 505526478,
-                    "mmdb": 752946993
+                    "csvgz": 507827110,
+                    "mmdb": 757245928
                 }
             },
             "columns": {
@@ -2531,7 +3139,7 @@
             "docs": "https://docs.internetdata.io/database/asn/asn-extended",
             "page": "https://internetdata.io/databases/asn-extended",
             "sample": {
-                "cut": "2026-12-08",
+                "cut": "2026-12-15",
                 "rows": 100,
                 "files": {
                     "csv": "asn-extended/asn_extended_v1.sample.csv",
@@ -2539,9 +3147,9 @@
                 }
             },
             "database": {
-                "entries": 124008,
+                "entries": 124077,
                 "size": {
-                    "csvgz": 7685842
+                    "csvgz": 7659017
                 }
             },
             "columns": {
@@ -2866,7 +3474,7 @@
             "docs": "https://docs.internetdata.io/database/ip-abuse-contact",
             "page": "https://internetdata.io/databases/ip-abuse-contact",
             "sample": {
-                "cut": "2026-12-08",
+                "cut": "2026-12-15",
                 "rows": 100,
                 "files": {
                     "csv": "ip-abuse-contact/ip_abuse_contact_v1.sample.csv",
@@ -2875,10 +3483,10 @@
                 }
             },
             "database": {
-                "entries": 4225378,
+                "entries": 4228764,
                 "size": {
-                    "csvgz": 72246662,
-                    "mmdb": 249748487
+                    "csvgz": 72264405,
+                    "mmdb": 249752636
                 }
             },
             "columns": {
@@ -2999,498 +3607,6 @@
                     {
                         "name": "forward_confirmed",
                         "type": "boolean"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "ip_geolocation_v1",
-            "name": "IP Geolocation",
-            "summary": "Every IP range mapped to continent, country, region and city, with the city's coordinates, timezone, postal code and GeoNames ID, an accuracy radius, the date the location last changed, and a US range's DMA code.",
-            "folder": "ip-geolocation",
-            "formats": [
-                "csvgz",
-                "mmdb"
-            ],
-            "open": false,
-            "update_frequency": "daily",
-            "docs": "https://docs.internetdata.io/database/ip-geolocation",
-            "page": "https://internetdata.io/databases/ip-geolocation",
-            "sample": {
-                "cut": "2026-12-15",
-                "rows": 100,
-                "files": {
-                    "csv": "ip-geolocation/ip_geolocation_v1.sample.csv",
-                    "csvgz": "ip-geolocation/ip_geolocation_v1.sample.csv.gz",
-                    "mmdb": "ip-geolocation/ip_geolocation_v1.sample.mmdb"
-                }
-            },
-            "database": {
-                "entries": 13016812,
-                "size": {
-                    "csvgz": 164389902,
-                    "mmdb": 100899745
-                }
-            },
-            "columns": {
-                "csvgz": [
-                    {
-                        "name": "start_ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "end_ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "continent",
-                        "type": "string"
-                    },
-                    {
-                        "name": "country",
-                        "type": "string"
-                    },
-                    {
-                        "name": "country_name",
-                        "type": "string"
-                    },
-                    {
-                        "name": "region_code",
-                        "type": "string"
-                    },
-                    {
-                        "name": "region",
-                        "type": "string"
-                    },
-                    {
-                        "name": "city",
-                        "type": "string"
-                    },
-                    {
-                        "name": "latitude",
-                        "type": "float"
-                    },
-                    {
-                        "name": "longitude",
-                        "type": "float"
-                    },
-                    {
-                        "name": "timezone",
-                        "type": "string"
-                    },
-                    {
-                        "name": "postal_code",
-                        "type": "string"
-                    },
-                    {
-                        "name": "geoname_id",
-                        "type": "string"
-                    },
-                    {
-                        "name": "accuracy_radius",
-                        "type": "integer"
-                    },
-                    {
-                        "name": "last_changed",
-                        "type": "date"
-                    },
-                    {
-                        "name": "dma_code",
-                        "type": "string"
-                    }
-                ],
-                "mmdb": [
-                    {
-                        "name": "continent",
-                        "type": "string"
-                    },
-                    {
-                        "name": "country",
-                        "type": "string"
-                    },
-                    {
-                        "name": "country_name",
-                        "type": "string"
-                    },
-                    {
-                        "name": "region_code",
-                        "type": "string"
-                    },
-                    {
-                        "name": "region",
-                        "type": "string"
-                    },
-                    {
-                        "name": "city",
-                        "type": "string"
-                    },
-                    {
-                        "name": "latitude",
-                        "type": "float"
-                    },
-                    {
-                        "name": "longitude",
-                        "type": "float"
-                    },
-                    {
-                        "name": "timezone",
-                        "type": "string"
-                    },
-                    {
-                        "name": "postal_code",
-                        "type": "string"
-                    },
-                    {
-                        "name": "geoname_id",
-                        "type": "string"
-                    },
-                    {
-                        "name": "accuracy_radius",
-                        "type": "integer"
-                    },
-                    {
-                        "name": "last_changed",
-                        "type": "date"
-                    },
-                    {
-                        "name": "dma_code",
-                        "type": "string"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "ip_country_v1",
-            "name": "IP Country",
-            "summary": "Every IP range mapped to its continent and country, each as a code and a name, with its timezone and the country's currency and flag.",
-            "folder": "ip-country",
-            "formats": [
-                "csvgz",
-                "mmdb"
-            ],
-            "open": true,
-            "update_frequency": "daily",
-            "docs": "https://docs.internetdata.io/database/ip-country",
-            "page": "https://internetdata.io/databases/ip-country",
-            "sample": {
-                "cut": "2026-12-15",
-                "rows": 100,
-                "files": {
-                    "csv": "ip-country/ip_country_v1.sample.csv",
-                    "csvgz": "ip-country/ip_country_v1.sample.csv.gz",
-                    "mmdb": "ip-country/ip_country_v1.sample.mmdb"
-                }
-            },
-            "database": {
-                "entries": 2622075,
-                "size": {
-                    "csvgz": 22952655,
-                    "mmdb": 8962316
-                }
-            },
-            "columns": {
-                "csvgz": [
-                    {
-                        "name": "start_ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "end_ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "continent",
-                        "type": "string"
-                    },
-                    {
-                        "name": "continent_name",
-                        "type": "string"
-                    },
-                    {
-                        "name": "country",
-                        "type": "string"
-                    },
-                    {
-                        "name": "country_name",
-                        "type": "string"
-                    },
-                    {
-                        "name": "timezone",
-                        "type": "string"
-                    },
-                    {
-                        "name": "currency_code",
-                        "type": "string"
-                    },
-                    {
-                        "name": "currency_name",
-                        "type": "string"
-                    },
-                    {
-                        "name": "currency_symbol",
-                        "type": "string"
-                    },
-                    {
-                        "name": "flag_emoji",
-                        "type": "string"
-                    },
-                    {
-                        "name": "flag_unicode",
-                        "type": "string"
-                    }
-                ],
-                "mmdb": [
-                    {
-                        "name": "continent",
-                        "type": "string"
-                    },
-                    {
-                        "name": "continent_name",
-                        "type": "string"
-                    },
-                    {
-                        "name": "country",
-                        "type": "string"
-                    },
-                    {
-                        "name": "country_name",
-                        "type": "string"
-                    },
-                    {
-                        "name": "timezone",
-                        "type": "string"
-                    },
-                    {
-                        "name": "currency_code",
-                        "type": "string"
-                    },
-                    {
-                        "name": "currency_name",
-                        "type": "string"
-                    },
-                    {
-                        "name": "currency_symbol",
-                        "type": "string"
-                    },
-                    {
-                        "name": "flag_emoji",
-                        "type": "string"
-                    },
-                    {
-                        "name": "flag_unicode",
-                        "type": "string"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "ip_timezone_v1",
-            "name": "IP Timezone",
-            "summary": "Every IP range mapped to an IANA timezone, with its country.",
-            "folder": "ip-timezone",
-            "formats": [
-                "csvgz",
-                "mmdb"
-            ],
-            "open": true,
-            "update_frequency": "daily",
-            "docs": "https://docs.internetdata.io/database/ip-timezone",
-            "page": "https://internetdata.io/databases/ip-timezone",
-            "sample": {
-                "cut": "2026-12-15",
-                "rows": 100,
-                "files": {
-                    "csv": "ip-timezone/ip_timezone_v1.sample.csv",
-                    "csvgz": "ip-timezone/ip_timezone_v1.sample.csv.gz",
-                    "mmdb": "ip-timezone/ip_timezone_v1.sample.mmdb"
-                }
-            },
-            "database": {
-                "entries": 2621932,
-                "size": {
-                    "csvgz": 18914500,
-                    "mmdb": 8940314
-                }
-            },
-            "columns": {
-                "csvgz": [
-                    {
-                        "name": "start_ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "end_ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "timezone",
-                        "type": "string"
-                    },
-                    {
-                        "name": "country",
-                        "type": "string"
-                    }
-                ],
-                "mmdb": [
-                    {
-                        "name": "timezone",
-                        "type": "string"
-                    },
-                    {
-                        "name": "country",
-                        "type": "string"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "ip_country_flag_v1",
-            "name": "IP Country Flag",
-            "summary": "Every IP range mapped to its country's flag, as an emoji and its Unicode code points.",
-            "folder": "ip-country-flag",
-            "formats": [
-                "csvgz",
-                "mmdb"
-            ],
-            "open": true,
-            "update_frequency": "daily",
-            "docs": "https://docs.internetdata.io/database/ip-country-flag",
-            "page": "https://internetdata.io/databases/ip-country-flag",
-            "sample": {
-                "cut": "2026-12-15",
-                "rows": 100,
-                "files": {
-                    "csv": "ip-country-flag/ip_country_flag_v1.sample.csv",
-                    "csvgz": "ip-country-flag/ip_country_flag_v1.sample.csv.gz",
-                    "mmdb": "ip-country-flag/ip_country_flag_v1.sample.mmdb"
-                }
-            },
-            "database": {
-                "entries": 972381,
-                "size": {
-                    "csvgz": 8111345,
-                    "mmdb": 4203000
-                }
-            },
-            "columns": {
-                "csvgz": [
-                    {
-                        "name": "start_ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "end_ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "country",
-                        "type": "string"
-                    },
-                    {
-                        "name": "country_name",
-                        "type": "string"
-                    },
-                    {
-                        "name": "flag_emoji",
-                        "type": "string"
-                    },
-                    {
-                        "name": "flag_unicode",
-                        "type": "string"
-                    }
-                ],
-                "mmdb": [
-                    {
-                        "name": "country",
-                        "type": "string"
-                    },
-                    {
-                        "name": "country_name",
-                        "type": "string"
-                    },
-                    {
-                        "name": "flag_emoji",
-                        "type": "string"
-                    },
-                    {
-                        "name": "flag_unicode",
-                        "type": "string"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "ip_country_currency_v1",
-            "name": "IP Country Currency",
-            "summary": "Every IP range mapped to its country's currency: the code, the name and the symbol.",
-            "folder": "ip-country-currency",
-            "formats": [
-                "csvgz",
-                "mmdb"
-            ],
-            "open": true,
-            "update_frequency": "daily",
-            "docs": "https://docs.internetdata.io/database/ip-country-currency",
-            "page": "https://internetdata.io/databases/ip-country-currency",
-            "sample": {
-                "cut": "2026-12-15",
-                "rows": 100,
-                "files": {
-                    "csv": "ip-country-currency/ip_country_currency_v1.sample.csv",
-                    "csvgz": "ip-country-currency/ip_country_currency_v1.sample.csv.gz",
-                    "mmdb": "ip-country-currency/ip_country_currency_v1.sample.mmdb"
-                }
-            },
-            "database": {
-                "entries": 972381,
-                "size": {
-                    "csvgz": 7318093,
-                    "mmdb": 4196324
-                }
-            },
-            "columns": {
-                "csvgz": [
-                    {
-                        "name": "start_ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "end_ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "country",
-                        "type": "string"
-                    },
-                    {
-                        "name": "currency_code",
-                        "type": "string"
-                    },
-                    {
-                        "name": "currency_name",
-                        "type": "string"
-                    },
-                    {
-                        "name": "currency_symbol",
-                        "type": "string"
-                    }
-                ],
-                "mmdb": [
-                    {
-                        "name": "country",
-                        "type": "string"
-                    },
-                    {
-                        "name": "currency_code",
-                        "type": "string"
-                    },
-                    {
-                        "name": "currency_name",
-                        "type": "string"
-                    },
-                    {
-                        "name": "currency_symbol",
-                        "type": "string"
                     }
                 ]
             }
@@ -3752,7 +3868,7 @@
             "docs": "https://docs.internetdata.io/database/bgp-route",
             "page": "https://internetdata.io/databases/bgp-route",
             "sample": {
-                "cut": "2026-12-08",
+                "cut": "2026-12-15",
                 "rows": 100,
                 "files": {
                     "csv": "bgp-route/bgp_route_v1.sample.csv",
@@ -3760,9 +3876,9 @@
                 }
             },
             "database": {
-                "entries": 1460101,
+                "entries": 1463652,
                 "size": {
-                    "csvgz": 6317843
+                    "csvgz": 6346103
                 }
             },
             "columns": {
@@ -3795,381 +3911,6 @@
             }
         },
         {
-            "id": "ssh_ip_v1",
-            "name": "SSH IP",
-            "summary": "Every host that completed an SSH handshake on TCP port 22, with its server banner and host-key fingerprint.",
-            "folder": "ssh-ip",
-            "formats": [
-                "csvgz"
-            ],
-            "open": false,
-            "update_frequency": "weekly",
-            "docs": "https://docs.internetdata.io/database/ssh-ip",
-            "page": "https://internetdata.io/databases/ssh-ip",
-            "sample": {
-                "cut": "2026-12-12",
-                "rows": 100,
-                "files": {
-                    "csv": "ssh-ip/ssh_ip_v1.sample.csv",
-                    "csvgz": "ssh-ip/ssh_ip_v1.sample.csv.gz"
-                }
-            },
-            "database": {
-                "entries": 25509053,
-                "size": {
-                    "csvgz": 1056484147
-                }
-            },
-            "columns": {
-                "csvgz": [
-                    {
-                        "name": "ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "port",
-                        "type": "integer"
-                    },
-                    {
-                        "name": "banner",
-                        "type": "string"
-                    },
-                    {
-                        "name": "host_key_fp",
-                        "type": "string"
-                    },
-                    {
-                        "name": "session_ok",
-                        "type": "boolean"
-                    },
-                    {
-                        "name": "first_seen",
-                        "type": "date"
-                    },
-                    {
-                        "name": "last_seen",
-                        "type": "date"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "smtp_ip_v1",
-            "name": "SMTP IP",
-            "summary": "Every host that returned an SMTP greeting on TCP port 587, with the greeting banner.",
-            "folder": "smtp-ip",
-            "formats": [
-                "csvgz"
-            ],
-            "open": false,
-            "update_frequency": "weekly",
-            "docs": "https://docs.internetdata.io/database/smtp-ip",
-            "page": "https://internetdata.io/databases/smtp-ip",
-            "sample": {
-                "cut": "2026-12-12",
-                "rows": 100,
-                "files": {
-                    "csv": "smtp-ip/smtp_ip_v1.sample.csv",
-                    "csvgz": "smtp-ip/smtp_ip_v1.sample.csv.gz"
-                }
-            },
-            "database": {
-                "entries": 3308043,
-                "size": {
-                    "csvgz": 55319727
-                }
-            },
-            "columns": {
-                "csvgz": [
-                    {
-                        "name": "ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "port",
-                        "type": "integer"
-                    },
-                    {
-                        "name": "banner",
-                        "type": "string"
-                    },
-                    {
-                        "name": "session_ok",
-                        "type": "boolean"
-                    },
-                    {
-                        "name": "first_seen",
-                        "type": "date"
-                    },
-                    {
-                        "name": "last_seen",
-                        "type": "date"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "dns_resolver_ip_v1",
-            "name": "DNS Resolver IP",
-            "summary": "Every host answering DNS on UDP port 53, flagged for recursion and whether it is a working open resolver.",
-            "folder": "dns-resolver-ip",
-            "formats": [
-                "csvgz"
-            ],
-            "open": false,
-            "update_frequency": "weekly",
-            "docs": "https://docs.internetdata.io/database/dns-resolver-ip",
-            "page": "https://internetdata.io/databases/dns-resolver-ip",
-            "sample": {
-                "cut": "2026-12-12",
-                "rows": 100,
-                "files": {
-                    "csv": "dns-resolver-ip/dns_resolver_ip_v1.sample.csv",
-                    "csvgz": "dns-resolver-ip/dns_resolver_ip_v1.sample.csv.gz"
-                }
-            },
-            "database": {
-                "entries": 6767585,
-                "size": {
-                    "csvgz": 40029852
-                }
-            },
-            "columns": {
-                "csvgz": [
-                    {
-                        "name": "ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "port",
-                        "type": "integer"
-                    },
-                    {
-                        "name": "recursion_available",
-                        "type": "boolean"
-                    },
-                    {
-                        "name": "rcode",
-                        "type": "integer"
-                    },
-                    {
-                        "name": "answer_correct",
-                        "type": "boolean"
-                    },
-                    {
-                        "name": "first_seen",
-                        "type": "date"
-                    },
-                    {
-                        "name": "last_seen",
-                        "type": "date"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "web_ip_v1",
-            "name": "Web IP",
-            "summary": "Every host that answered a TLS handshake or HTTP request on TCP port 443 or 80, with the TLS certificate, JA3S, HTTP Server header, status, redirect, cookie names and page title.",
-            "folder": "web-ip",
-            "formats": [
-                "csvgz"
-            ],
-            "open": false,
-            "update_frequency": "weekly",
-            "docs": "https://docs.internetdata.io/database/web-ip",
-            "page": "https://internetdata.io/databases/web-ip",
-            "sample": {
-                "cut": "2026-12-12",
-                "rows": 100,
-                "files": {
-                    "csv": "web-ip/web_ip_v1.sample.csv",
-                    "csvgz": "web-ip/web_ip_v1.sample.csv.gz"
-                }
-            },
-            "database": {
-                "entries": 89897297,
-                "size": {
-                    "csvgz": 4116577085
-                }
-            },
-            "columns": {
-                "csvgz": [
-                    {
-                        "name": "ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "port",
-                        "type": "integer"
-                    },
-                    {
-                        "name": "tls_ok",
-                        "type": "boolean"
-                    },
-                    {
-                        "name": "session_ok",
-                        "type": "boolean"
-                    },
-                    {
-                        "name": "status_code",
-                        "type": "integer"
-                    },
-                    {
-                        "name": "server",
-                        "type": "string"
-                    },
-                    {
-                        "name": "location",
-                        "type": "string"
-                    },
-                    {
-                        "name": "title",
-                        "type": "string"
-                    },
-                    {
-                        "name": "set_cookie_names",
-                        "type": "string"
-                    },
-                    {
-                        "name": "cert_subject_cn",
-                        "type": "string"
-                    },
-                    {
-                        "name": "cert_subject_o",
-                        "type": "string"
-                    },
-                    {
-                        "name": "cert_issuer_dn",
-                        "type": "string"
-                    },
-                    {
-                        "name": "cert_sans",
-                        "type": "string"
-                    },
-                    {
-                        "name": "cert_not_before",
-                        "type": "date"
-                    },
-                    {
-                        "name": "cert_not_after",
-                        "type": "date"
-                    },
-                    {
-                        "name": "cert_fp_sha256",
-                        "type": "string"
-                    },
-                    {
-                        "name": "cert_self_signed",
-                        "type": "boolean"
-                    },
-                    {
-                        "name": "cert_browser_trusted",
-                        "type": "boolean"
-                    },
-                    {
-                        "name": "ja3s",
-                        "type": "string"
-                    },
-                    {
-                        "name": "tls_version",
-                        "type": "string"
-                    },
-                    {
-                        "name": "tls_cipher",
-                        "type": "string"
-                    },
-                    {
-                        "name": "http_version",
-                        "type": "string"
-                    },
-                    {
-                        "name": "first_seen",
-                        "type": "date"
-                    },
-                    {
-                        "name": "last_seen",
-                        "type": "date"
-                    }
-                ]
-            }
-        },
-        {
-            "id": "bittorrent_ip_v1",
-            "name": "BitTorrent IP",
-            "summary": "Every address where a BitTorrent client was seen in the last 90 days, flagged verified or not, with how many clients shared it at once and the codes they identify themselves by.",
-            "folder": "bittorrent-ip",
-            "formats": [
-                "csvgz"
-            ],
-            "open": false,
-            "update_frequency": "daily",
-            "docs": "https://docs.internetdata.io/database/bittorrent-ip",
-            "page": "https://internetdata.io/databases/bittorrent-ip",
-            "sample": {
-                "cut": "2026-12-14",
-                "rows": 100,
-                "files": {
-                    "csv": "bittorrent-ip/bittorrent_ip_v1.sample.csv",
-                    "csvgz": "bittorrent-ip/bittorrent_ip_v1.sample.csv.gz"
-                }
-            },
-            "database": {
-                "entries": 111035294,
-                "size": {
-                    "csvgz": 1540558040
-                }
-            },
-            "columns": {
-                "csvgz": [
-                    {
-                        "name": "ip",
-                        "type": "ipaddress"
-                    },
-                    {
-                        "name": "verified",
-                        "type": "boolean"
-                    },
-                    {
-                        "name": "id_matches_ip",
-                        "type": "boolean"
-                    },
-                    {
-                        "name": "first_seen",
-                        "type": "date"
-                    },
-                    {
-                        "name": "last_seen",
-                        "type": "date"
-                    },
-                    {
-                        "name": "last_reachable",
-                        "type": "date"
-                    },
-                    {
-                        "name": "days_seen",
-                        "type": "integer"
-                    },
-                    {
-                        "name": "num_ports",
-                        "type": "integer"
-                    },
-                    {
-                        "name": "peak_num_ports",
-                        "type": "integer"
-                    },
-                    {
-                        "name": "indexer",
-                        "type": "boolean"
-                    },
-                    {
-                        "name": "clients",
-                        "type": "string"
-                    }
-                ]
-            }
-        },
-        {
             "id": "domain_list_v1",
             "name": "Domain List",
             "summary": "Every registered domain in the generic top-level domains, .com, .net and .org among them, and in .fr, .se, .sk and a few other country codes, with the domains in use under the rest, .de and .uk among them, one name per row.",
@@ -4182,7 +3923,7 @@
             "docs": "https://docs.internetdata.io/database/domain-list",
             "page": "https://internetdata.io/databases/domain-list",
             "sample": {
-                "cut": "2026-12-08",
+                "cut": "2026-12-15",
                 "rows": 100,
                 "files": {
                     "csv": "domain-list/domain_list_v1.sample.csv",
@@ -4190,9 +3931,9 @@
                 }
             },
             "database": {
-                "entries": 370145976,
+                "entries": 373145341,
                 "size": {
-                    "csvgz": 1508783956
+                    "csvgz": 1520812379
                 }
             },
             "columns": {
@@ -4747,6 +4488,381 @@
                     },
                     {
                         "name": "confidence",
+                        "type": "string"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "ssh_ip_v1",
+            "name": "SSH IP",
+            "summary": "Every host that completed an SSH handshake on TCP port 22, with its server banner and host-key fingerprint.",
+            "folder": "ssh-ip",
+            "formats": [
+                "csvgz"
+            ],
+            "open": false,
+            "update_frequency": "weekly",
+            "docs": "https://docs.internetdata.io/database/ssh-ip",
+            "page": "https://internetdata.io/databases/ssh-ip",
+            "sample": {
+                "cut": "2026-12-12",
+                "rows": 100,
+                "files": {
+                    "csv": "ssh-ip/ssh_ip_v1.sample.csv",
+                    "csvgz": "ssh-ip/ssh_ip_v1.sample.csv.gz"
+                }
+            },
+            "database": {
+                "entries": 25509053,
+                "size": {
+                    "csvgz": 1056484147
+                }
+            },
+            "columns": {
+                "csvgz": [
+                    {
+                        "name": "ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "port",
+                        "type": "integer"
+                    },
+                    {
+                        "name": "banner",
+                        "type": "string"
+                    },
+                    {
+                        "name": "host_key_fp",
+                        "type": "string"
+                    },
+                    {
+                        "name": "session_ok",
+                        "type": "boolean"
+                    },
+                    {
+                        "name": "first_seen",
+                        "type": "date"
+                    },
+                    {
+                        "name": "last_seen",
+                        "type": "date"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "smtp_ip_v1",
+            "name": "SMTP IP",
+            "summary": "Every host that returned an SMTP greeting on TCP port 587, with the greeting banner.",
+            "folder": "smtp-ip",
+            "formats": [
+                "csvgz"
+            ],
+            "open": false,
+            "update_frequency": "weekly",
+            "docs": "https://docs.internetdata.io/database/smtp-ip",
+            "page": "https://internetdata.io/databases/smtp-ip",
+            "sample": {
+                "cut": "2026-12-12",
+                "rows": 100,
+                "files": {
+                    "csv": "smtp-ip/smtp_ip_v1.sample.csv",
+                    "csvgz": "smtp-ip/smtp_ip_v1.sample.csv.gz"
+                }
+            },
+            "database": {
+                "entries": 3308043,
+                "size": {
+                    "csvgz": 55319727
+                }
+            },
+            "columns": {
+                "csvgz": [
+                    {
+                        "name": "ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "port",
+                        "type": "integer"
+                    },
+                    {
+                        "name": "banner",
+                        "type": "string"
+                    },
+                    {
+                        "name": "session_ok",
+                        "type": "boolean"
+                    },
+                    {
+                        "name": "first_seen",
+                        "type": "date"
+                    },
+                    {
+                        "name": "last_seen",
+                        "type": "date"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "dns_resolver_ip_v1",
+            "name": "DNS Resolver IP",
+            "summary": "Every host answering DNS on UDP port 53, flagged for recursion and whether it is a working open resolver.",
+            "folder": "dns-resolver-ip",
+            "formats": [
+                "csvgz"
+            ],
+            "open": false,
+            "update_frequency": "weekly",
+            "docs": "https://docs.internetdata.io/database/dns-resolver-ip",
+            "page": "https://internetdata.io/databases/dns-resolver-ip",
+            "sample": {
+                "cut": "2026-12-12",
+                "rows": 100,
+                "files": {
+                    "csv": "dns-resolver-ip/dns_resolver_ip_v1.sample.csv",
+                    "csvgz": "dns-resolver-ip/dns_resolver_ip_v1.sample.csv.gz"
+                }
+            },
+            "database": {
+                "entries": 6767585,
+                "size": {
+                    "csvgz": 40029852
+                }
+            },
+            "columns": {
+                "csvgz": [
+                    {
+                        "name": "ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "port",
+                        "type": "integer"
+                    },
+                    {
+                        "name": "recursion_available",
+                        "type": "boolean"
+                    },
+                    {
+                        "name": "rcode",
+                        "type": "integer"
+                    },
+                    {
+                        "name": "answer_correct",
+                        "type": "boolean"
+                    },
+                    {
+                        "name": "first_seen",
+                        "type": "date"
+                    },
+                    {
+                        "name": "last_seen",
+                        "type": "date"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "web_ip_v1",
+            "name": "Web IP",
+            "summary": "Every host that answered a TLS handshake or HTTP request on TCP port 443 or 80, with the TLS certificate, JA3S, HTTP Server header, status, redirect, cookie names and page title.",
+            "folder": "web-ip",
+            "formats": [
+                "csvgz"
+            ],
+            "open": false,
+            "update_frequency": "weekly",
+            "docs": "https://docs.internetdata.io/database/web-ip",
+            "page": "https://internetdata.io/databases/web-ip",
+            "sample": {
+                "cut": "2026-12-12",
+                "rows": 100,
+                "files": {
+                    "csv": "web-ip/web_ip_v1.sample.csv",
+                    "csvgz": "web-ip/web_ip_v1.sample.csv.gz"
+                }
+            },
+            "database": {
+                "entries": 89897297,
+                "size": {
+                    "csvgz": 4116577085
+                }
+            },
+            "columns": {
+                "csvgz": [
+                    {
+                        "name": "ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "port",
+                        "type": "integer"
+                    },
+                    {
+                        "name": "tls_ok",
+                        "type": "boolean"
+                    },
+                    {
+                        "name": "session_ok",
+                        "type": "boolean"
+                    },
+                    {
+                        "name": "status_code",
+                        "type": "integer"
+                    },
+                    {
+                        "name": "server",
+                        "type": "string"
+                    },
+                    {
+                        "name": "location",
+                        "type": "string"
+                    },
+                    {
+                        "name": "title",
+                        "type": "string"
+                    },
+                    {
+                        "name": "set_cookie_names",
+                        "type": "string"
+                    },
+                    {
+                        "name": "cert_subject_cn",
+                        "type": "string"
+                    },
+                    {
+                        "name": "cert_subject_o",
+                        "type": "string"
+                    },
+                    {
+                        "name": "cert_issuer_dn",
+                        "type": "string"
+                    },
+                    {
+                        "name": "cert_sans",
+                        "type": "string"
+                    },
+                    {
+                        "name": "cert_not_before",
+                        "type": "date"
+                    },
+                    {
+                        "name": "cert_not_after",
+                        "type": "date"
+                    },
+                    {
+                        "name": "cert_fp_sha256",
+                        "type": "string"
+                    },
+                    {
+                        "name": "cert_self_signed",
+                        "type": "boolean"
+                    },
+                    {
+                        "name": "cert_browser_trusted",
+                        "type": "boolean"
+                    },
+                    {
+                        "name": "ja3s",
+                        "type": "string"
+                    },
+                    {
+                        "name": "tls_version",
+                        "type": "string"
+                    },
+                    {
+                        "name": "tls_cipher",
+                        "type": "string"
+                    },
+                    {
+                        "name": "http_version",
+                        "type": "string"
+                    },
+                    {
+                        "name": "first_seen",
+                        "type": "date"
+                    },
+                    {
+                        "name": "last_seen",
+                        "type": "date"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "bittorrent_ip_v1",
+            "name": "BitTorrent IP",
+            "summary": "Every address where a BitTorrent client was seen in the last 90 days, flagged verified or not, with how many clients shared it at once and the codes they identify themselves by.",
+            "folder": "bittorrent-ip",
+            "formats": [
+                "csvgz"
+            ],
+            "open": false,
+            "update_frequency": "daily",
+            "docs": "https://docs.internetdata.io/database/bittorrent-ip",
+            "page": "https://internetdata.io/databases/bittorrent-ip",
+            "sample": {
+                "cut": "2026-12-14",
+                "rows": 100,
+                "files": {
+                    "csv": "bittorrent-ip/bittorrent_ip_v1.sample.csv",
+                    "csvgz": "bittorrent-ip/bittorrent_ip_v1.sample.csv.gz"
+                }
+            },
+            "database": {
+                "entries": 111035294,
+                "size": {
+                    "csvgz": 1540558040
+                }
+            },
+            "columns": {
+                "csvgz": [
+                    {
+                        "name": "ip",
+                        "type": "ipaddress"
+                    },
+                    {
+                        "name": "verified",
+                        "type": "boolean"
+                    },
+                    {
+                        "name": "id_matches_ip",
+                        "type": "boolean"
+                    },
+                    {
+                        "name": "first_seen",
+                        "type": "date"
+                    },
+                    {
+                        "name": "last_seen",
+                        "type": "date"
+                    },
+                    {
+                        "name": "last_reachable",
+                        "type": "date"
+                    },
+                    {
+                        "name": "days_seen",
+                        "type": "integer"
+                    },
+                    {
+                        "name": "num_ports",
+                        "type": "integer"
+                    },
+                    {
+                        "name": "peak_num_ports",
+                        "type": "integer"
+                    },
+                    {
+                        "name": "indexer",
+                        "type": "boolean"
+                    },
+                    {
+                        "name": "clients",
                         "type": "string"
                     }
                 ]

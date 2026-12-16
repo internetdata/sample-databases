@@ -4,6 +4,17 @@
 
 ## Databases
 
+### Geolocation
+
+| Database | What it holds | Formats | Updated |
+| --- | --- | --- | --- |
+| [IP Geolocation](ip-geolocation/) | Every IP range mapped to continent, country, region and city, with the city's coordinates, timezone, postal code and GeoNames ID, an accuracy radius, the date the location last changed, and a US range's DMA code. | CSV, MMDB | Daily |
+| [IP Place](ip-place/) | The venue each IP range serves, from airports and hotels to stadiums and campuses, with its name, brand, point, city and country, an airport's IATA code and a confidence. | CSV, MMDB | Daily |
+| [IP Country](ip-country/) (Open) | Every IP range mapped to its continent and country, each as a code and a name, with its timezone and the country's currency and flag. | CSV, MMDB | Daily |
+| [IP Timezone](ip-timezone/) (Open) | Every IP range mapped to an IANA timezone, with its country. | CSV, MMDB | Daily |
+| [IP Country Flag](ip-country-flag/) (Open) | Every IP range mapped to its country's flag, as an emoji and its Unicode code points. | CSV, MMDB | Daily |
+| [IP Country Currency](ip-country-currency/) (Open) | Every IP range mapped to its country's currency: the code, the name and the symbol. | CSV, MMDB | Daily |
+
 ### Anonymity
 
 | Database | What it holds | Formats | Updated |
@@ -44,16 +55,6 @@
 | [IP Abuse Contact](ip-abuse-contact/) | Who takes abuse reports for every address range, with the email, phone and address. | CSV, MMDB | Daily |
 | [IP RDNS](ip-rdns/) | The reverse DNS name of every IPv4 and IPv6 address that answers a PTR query. | CSV | Weekly |
 
-### Geolocation
-
-| Database | What it holds | Formats | Updated |
-| --- | --- | --- | --- |
-| [IP Geolocation](ip-geolocation/) | Every IP range mapped to continent, country, region and city, with the city's coordinates, timezone, postal code and GeoNames ID, an accuracy radius, the date the location last changed, and a US range's DMA code. | CSV, MMDB | Daily |
-| [IP Country](ip-country/) (Open) | Every IP range mapped to its continent and country, each as a code and a name, with its timezone and the country's currency and flag. | CSV, MMDB | Daily |
-| [IP Timezone](ip-timezone/) (Open) | Every IP range mapped to an IANA timezone, with its country. | CSV, MMDB | Daily |
-| [IP Country Flag](ip-country-flag/) (Open) | Every IP range mapped to its country's flag, as an emoji and its Unicode code points. | CSV, MMDB | Daily |
-| [IP Country Currency](ip-country-currency/) (Open) | Every IP range mapped to its country's currency: the code, the name and the symbol. | CSV, MMDB | Daily |
-
 ### Network
 
 | Database | What it holds | Formats | Updated |
@@ -62,16 +63,6 @@
 | [Satellite IP](satellite-ip/) | Satellite internet address space, with the operator, its orbit and market, the subscribers' country and a confidence. | CSV, MMDB | Daily |
 | [CDN IP](cdn-ip/) | IPs operated by content delivery networks. | CSV, MMDB | Daily |
 | [BGP Route](bgp-route/) | Every announced BGP prefix with its origin AS, collector visibility and RPKI status; multi-origin (MOAS) prefixes kept, one row per origin. | CSV | Daily |
-
-### Services
-
-| Database | What it holds | Formats | Updated |
-| --- | --- | --- | --- |
-| [SSH IP](ssh-ip/) | Every host that completed an SSH handshake on TCP port 22, with its server banner and host-key fingerprint. | CSV | Weekly |
-| [SMTP IP](smtp-ip/) | Every host that returned an SMTP greeting on TCP port 587, with the greeting banner. | CSV | Weekly |
-| [DNS Resolver IP](dns-resolver-ip/) | Every host answering DNS on UDP port 53, flagged for recursion and whether it is a working open resolver. | CSV | Weekly |
-| [Web IP](web-ip/) | Every host that answered a TLS handshake or HTTP request on TCP port 443 or 80, with the TLS certificate, JA3S, HTTP Server header, status, redirect, cookie names and page title. | CSV | Weekly |
-| [BitTorrent IP](bittorrent-ip/) | Every address where a BitTorrent client was seen in the last 90 days, flagged verified or not, with how many clients shared it at once and the codes they identify themselves by. | CSV | Daily |
 
 ### Domain
 
@@ -91,12 +82,22 @@
 | [Reverse MX](reverse-mx/) | Every mail server registered domains name in their own MX records, with how many domains there are and up to 1,000 of them, the most popular first, one mail server per row. | CSV | Weekly |
 | [Disposable Domain](disposable-domain/) | Every domain whose email addresses are disposable, rated high, medium or low, with the first and last day we saw it in use and the providers behind it, one domain per row. | CSV | Daily |
 
+### Services
+
+| Database | What it holds | Formats | Updated |
+| --- | --- | --- | --- |
+| [SSH IP](ssh-ip/) | Every host that completed an SSH handshake on TCP port 22, with its server banner and host-key fingerprint. | CSV | Weekly |
+| [SMTP IP](smtp-ip/) | Every host that returned an SMTP greeting on TCP port 587, with the greeting banner. | CSV | Weekly |
+| [DNS Resolver IP](dns-resolver-ip/) | Every host answering DNS on UDP port 53, flagged for recursion and whether it is a working open resolver. | CSV | Weekly |
+| [Web IP](web-ip/) | Every host that answered a TLS handshake or HTTP request on TCP port 443 or 80, with the TLS certificate, JA3S, HTTP Server header, status, redirect, cookie names and page title. | CSV | Weekly |
+| [BitTorrent IP](bittorrent-ip/) | Every address where a BitTorrent client was seen in the last 90 days, flagged verified or not, with how many clients shared it at once and the codes they identify themselves by. | CSV | Daily |
+
 ## Reading a sample
 
 The CSV is gzipped, with a header row:
 
 ```bash
-gunzip -c vpn-ip/vpn_ip_v1.sample.csv.gz | head -3
+gunzip -c ip-geolocation/ip_geolocation_v1.sample.csv.gz | head -3
 ```
 
 The MMDB opens in any MaxMind DB reader through its generic lookup: a GeoIP2 reader's `city()` or `country()` expects MaxMind's own field layout, which ours doesn't follow. In Python, after `pip install maxminddb`:
@@ -104,11 +105,11 @@ The MMDB opens in any MaxMind DB reader through its generic lookup: a GeoIP2 rea
 ```python
 import maxminddb
 
-with maxminddb.open_database("vpn-ip/vpn_ip_v1.sample.mmdb") as db:
-    print(db.get("1.0.7.231"))
+with maxminddb.open_database("ip-geolocation/ip_geolocation_v1.sample.mmdb") as db:
+    print(db.get("1.0.0.0"))
 ```
 
-Or with our free [`mmdb`](https://github.com/internetdata/mmdb) CLI: `mmdb read 1.0.7.231 vpn-ip/vpn_ip_v1.sample.mmdb`.
+Or with our free [`mmdb`](https://github.com/internetdata/mmdb) CLI: `mmdb read 1.0.0.0 ip-geolocation/ip_geolocation_v1.sample.mmdb`.
 
 Both formats hold every value as text: a number or a date is a string, and an empty field is an empty string. The plain `.csv` beside each sample is the same rows ungzipped, which GitHub shows as a table. `datasets.json` lists every sample with its columns and files, for tooling.
 

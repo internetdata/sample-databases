@@ -1,0 +1,101 @@
+start_ip,end_ip,category,name,brand,latitude,longitude,city,country,iata,confidence
+1.1.176.89,1.1.176.89,government_office,Office of Transport and Traffic Policy and Planning (OTP),,,,Bangkok,TH,,high
+12.7.141.16,12.7.141.23,casino,SAN PASQUAL CASINO DEVELOPMENT G,,,,Valley Center,US,,high
+12.44.120.160,12.44.120.175,bank,FIRST NATIONAL BANK OF GRANBUR,,,,Cleburne,US,,high
+12.146.111.216,12.146.111.223,retail,GETHSEMANE GARDEN CENTER,,,,Chicago,US,,high
+12.192.170.168,12.192.170.175,clinic,FAST PACE URGENT CARECO TELLE,,,,Clarksville,US,,high
+12.236.187.0,12.236.187.127,hotel,HILTON PALM BEACH AIRPORT - P,,,,Lake Clarke Shores,US,,high
+24.43.201.232,24.43.201.239,veterinary,WAIPAHU WAIKELE PET HOSPITAL,,,,Honolulu,US,,high
+24.240.121.192,24.240.121.207,retail,Welders Supply Company,,,,Beloit,US,,high
+37.16.68.56,37.16.68.63,school,Gewerbeschule Buehl,,,,Karlsruhe,DE,,high
+40.129.205.40,40.129.205.47,bank,FNB 2026 WATSONTOWN,,,,Ephrata,US,,high
+40.135.116.146,40.135.116.147,library,SUWANNEE REGIONAL LIBRARY,,,,Live Oak,US,,medium
+40.140.205.212,40.140.205.215,clinic,PARAGON LABORATORIES,,,,Torrance,US,,high
+46.144.208.232,46.144.208.239,government_office,Gemeente Helmond,,,,Helmond,NL,,medium
+47.225.192.248,47.225.192.255,car_dealer,KLEIN AUTOMOTIVE,,,,Winneconne,US,,high
+50.192.0.0,50.192.0.7,school,LLEWELYN SCHL,,,,Harrisburg,US,,high
+58.222.12.192,58.222.12.195,retail,"Taizhou Guomei Electrical Appliances Co., Ltd",,,,Taizhou,CN,,high
+61.155.86.64,61.155.86.71,hotel,"nantong huaneng hotel co,ltd",,,,Nantong,CN,,high
+62.119.151.160,62.119.151.175,retail,Hunkemoller Sweden AB,,,,Solna,SE,,high
+63.139.115.172,63.139.115.175,bank,FIRST CORNERSTONE BANK - RIDLEY,,,,Folsom,US,,high
+64.24.61.100,64.24.61.103,car_dealer,BEAMAN DODGE,,,,Murfreesboro,US,,high
+64.166.105.64,64.166.105.71,school,Holy Family High School,,,,Plano,US,,high
+65.37.235.72,65.37.235.79,retail,Cartridge World,,,,Houma,US,,high
+65.197.173.128,65.197.173.159,clinic,Northwest Medical Specialties,,,,Reno,US,,high
+66.19.223.124,66.19.223.125,bank,REGIONS TN2040 CORDOVA TRINITY SDWAN,,,,Memphis,US,,high
+66.155.165.244,66.155.165.247,clinic,"DEVELOPMENTAL DISABILITIES INSTITUTE, INC - HOLLYWOOD",,,,Smithtown,US,,high
+67.53.63.104,67.53.63.111,golf_course,OLOMANA GOLF COURSE,,,,Waimanalo,US,,high
+67.214.231.168,67.214.231.175,retail,Mega Diamond,,,,Provo,US,,high
+68.253.234.192,68.253.234.199,grocery_store,NABALI S FRIENDLY I G A,,,,Plano,US,,high
+69.174.141.196,69.174.141.199,car_dealer,ADVANTAGE FORD-LINCOLN INC,,,,Connersville,US,,high
+70.63.114.128,70.63.114.135,sports_center,"TRU TAEKWONDO CENTER, LLC",,,,Winston-Salem,US,,high
+70.245.90.64,70.245.90.127,clinic,River Oaks Imaging,,,,Houston,US,,high
+71.154.128.152,71.154.128.159,retail,AUTOZONE 5454,,,,Irvine,US,,high
+72.164.244.160,72.164.244.175,coworking_space,CLINTON-COSTILLA CENTER COWORK,,,,Greenwood Village,US,,high
+74.143.228.224,74.143.228.231,nursing_home,Evansville Protestant Home,,37.96216,-87.50541,Evansville,US,,high
+75.51.62.0,75.51.62.7,self_storage,STORAGEMART,,,,Chicago,US,,high
+75.150.116.104,75.150.116.111,police_station,BELMONT POLICE DEPT,,,,Boston,US,,high
+76.209.201.112,76.209.201.119,clinic,HEALTH CARE CLINIC OF SABINAL,,,,Plano,US,,high
+77.60.224.116,77.60.224.119,restaurant,Abm Food Jan van Galenstraat h.o.d.n. Febo,,,,Amsterdam,NL,,high
+80.21.43.96,80.21.43.111,car_dealer,MONDO AUTO S.R.L.,,,,Rome,IT,,high
+81.80.219.31,81.80.219.31,government_office,MAIRIE DE SARZEAU,,,,Paris,FR,,high
+82.132.61.76,82.132.61.79,school,Podrucna skola Benicanci,,,,Zagreb,HR,,high
+83.212.248.32,83.212.248.63,hospital,424 Geniko Stratiotiko Nosokomeio Ekpaideuseos,,,,Athens,GR,,high
+85.125.127.8,85.125.127.15,training_center,Vitalakademie LINZ,,,,Linz,AT,,high
+88.37.50.0,88.37.50.7,government_office,COMUNE DI CARIGNANO,,,,Rome,IT,,high
+89.6.228.172,89.6.228.175,clinic,CENTRO MEDICO MAR MENOR SL,,,,Barcelona,ES,,high
+90.85.78.49,90.85.78.49,retail,GALERIES BARTOUX,,,,Paris,FR,,high
+91.103.199.216,91.103.199.223,hospital,NII Detskoy Oncologii,,,,Moscow,RU,,high
+92.68.170.248,92.68.170.251,police_station,Politie regio utrecht,,,,Utrecht,NL,,medium
+93.43.80.152,93.43.80.175,government_office,Comune di Cassano Magnago,,45.67773,8.83192,Cassano Magnago,IT,,high
+95.50.138.84,95.50.138.84,bank,Bank Spółdzielczy w Ustroniu,,,,Warsaw,PL,,high
+97.75.115.156,97.75.115.159,school,McKinney Independent School District,,,,McKinney,US,,medium
+99.18.153.104,99.18.153.111,clinic,MEDWORKS NEW LENOX,,,,Plano,US,,high
+99.71.246.112,99.71.246.119,retail,WISCONSIN GARDEN & PET SUPPLY,,,,Milwaukee,US,,high
+99.152.191.144,99.152.191.151,restaurant,DUNKIN DOUGHNUTS,,,,Chicago,US,,high
+104.235.0.64,104.235.0.79,hotel,R and W Hotels - Blennerhassett Hotel,,,,Parkersburg,US,,high
+109.3.144.64,109.3.144.95,hospital,CENTRE HOSPITALIER BOURG ST MA,,,,Paris,FR,,high
+118.174.28.64,118.174.28.67,government_office,"Doklum Subdistrict Administration Organization,Phuket Province",,,,Phuket,TH,,high
+122.146.172.80,122.146.172.95,car_dealer,"CentralMotorCo.,Ltd.",,,,Taipei,TW,,high
+124.115.193.146,124.115.193.146,hospital,延安市宝塔区人民医院,,,,Xi’an,CN,,high
+138.152.202.0,138.152.207.255,military_base,United States Department of Defense (DoD),,,,Columbus,US,,medium
+150.214.223.0,150.214.223.255,university,Universidad de Almeria,,,,Sevilla,ES,,high
+162.17.153.136,162.17.153.143,casino,BINGO CITY,,,,Detroit,US,,high
+172.6.0.176,172.6.0.183,campground,ANAHEIM R**V VILLAGE,,,,Irvine,US,,high
+173.95.111.0,173.95.111.7,sports_center,ROWAN CABARRUS YMCA I,,,,Charlotte,US,,high
+173.231.118.248,173.231.118.255,coworking_space,"Le tier lieu, coop de solidarite",,,,Montréal,CA,,high
+178.239.108.232,178.239.108.235,grocery_store,Sainsburys Coventry,,,,Coventry,GB,,high
+184.74.228.80,184.74.228.87,school,Churchill School,,40.76261,-73.9874,New York,US,,high
+187.19.221.194,187.19.221.195,university,Universidade Federal Rural do Semi-Árido,,-5.20426,-37.32477,Mossoró,BR,,high
+188.205.112.60,188.205.112.63,conference_center,Amsterdam Rai,,52.34123,4.88991,AMSTERDAM,NL,,high
+190.216.83.236,190.216.83.239,government_office,PODER JUDICIAL CONSEJO DE LA MAGISTRATURA,,,,Buenos Aires,AR,,medium
+193.128.168.64,193.128.168.127,sports_center,Icon Fitness Lifestyle Ltd,,,,London,GB,,high
+194.122.199.72,194.122.199.79,bakery,Pita Bakkerij Cairo,,,,Rotterdam,NL,,high
+195.13.168.96,195.13.168.127,school,drabesu internatskola,,,,Riga,LV,,high
+195.164.158.152,195.164.158.155,school,SZKO?A PODSTAWOWA NR 6 IM. W?ODZIMIERZA PUCHALSKIEGO W JELENIEJ GÓRZE,,,,Warsaw,PL,,high
+198.0.190.160,198.0.190.167,clinic,FAIRFIELD COUNTY BARIATRI,,,,Boston,US,,high
+200.54.64.80,200.54.64.87,school,Instituto Nacional SEK,,,,Santiago,CL,,high
+202.82.11.96,202.82.11.111,school,CCC Kwei Wah Shan Sch,,,,Hong Kong,HK,,high
+204.108.174.0,204.108.175.255,university,Pennsylvania Western University,,,,California,US,,high
+207.10.126.20,207.10.126.23,clinic,THC - BAYLOR OB'S - VOICE,,,,Fort Worth,US,,high
+208.67.140.0,208.67.143.255,school,Lincoln Intermediate Unit 12,,,,New Oxford,US,,medium
+209.74.215.0,209.74.215.127,government_office,Garfield County,,,,Pomeroy,US,,high
+209.214.180.200,209.214.180.207,clinic,"KIDZ MEDICAL SERVICES, INC",,,,Boca Raton,US,,high
+211.98.72.128,211.98.72.159,police_station,Police of railway in Shenzhen,,,,Shenzhen,CN,,high
+212.213.209.32,212.213.209.47,sports_center,Varsinais-Suomen Ajoharjoittelurata Oy,,,,Helsinki,FI,,high
+213.124.3.200,213.124.3.207,gym,Sportcentrum Haren Body-Fit,,,,Amsterdam,NL,,high
+216.47.253.232,216.47.253.239,bank,ENTERPRISE CREDIT UNION,,,,Elm Grove,US,,high
+216.253.37.48,216.253.37.63,car_services,RWT Midway Auto Supply,,,,Dallas,US,,high
+217.180.234.224,217.180.234.231,government_office,VILLAGE OF NORTH AURORA- SILO,,,,North Aurora,US,,high
+218.92.38.60,218.92.38.63,school,Lianyungang Punan Middle School,,,,Lianyungang,CN,,high
+222.66.42.240,222.66.42.243,government_office,Shanghai Administration Of Industry And Commerce,,,,Shanghai,CN,,high
+2001:a17:3d25:5d00::,2001:a17:3d25:5dff:ffff:ffff:ffff:ffff,school,TECHNIKUM ZAK?ADU DOSKONALENIA ZAWODOWEGO IM.JANA KILI?SKIEGO W ZAMO?CIU,,,,Warsaw,PL,,high
+2001:1890:13d4:9d00::,2001:1890:13d4:9dff:ffff:ffff:ffff:ffff,military_base,US ARMY COE AUTOMATN PRG,,,,Santa Monica,US,,high
+2001:1890:1875:1300::,2001:1890:1875:13ff:ffff:ffff:ffff:ffff,car_dealer,DEALERS AUTO AUCTION,,,,Athens,US,,high
+2001:1890:1e56:3d00::,2001:1890:1e56:3dff:ffff:ffff:ffff:ffff,government_office,STATE OF CA-CALIFORNIA GOVERN,,,,Southfield,US,,medium
+2001:1890:2034:8a00::,2001:1890:2034:8aff:ffff:ffff:ffff:ffff,hotel,SHRIJI BARON CULLMAN LLC,,,,Cullman,US,,high
+2003:d2:c81d::,2003:d2:c81d:ffff:ffff:ffff:ffff:ffff,hospital,Klinikum u. Seniorenzentrum Itzehoe,,,,Itzehoe,DE,,high
+2600:5c00:63aa::,2600:5c00:63aa:ffff:ffff:ffff:ffff:ffff,school,HARKHAM HILLEL HEBREW ACADEMY,,,,Santa Monica,US,,high
+2600:6c18:47c::,2600:6c18:47c:ffff:ffff:ffff:ffff:ffff,bank,THE STATE BANK TSBK2263,,,,Fenton,US,,high
+2605:ed00:35d0::,2605:ed00:35d0:ffff:ffff:ffff:ffff:ffff,hotel,SUE LODGING,,,,Beaumont,US,,high
+2a00:2381:b61:100::,2a00:2381:b61:ffff:ffff:ffff:ffff:ffff,bank,0300325636-Triodos Bank,,,,London,GB,,high
