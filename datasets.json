@@ -2449,7 +2449,7 @@
             "docs": "https://docs.internetdata.io/database/domain-ip-ranges/domain-ip-ranges-alias",
             "page": "https://internetdata.io/databases/domain-ip-ranges#domain-ip-ranges-alias",
             "sample": {
-                "cut": "2026-12-09",
+                "cut": "2026-12-16",
                 "rows": 100,
                 "files": {
                     "csv": "domain-ip-ranges-alias/domain_ip_ranges_alias_v1.sample.csv",
@@ -2457,9 +2457,9 @@
                 }
             },
             "database": {
-                "entries": 522067,
+                "entries": 579567,
                 "size": {
-                    "csvgz": 4353696
+                    "csvgz": 4832690
                 }
             },
             "columns": {
@@ -3958,7 +3958,7 @@
             "docs": "https://docs.internetdata.io/database/newly-registered-domains",
             "page": "https://internetdata.io/databases/newly-registered-domains",
             "sample": {
-                "cut": "2026-12-09",
+                "cut": "2026-12-16",
                 "rows": 100,
                 "files": {
                     "csv": "newly-registered-domains/newly_registered_domains_v1.sample.csv",
@@ -3966,9 +3966,9 @@
                 }
             },
             "database": {
-                "entries": 2359186,
+                "entries": 6089747,
                 "size": {
-                    "csvgz": 32818650
+                    "csvgz": 87004304
                 }
             },
             "columns": {

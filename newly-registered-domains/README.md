@@ -7,8 +7,8 @@ Every domain added to the generic top-level domains in the last 30 days, updated
 | ID | `newly_registered_domains_v1` |
 | Formats | `csvgz` |
 | Update frequency | Daily |
-| Full database | 2,359,186 entries, 31.3 MB as CSV, on 2026-12-09 |
-| This sample | 100 rows from the 2026-12-09 build |
+| Full database | 6,089,747 entries, 83.0 MB as CSV, on 2026-12-16 |
+| This sample | 100 rows from the 2026-12-16 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Newly+Registered+Domains+Database+evaluation&products=Newly+Registered+Domains+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=newly-registered-domains) |
 | Docs | [docs.internetdata.io/database/newly-registered-domains](https://docs.internetdata.io/database/newly-registered-domains?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=newly-registered-domains) |
 
@@ -29,13 +29,13 @@ Names are lowercase, one label under their TLD, or two under .name. Internationa
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `domain` | `string` | The registered domain, lowercase, internationalized names in punycode (xn--). | `000-111.com` |
-| `tld` | `string` | Its generic top-level domain, lowercase, punycode for an internationalized one. | `com` |
-| `added` | `date` | The UTC day our daily copy of its zone file first listed it, this time. For a new name, the day it was registered or the next. | `2026-12-09` |
-| `removed` | `date` | The first day our daily copy of its zone file no longer listed it: deleted, or suspended on a registry hold, as a takedown is. Empty while it is listed. |  |
-| `prev_seen` | `date` | The newest day a zone file listed it before this return: a dropped name registered again, or one back from a hold. Empty for a name no zone file listed since 2026-01-15. | `2026-10-26` |
-| `ns` | `string` | Its nameservers on the day it was added, pipe-separated, sorted, lowercase. | `ns1.taoa.com\|ns2.taoa.com` |
-| `a` | `string` | The IPv4 addresses its apex resolves to, following any CNAME, pipe-separated, from our newest answer. Empty until it is asked, or when it has none. | `23.227.38.36` |
+| `domain` | `string` | The registered domain, lowercase, internationalized names in punycode (xn--). | `0-05g072-04sc.world` |
+| `tld` | `string` | Its generic top-level domain, lowercase, punycode for an internationalized one. | `world` |
+| `added` | `date` | The UTC day our daily copy of its zone file first listed it, this time. For a new name, the day it was registered or the next. | `2026-12-16` |
+| `removed` | `date` | The first day our daily copy of its zone file no longer listed it: deleted, or suspended on a registry hold, as a takedown is. Empty while it is listed. | `2026-12-13` |
+| `prev_seen` | `date` | The newest day a zone file listed it before this return: a dropped name registered again, or one back from a hold. Empty for a name no zone file listed since 2026-01-15. | `2026-11-02` |
+| `ns` | `string` | Its nameservers on the day it was added, pipe-separated, sorted, lowercase. | `n1.xundns.com\|n2.xundns.com` |
+| `a` | `string` | The IPv4 addresses its apex resolves to, following any CNAME, pipe-separated, from our newest answer. Empty until it is asked, or when it has none. | `166.117.53.61\|99.83.224.181` |
 
 ## The full database
 
