@@ -7,8 +7,8 @@ Every host that completed an SSH handshake on TCP port 22, with its server banne
 | ID | `ssh_ip_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 25,509,053 entries, 1008 MB as CSV, on 2026-12-12 |
-| This sample | 100 rows from the 2026-12-12 build |
+| Full database | 25,285,900 entries, 1008 MB as CSV, on 2026-12-19 |
+| This sample | 100 rows from the 2026-12-19 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=SSH+IP+Database+evaluation&products=SSH+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ssh-ip) |
 | Docs | [docs.internetdata.io/database/ssh-ip](https://docs.internetdata.io/database/ssh-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ssh-ip) |
 
