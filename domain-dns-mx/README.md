@@ -7,8 +7,8 @@ Each domain's mail exchangers from its MX records, with their priorities, one re
 | ID | `domain_dns_mx_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 352,794,729 entries, 2.47 GB as CSV, on 2026-12-13 |
-| This sample | 100 rows from the 2026-12-13 build |
+| Full database | 354,833,442 entries, 2.48 GB as CSV, on 2026-12-20 |
+| This sample | 100 rows from the 2026-12-20 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Domain+DNS+Database+evaluation&products=Domain+DNS+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=domain-dns-mx) |
 | Docs | [docs.internetdata.io/database/domain-dns/domain-dns-mx](https://docs.internetdata.io/database/domain-dns/domain-dns-mx?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=domain-dns-mx) |
 

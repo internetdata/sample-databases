@@ -7,8 +7,8 @@ Every announced IP range registered domains resolve to, with its AS, how many do
 | ID | `reverse_ip_range_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 397,079 entries, 200 MB as CSV, on 2026-12-13 |
-| This sample | 100 rows from the 2026-12-13 build |
+| Full database | 398,991 entries, 200 MB as CSV, on 2026-12-20 |
+| This sample | 100 rows from the 2026-12-20 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Reverse+IP+Range+Database+evaluation&products=Reverse+IP+Range+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-ip-range) |
 | Docs | [docs.internetdata.io/database/reverse-ip-range](https://docs.internetdata.io/database/reverse-ip-range?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-ip-range) |
 

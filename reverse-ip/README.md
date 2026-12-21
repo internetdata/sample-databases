@@ -7,8 +7,8 @@ Every IP address registered domains resolve to, with how many there are and up t
 | ID | `reverse_ip_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 46,840,418 entries, 2.07 GB as CSV, on 2026-12-13 |
-| This sample | 100 rows from the 2026-12-13 build |
+| Full database | 47,397,928 entries, 2.09 GB as CSV, on 2026-12-20 |
+| This sample | 100 rows from the 2026-12-20 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Reverse+IP+Database+evaluation&products=Reverse+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-ip) |
 | Docs | [docs.internetdata.io/database/reverse-ip](https://docs.internetdata.io/database/reverse-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-ip) |
 

@@ -7,8 +7,8 @@ Every AS whose addresses registered domains resolve to, with how many domains th
 | ID | `reverse_asn_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 53,311 entries, 37.5 MB as CSV, on 2026-12-13 |
-| This sample | 100 rows from the 2026-12-13 build |
+| Full database | 53,400 entries, 37.6 MB as CSV, on 2026-12-20 |
+| This sample | 100 rows from the 2026-12-20 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Reverse+ASN+Database+evaluation&products=Reverse+ASN+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-asn) |
 | Docs | [docs.internetdata.io/database/reverse-asn](https://docs.internetdata.io/database/reverse-asn?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-asn) |
 
@@ -35,9 +35,9 @@ Reverse ASN was named ASN Hosted Domains until December 2, 2026. Its old ID, `as
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `asn` | `integer` | The Autonomous System Number. | `2` |
-| `total` | `integer` | How many registered domains resolve to an address the AS announces, through their own A or AAAA record or their www host's, each counted once. | `11` |
-| `domains` | `string` | Those domains, comma-separated, the most popular first: all of them, or the 1,000 most popular where there are more. Lowercase, internationalized names in punycode (xn--). | `gals-telecom.ru,skagp.ru,infranet.ru,skk...` |
+| `asn` | `integer` | The Autonomous System Number. | `1` |
+| `total` | `integer` | How many registered domains resolve to an address the AS announces, through their own A or AAAA record or their www host's, each counted once. | `1` |
+| `domains` | `string` | Those domains, comma-separated, the most popular first: all of them, or the 1,000 most popular where there are more. Lowercase, internationalized names in punycode (xn--). | `teknet.net.br` |
 
 ## The full database
 

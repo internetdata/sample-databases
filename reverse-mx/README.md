@@ -7,8 +7,8 @@ Every mail server registered domains name in their own MX records, with how many
 | ID | `reverse_mx_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 51,739,067 entries, 531 MB as CSV, on 2026-12-13 |
-| This sample | 100 rows from the 2026-12-13 build |
+| Full database | 51,926,943 entries, 533 MB as CSV, on 2026-12-20 |
+| This sample | 100 rows from the 2026-12-20 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Reverse+MX+Database+evaluation&products=Reverse+MX+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-mx) |
 | Docs | [docs.internetdata.io/database/reverse-mx](https://docs.internetdata.io/database/reverse-mx?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-mx) |
 

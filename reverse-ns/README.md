@@ -7,8 +7,8 @@ Every nameserver registered domains name in their own NS records, with how many 
 | ID | `reverse_ns_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 3,270,615 entries, 405 MB as CSV, on 2026-12-13 |
-| This sample | 100 rows from the 2026-12-13 build |
+| Full database | 3,284,158 entries, 404 MB as CSV, on 2026-12-20 |
+| This sample | 100 rows from the 2026-12-20 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Reverse+NS+Database+evaluation&products=Reverse+NS+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-ns) |
 | Docs | [docs.internetdata.io/database/reverse-ns](https://docs.internetdata.io/database/reverse-ns?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-ns) |
 
