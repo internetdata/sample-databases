@@ -7,8 +7,8 @@ Every IP range mapped to its country's currency: the code, the name and the symb
 | ID | `ip_country_currency_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 972,381 entries, 6.98 MB as CSV and 4.00 MB as MMDB, on 2026-12-15 |
-| This sample | 100 rows from the 2026-12-15 build |
+| Full database | 939,049 entries, 6.76 MB as CSV and 4.01 MB as MMDB, on 2026-12-22 |
+| This sample | 100 rows from the 2026-12-22 build |
 | License | This sample and the full database: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Docs | [docs.internetdata.io/database/ip-country-currency](https://docs.internetdata.io/database/ip-country-currency?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country-currency) |
 

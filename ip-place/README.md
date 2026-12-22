@@ -26,7 +26,7 @@ Ranges that serve one place, each with the kind of place, its name and brand, it
 
 `in_flight` is Wi-Fi on an aircraft and `at_sea` Wi-Fi on a ship, so their rows carry no name, city or country. `hotspot` is a venue's guest Wi-Fi gateway whose venue isn't named. Places of worship (`mosque`, `church`, `synagogue`, `temple` and `place_of_worship`), schools from preschool to high school, hospitals, clinics, dentists and nursing homes, police and fire stations, prisons and military bases, and government offices, courthouses, embassies and post offices each have a category. A row names the place, never anyone on its network.
 
-`confidence` is `high` where the range serves the place named. `medium` is less certain: an operator's network that may serve any of its sites, such as an airport authority's, a school district's, a health system's or a city government's, a hotspot, or a satellite range that may carry other traffic too. Filter on `high` where a false positive costs you more than a miss.
+`confidence` is how certain it is that the range serves the place: `high` when it surely does, and `medium` when it likely does. Filter on `high` where a false positive costs you more than a miss.
 
 The lookup API answers it too. From Starter, an address lookup's `is_place` says whether the address's range serves a place; from Scale, `place` names it with these columns, less the coordinates, which Max adds, `null` where they aren't known.
 
@@ -127,8 +127,8 @@ The lookup API answers it too. From Starter, an address lookup's `is_place` says
 
 | Value | Description |
 | --- | --- |
-| `high` | The place is named in the range's own registration or by the names its addresses answer to. |
-| `medium` | The place is inferred from the equipment seen on the address, or the range belongs to a network that serves such places without naming one. |
+| `high` | We are sure the range serves the place. |
+| `medium` | The range likely serves the place, less certainly than a high range. |
 
 ### MMDB (`mmdb`)
 

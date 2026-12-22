@@ -1,101 +1,101 @@
 start_ip,end_ip,prefix,asn,name,domain,type,country,rpki_status
 1.0.0.0,1.0.0.255,1.0.0.0/24,13335,"Cloudflare, Inc.",cloudflare.com,hosting,US,valid
-5.104.207.0,5.104.207.255,5.104.207.0/24,31363,"JSC ""ER-Telecom Holding""",ertelecom.ru,isp,RU,not_found
-13.140.48.0,13.140.48.255,13.140.48.0/24,216253,Interhive OU,interhive.org,business,EE,valid
-23.36.68.0,23.36.71.255,23.32.0.0/11,20940,Akamai International B.V.,akamai.com,hosting,NL,valid
-24.120.48.0,24.120.51.255,24.120.48.0/22,22773,"Cox Communications, LLC",cox.com,isp,US,valid
-32.139.237.0,32.139.237.255,32.139.237.0/24,2686,"AT&T Enterprises, LLC",att.com,isp,US,valid
-37.131.196.0,37.131.197.255,37.131.196.0/23,48524,"INTERRA telecommunications group, Ltd.",interra.ru,isp,RU,not_found
-38.134.233.0,38.134.233.255,38.134.233.0/24,20421,First Technology Federal Credit Union,firsttechfed.com,business,US,not_found
-41.90.208.0,41.90.208.255,41.90.208.0/24,33771,Safaricom Limited,safaricom.co.ke,isp,KE,valid
-45.2.244.0,45.2.244.255,45.2.244.0/24,7311,Frontier Networks Inc,frontiernetworks.ca,isp,CA,valid
-45.160.232.0,45.160.233.255,45.160.232.0/23,268429,SISTELBRAS TELECOM,,isp,BR,not_found
-46.28.136.0,46.28.136.255,46.28.136.0/23,51407,Mada Al-Arab General Services Company,mada.ps,isp,PS,invalid:length
-49.248.119.0,49.248.119.255,49.248.119.0/24,17762,Tata Teleservices Maharashtra Ltd,tatatel.co.in,isp,IN,valid
-58.155.50.0,58.155.50.255,58.155.50.0/24,4538,China Education and Research Network Center,cernet.edu.cn,education,CN,valid
-62.73.70.0,62.73.70.255,62.73.64.0/18,8866,Vivacom Bulgaria EAD,vivacom.bg,isp,BG,valid
-64.144.56.0,64.144.56.255,64.144.56.0/24,7459,"Grande Communications Networks, LLC",grandecom.com,isp,US,valid
-66.162.49.0,66.162.49.255,66.162.49.0/24,3356,"Level 3 Parent, LLC",lumen.com,isp,US,not_found
-69.5.28.0,69.5.31.255,69.5.24.0/21,150436,Byteplus Pte. Ltd.,byteplus.com,hosting,SG,valid
-71.67.156.0,71.67.159.255,71.67.156.0/22,33363,Charter Communications LLC,charter.com,isp,US,valid
-75.106.18.0,75.106.18.255,75.106.18.0/24,7155,"ViaSat,Inc.",viasat.com,isp,US,valid
-79.105.61.0,79.105.61.255,79.105.61.0/24,12389,PJSC Rostelecom,rt.ru,isp,RU,valid
-82.98.89.0,82.98.89.255,82.98.64.0/18,12306,Plus.line AG,plusline.net,hosting,DE,valid
-85.132.85.0,85.132.85.255,85.132.85.0/24,215148,Delta Telecom Ltd,delta-telecom.net,isp,AZ,valid
-89.34.103.0,89.34.103.255,89.34.103.0/24,23470,ReliableSite.Net LLC,reliablesite.net,hosting,US,not_found
-91.206.250.0,91.206.251.255,91.206.250.0/23,47861,Peter E. J. Durieux,eusip.com,hosting,BE,not_found
-93.171.71.0,93.171.71.255,93.171.71.0/24,41124,BTcom Infocommunications Ltd.,btcom.kz,isp,KZ,valid
-95.142.239.0,95.142.239.255,95.142.239.0/24,200370,Farzanegan Pars Communications Company PJS,farzaneganpars.ir,isp,IR,valid
-102.18.161.0,102.18.161.255,102.18.161.0/24,37054,Telecom Malagasy,telma.mg,isp,MG,valid
-103.48.124.0,103.48.124.255,103.48.124.0/24,132557,Sbi Cards And Payment Services Limited,sbicard.com,business,IN,valid
-103.146.222.0,103.146.222.255,103.146.222.0/24,150623,HOSTDZIRE WEB SERVICES PRIVATE LIMITED,hostdzire.com,hosting,IN,valid
-103.244.44.0,103.244.47.255,103.244.44.0/22,2514,"NTT PC Communications, Inc.",nttpc.co.jp,isp,JP,not_found
-106.1.220.0,106.1.220.255,106.1.220.0/24,38841,kbro CO. Ltd.,kbro.com.tw,isp,TW,valid
-109.207.116.0,109.207.116.255,109.207.116.0/24,196740,Teleradiocompany TeleLan LLC,telelan.com.ua,isp,UA,valid
-112.30.16.0,112.30.17.255,112.30.16.0/20,9808,"China Mobile Communications Group Co., Ltd.",chinamobile.com,isp,CN,valid
-115.113.180.0,115.113.180.255,115.113.0.0/16,4755,TATA Communications formerly VSNL is Leading ISP,tatacommunications.com,isp,IN,valid
-117.224.0.0,117.224.15.255,117.224.0.0/20,9829,National Internet Backbone,bsnl.co.in,isp,IN,valid
-120.237.88.0,120.237.88.255,120.237.0.0/16,56040,China Mobile communications corporation,chinamobile.com,isp,CN,valid
-124.29.144.0,124.29.144.255,124.29.144.0/24,24158,"Taiwan Mobile Co., Ltd.",taiwanmobile.com,isp,TW,valid
-130.70.13.0,130.70.13.255,130.70.13.0/24,22985,University of Louisiana at Lafayette,louisiana.edu,education,US,not_found
-136.36.0.0,136.36.15.255,136.36.0.0/20,16591,Google Fiber Inc.,gfiber.com,isp,US,valid
-140.45.24.0,140.45.31.255,140.45.24.0/21,749,United States Department of Defense (DoD),mail.mil,government,US,not_found
-143.46.162.0,143.46.163.255,143.46.0.0/16,1637,"Headquarters, USAISC",army.mil,government,US,not_found
-147.235.93.0,147.235.93.255,147.235.93.0/24,208905,Exelera Telecom Ltd,exelera.net,isp,IL,valid
-151.186.248.0,151.186.248.255,151.186.248.0/24,36692,"Cisco OpenDNS, LLC",opendns.com,hosting,US,valid
-154.68.60.0,154.68.60.255,154.68.60.0/24,29571,Orange Côte d'Ivoire,orange.ci,isp,CI,valid
-156.57.141.0,156.57.141.255,156.57.141.0/24,577,Bell Canada,bell.ca,isp,CA,valid
-159.142.152.0,159.142.152.255,159.142.152.0/24,16524,MetTel,mettel.net,isp,US,not_found
-162.158.196.0,162.158.196.255,162.158.196.0/24,13335,"Cloudflare, Inc.",cloudflare.com,hosting,US,valid
-165.231.106.0,165.231.106.255,165.231.106.0/24,41564,Orion Network Limited,packetexchange.eu,hosting,GB,not_found
-169.239.32.0,169.239.32.255,169.239.32.0/24,37011,Mundo Startel SA,startel.ao,isp,AO,not_found
-172.104.16.0,172.104.31.255,172.104.16.0/20,63949,Akamai Connected Cloud,linode.com,hosting,SG,valid
-174.248.112.0,174.248.115.255,174.192.0.0/10,22394,Verizon Business,verizon.com,isp,US,valid
-177.86.126.0,177.86.126.255,177.86.126.0/24,52571,G2G COM PROD ELETRO E SERV LTDA,g2gtelecom.com.br,isp,BR,not_found
-179.0.159.0,179.0.159.255,179.0.159.0/24,28000,LACNIC Montevideo,lacnic.net,business,UY,valid
-181.60.120.0,181.60.121.255,181.60.120.0/23,10620,Telmex Colombia S.A.,claro.com.co,isp,CO,valid
-183.215.241.0,183.215.241.255,183.215.240.0/22,56047,China Mobile communications corporation,chinamobile.com,isp,CN,valid
-185.55.81.0,185.55.81.255,185.55.81.0/24,8881,1&1 Versatel GmbH,1und1.net,isp,DE,valid
-185.171.228.0,185.171.228.255,185.171.228.0/24,39572,DataWeb Global Group B.V.,advancedhosting.com,hosting,NL,not_found
-186.82.84.0,186.82.84.255,186.82.84.0/24,10620,Telmex Colombia S.A.,claro.com.co,isp,CO,valid
-187.114.208.0,187.114.223.255,187.114.208.0/20,18881,TELEFÔNICA BRASIL S.A,telefonica.com.br,isp,BR,not_found
-188.241.81.0,188.241.81.255,188.241.81.0/24,9009,M247 Europe SRL,m247global.com,hosting,RO,not_found
-190.53.152.0,190.53.152.255,190.53.152.0/24,27773,MILLICOM CABLE EL SALVADOR S.A. DE C.V.,tigo.com,isp,SV,valid
-191.128.52.0,191.128.52.255,191.128.52.0/24,264562,PBR SERVICOS DE TELECOMUNICACOES LTDA,texnet.com.br,isp,BR,not_found
-192.210.45.0,192.210.45.255,192.210.45.0/24,36469,Noble Systems Corporation,noblesys.com,hosting,US,not_found
-193.236.153.0,193.236.153.255,193.236.153.0/24,43887,IGFEJ INST GESTAO FINANCEIRA E EQUIPAMENTOS DA JUSTICA IP,mj.pt,government,PT,valid
-195.62.61.0,195.62.61.255,195.62.61.0/24,62444,Virtal LLC,virtal.ru,business,RU,not_found
-197.42.156.0,197.42.159.255,197.42.156.0/22,8452,Telecom Egypt,te.eg,isp,EG,valid
-198.218.39.0,198.218.39.255,198.218.39.0/24,27138,United States Department of Defense (DoD),mail.mil,government,US,not_found
-200.53.184.0,200.53.184.255,200.53.184.0/24,22011,"Sixsigma Networks Mexico, S.A. de C.V.",kio.tech,hosting,MX,valid
-201.151.188.0,201.151.188.255,201.151.188.0/24,11172,"Alestra, S. de R.L. de C.V.",alestra.mx,isp,MX,valid
-202.114.33.0,202.114.33.255,202.114.33.0/24,4538,China Education and Research Network Center,cernet.edu.cn,education,CN,valid
-203.146.40.0,203.146.42.255,203.146.40.0/22,4750,CS LOXINFO PUBLIC COMPANY LIMITED,csloxinfo.net,isp,TH,valid
-204.235.177.0,204.235.179.255,204.235.176.0/20,216134,ZF Friedrichshafen AG,zf.com,business,DE,valid
-207.34.10.0,207.34.10.255,207.34.10.0/24,16509,"Amazon.com, Inc.",amazon.com,hosting,US,valid
-209.34.252.0,209.34.252.255,209.34.252.0/24,13649,Flexential Colorado Corp.,flexential.com,hosting,US,not_found
-210.177.192.0,210.177.194.255,210.177.128.0/17,4515,PCCW IMS Ltd (PCCW Business Internet Access),hkt-enterprise.com,isp,HK,not_found
-212.136.180.0,212.136.255.255,212.136.0.0/16,702,Verizon Business,verizon.com,isp,US,not_found
-216.66.72.0,216.66.79.255,216.66.72.0/21,6939,Hurricane Electric LLC,he.net,isp,US,valid
-217.172.172.0,217.172.172.255,217.172.172.0/24,29066,velia.net Internetdienste GmbH,velia.net,hosting,DE,valid
-222.122.122.0,222.122.122.255,222.122.122.0/24,4766,Korea Telecom,kt.com,isp,KR,not_found
-2001:559:85e7::,2001:559:85e7:ffff:ffff:ffff:ffff:ffff,2001:559:85e7::/48,33659,"Comcast Cable Communications, LLC",comcast.com,isp,US,valid
-2001:1248:43f3::,2001:1248:43f9:ffff:ffff:ffff:ffff:ffff,2001:1248:43c0::/42,11172,"Alestra, S. de R.L. de C.V.",alestra.mx,isp,MX,valid
-2001:4860:4805::,2001:4860:4805:ffff:ffff:ffff:ffff:ffff,2001:4860:4805::/48,43515,Google Ireland Limited,google.com,hosting,IE,valid
-2401:4900:aa88::,2401:4900:aa88:ffff:ffff:ffff:ffff:ffff,2401:4900:aa88::/48,45609,Bharti Airtel Ltd. AS for GPRS Service,airtel.in,isp,IN,valid
-2402:8780::,2402:8780:fff:ffff:ffff:ffff:ffff:ffff,2402:8780::/32,63859,PT. Eka Mas Republik,myrepublic.co.id,isp,ID,valid
-2405:6e00:25b::,2405:6e00:25b:ffff:ffff:ffff:ffff:ffff,2405:6e00:25b::/48,133612,Vodafone Australia Pty Ltd,vodafone.com.au,isp,AU,not_found
-2408:8956:7240::,2408:8956:724f:ffff:ffff:ffff:ffff:ffff,2408:8956:7240::/44,17622,China Unicom Guangzhou network,chinaunicom.cn,isp,CN,valid
-2409:8962:2b59::,2409:8962:2b7f:ffff:ffff:ffff:ffff:ffff,2409:8962::/32,9808,"China Mobile Communications Group Co., Ltd.",chinamobile.com,isp,CN,valid
-240e:16:b400::,240e:16:b5ff:ffff:ffff:ffff:ffff:ffff,240e:16:b400::/39,38283,CHINANET SiChuan Telecom Internet Data Center,chinatelecom.com.cn,hosting,CN,valid
-2600:6c20:31d::,2600:6c20:31d:ffff:ffff:ffff:ffff:ffff,2600:6c20:31d::/48,20115,Charter Communications LLC,charter.com,isp,US,valid
-2604:2d80:ae00::,2604:2d80:ae7f:ffff:ffff:ffff:ffff:ffff,2604:2d80:ae00::/41,30036,Mediacom Communications Corp,mediacomcc.com,isp,US,valid
-2607:fad8:c8::,2607:fad8:1100:ffff:ffff:ffff:ffff:ffff,2607:fad8::/32,22652,Videotron Ltee,videotron.com,isp,CA,valid
-2801:80:2680::,2801:80:26ff:ffff:ffff:ffff:ffff:ffff,2801:80:2680::/41,263261,TRIBUNAL REGIONAL DO TRABALHO DA 3A REGIAO,trt3.jus.br,government,BR,not_found
-2804:14d:ae91::,2804:14d:ae91:ffff:ffff:ffff:ffff:ffff,2804:14d:ae91::/48,28573,Claro NXT Telecomunicacoes Ltda,claro.com.br,isp,BR,valid
-2804:42a8:401::,2804:42a8:4ff:ffff:ffff:ffff:ffff:ffff,2804:42a8:400::/40,267517,AVIAnet Telecom,avianet.com.br,isp,BR,valid
-2806:20d:507a::,2806:20d:507a:ffff:ffff:ffff:ffff:ffff,2806:20d:507a::/48,32098,Transtelco Inc,transtelco.net,isp,US,valid
-2a01:9700:3d00::,2a01:9700:3d3f:ffff:ffff:ffff:ffff:ffff,2a01:9700:3d00::/40,8376,Jordan Data Communications Company LLC,go.com.jo,isp,JO,valid
-2a03:2880:f13d::,2a03:2880:f13d:ffff:ffff:ffff:ffff:ffff,2a03:2880:f13d::/48,32934,"Meta Platforms, Inc.",meta.com,business,US,valid
-2a0a:4080::,2a0a:4080:ffff:ffff:ffff:ffff:ffff:ffff,2a0a:4080::/32,47493,CEZNET s.r.o.,wms.cz,isp,CZ,valid
-2a0f:d480::,2a0f:d480:7fff:ffff:ffff:ffff:ffff:ffff,2a0f:d480::/33,216138,SKYQUANTUM TELECOM LTD.,skyquantum.net,isp,GB,valid
+5.105.60.0,5.105.63.255,5.105.60.0/22,204384,"LLC ""OTT UKRAINE""",sweet.tv,business,UA,valid
+13.140.200.0,13.140.207.255,13.140.200.0/21,51167,Contabo GmbH,contabo.com,hosting,DE,valid
+23.36.96.0,23.36.111.255,23.36.96.0/20,16625,"Akamai Technologies, Inc.",akamai.com,hosting,US,valid
+24.119.244.0,24.119.244.255,24.119.244.0/24,11492,"CABLE ONE, INC.",cableone.biz,isp,US,not_found
+32.117.250.0,32.117.250.255,32.117.250.0/24,2687,"AT&T Enterprises, LLC",att.com,isp,US,not_found
+37.131.216.0,37.131.223.255,37.131.216.0/21,48524,"INTERRA telecommunications group, Ltd.",interra.ru,isp,RU,not_found
+38.134.212.0,38.134.215.255,38.134.212.0/22,46979,Madison County Telephone Company,madisoncounty.net,isp,US,not_found
+41.95.151.0,41.95.151.255,41.95.151.0/24,36998,Sudanese Mobile Telephone (ZAIN) Co Ltd,zain.com,isp,SD,not_found
+45.4.177.0,45.4.177.255,45.4.177.0/24,266097,YUHOO NET,okeynet.com.br,isp,BR,valid
+45.161.203.0,45.161.203.255,45.161.203.0/24,268473,LinkSul internet,linksul.com.br,isp,BR,valid
+46.30.240.0,46.30.243.255,46.30.240.0/22,52030,Server Plan S.r.l.,serverplan.com,hosting,IT,valid
+50.2.0.0,50.2.1.255,50.2.0.0/23,62904,Eonix Corporation,eonix.net,hosting,US,valid
+58.184.54.0,58.184.54.255,58.184.54.0/24,9950,DACOM-PUBNETPLUS,lguplus.co.kr,isp,KR,not_found
+62.76.134.0,62.76.134.255,62.76.134.0/24,199314,,,business,,invalid:origin
+64.148.140.0,64.148.140.255,64.148.140.0/24,36426,"IsoTropic Networks, Inc.",isotropic.network,isp,US,valid
+66.164.254.0,66.164.254.255,66.164.254.0/24,11492,"CABLE ONE, INC.",cableone.biz,isp,US,not_found
+69.12.11.0,69.12.11.255,69.12.11.0/24,393467,BOLT Fiber Optic Services,boltfiber.com,isp,US,valid
+71.136.0.0,71.136.63.255,71.136.0.0/18,7018,"AT&T Enterprises, LLC",att.com,isp,US,valid
+75.107.253.0,75.107.253.255,75.107.253.0/24,7155,"ViaSat,Inc.",viasat.com,isp,US,valid
+79.121.222.0,79.121.223.255,79.121.222.0/23,9009,M247 Europe SRL,m247global.com,hosting,RO,valid
+82.112.161.0,82.112.161.255,82.112.161.0/24,9051,IncoNet Data Management sal,idm.net.lb,isp,LB,valid
+85.142.100.0,85.142.100.255,85.142.100.0/24,49505,JSC Selectel,selectel.ru,hosting,RU,valid
+89.38.77.0,89.38.77.255,89.38.77.0/24,213705,DIGITAL NETWORK S.R.L.,,hosting,MD,valid
+91.209.143.0,91.209.143.255,91.209.143.0/24,212659,Infinita SRL,artemismedia.it,isp,IT,not_found
+93.179.64.0,93.179.65.255,93.179.64.0/23,212414,KASAT LLC,,business,RU,valid
+95.163.177.0,95.163.177.255,95.163.177.0/24,12695,LLC Digital Network,di-net.ru,hosting,RU,not_found
+102.38.8.0,102.38.8.255,102.38.8.0/24,328539,Giga for Telecommunication and Technology Limited,giga.ly,isp,LY,valid
+103.52.6.0,103.52.6.255,103.52.6.0/24,150202,PT Nanaka Network Communication,nanaka.id,isp,ID,valid
+103.149.83.0,103.149.83.255,103.149.83.0/24,137405,KERING ASIA PACIFIC LIMITED,,business,HK,valid
+103.247.81.0,103.247.81.255,103.247.81.0/24,150643,SHINE NETWORK,,isp,IN,valid
+106.51.224.0,106.51.224.255,106.51.224.0/24,24309,Atria Convergence Technologies Pvt. Ltd. Broadband Internet Service Provider INDIA,actcorp.in,isp,IN,valid
+109.231.115.0,109.231.115.255,109.231.115.0/24,22639,Cooptel Coop de Telecommunication,cooptel.ca,isp,CA,not_found
+112.46.240.0,112.46.247.255,112.46.240.0/21,9808,"China Mobile Communications Group Co., Ltd.",chinamobile.com,isp,CN,valid
+115.127.116.0,115.127.116.255,115.127.116.0/24,24342,BRACNet Limited,bracnet.net,isp,BD,valid
+117.251.80.0,117.251.95.255,117.251.80.0/20,9829,National Internet Backbone,bsnl.co.in,isp,IN,valid
+120.241.241.0,120.241.246.255,120.241.0.0/16,56040,China Mobile communications corporation,chinamobile.com,isp,CN,valid
+124.81.224.0,124.81.239.255,124.81.224.0/20,136907,HUAWEI CLOUDS,huaweicloud.com,hosting,HK,valid
+130.164.0.0,130.164.0.255,130.164.0.0/24,1261,National Instruments Corporation,ni.com,business,US,not_found
+136.145.150.0,136.145.150.255,136.145.150.0/24,5786,University of Puerto Rico,upr.edu,education,PR,valid
+140.106.204.0,140.106.204.255,140.106.204.0/24,11179,"Aryaka Networks, Inc.",aryaka.com,isp,US,valid
+143.86.210.0,143.86.211.255,143.86.210.0/23,749,United States Department of Defense (DoD),mail.mil,government,US,not_found
+148.59.49.0,148.59.49.255,148.59.49.0/24,6079,RCN,astound.com,isp,US,not_found
+151.240.48.0,151.240.48.255,151.240.48.0/24,137409,GSL Networks Pty LTD,globalsecurelayer.com,isp,AU,valid
+154.80.69.0,154.80.69.255,154.80.69.0/24,17561,LARUS Limited,larus.net,hosting,HK,valid
+156.111.229.0,156.111.255.255,156.111.192.0/18,395139,NewYork-Presbyterian Hospital,nyp.org,business,US,not_found
+159.180.177.0,159.180.177.255,159.180.177.0/24,133013,"AbbVie, Inc.",abbvie.com,business,SG,not_found
+162.213.116.0,162.213.116.255,162.213.116.0/24,397068,CarolinaConnect Cooperative,carolinaconnect.com,isp,US,not_found
+166.1.22.0,166.1.22.255,166.1.22.0/24,26383,Baxet Group Inc.,baxetgroup.com,hosting,US,valid
+170.18.191.0,170.18.191.255,170.18.191.0/24,16780,Banco Santander,santander.cl,business,CL,not_found
+172.121.174.0,172.121.174.255,172.121.174.0/24,22773,"Cox Communications, LLC",cox.com,isp,US,valid
+175.100.147.0,175.100.147.255,175.100.147.0/24,18207,YOU Broadband & Cable India Ltd.,youbroadband.in,isp,IN,valid
+177.101.124.0,177.101.127.255,177.101.124.0/22,28343,UNIFIQUE TELECOMUNICACOES S/A,unifique.com.br,isp,BR,valid
+179.34.24.0,179.34.31.255,179.34.24.0/21,26615,TIM S/A,tim.com.br,isp,BR,not_found
+181.67.171.0,181.67.175.255,181.67.160.0/19,6147,INTEGRATEL PERÚ S.A.A.,telefonica.com.pe,isp,PE,valid
+183.230.44.0,183.230.44.255,183.230.44.0/24,9808,"China Mobile Communications Group Co., Ltd.",chinamobile.com,isp,CN,valid
+185.61.205.0,185.61.205.255,185.61.205.0/24,201843,IBERSONTEL SOLUCIONES MOVILES S.L.,ibersontel.com,isp,ES,valid
+185.178.8.0,185.178.8.255,185.178.8.0/24,206732,Lo Conte WiFi s.r.l.,locontewifi.it,isp,IT,valid
+186.96.125.0,186.96.125.255,186.96.125.0/24,262186,TV AZTECA SUCURSAL COLOMBIA,aztecacomunicaciones.com,isp,CO,valid
+187.133.213.0,187.133.213.255,187.133.213.0/24,8151,Uninet S.A. de C.V.,uninet.com.mx,isp,MX,valid
+188.255.249.0,188.255.249.255,188.255.249.0/24,401486,RAVNIX LLC,ravnix.gg,hosting,US,valid
+190.63.2.0,190.63.2.255,190.63.2.0/24,23487,CONECEL,claro.com.ec,isp,EC,valid
+191.217.162.0,191.217.162.255,191.217.162.0/24,16276,OVH SAS,ovhcloud.com,hosting,FR,valid
+192.228.27.0,192.228.27.255,192.228.27.0/24,27299,CIRA Canadian Internet Registration Authority Autorit Canadienne pour les enregistrements Internet,cira.ca,business,CA,valid
+193.247.182.0,193.247.182.255,193.247.182.0/24,559,SWITCH,switch.ch,education,CH,valid
+195.77.57.0,195.77.57.255,195.77.57.0/24,3352,TELEFONICA DE ESPANA S.A.U.,telefonica.es,isp,ES,valid
+197.89.222.0,197.89.222.255,197.89.222.0/24,20011,Dimension Data,dimensiondata.com,isp,ZA,valid
+198.246.172.0,198.246.172.255,198.246.172.0/22,399305,Westinghouse Air Brake Technologies Corporation,wabtec.com,business,US,not_found
+200.61.187.0,200.61.187.255,200.61.187.0/24,16814,NSS S.A.,iplan.com.ar,isp,AR,valid
+201.161.4.0,201.161.4.255,201.161.0.0/18,32098,Transtelco Inc,transtelco.net,isp,US,valid
+202.127.168.0,202.127.168.255,202.127.168.0/24,24396,Bank Of China(Hong Kong) Limited,bochk.com,business,HK,not_found
+203.154.156.0,203.154.158.255,203.154.144.0/20,4618,Internet Thailand Company Limited,inet.co.th,isp,TH,valid
+205.56.232.0,205.56.232.255,205.56.232.0/24,647,United States Department of Defense (DoD),mail.mil,government,US,not_found
+207.66.108.0,207.66.108.255,207.66.108.0/24,16509,"Amazon.com, Inc.",amazon.com,hosting,US,valid
+209.54.119.0,209.54.119.255,209.54.119.0/24,400724,"EZProvider Networks, Inc.",ezp.net,hosting,CA,not_found
+210.204.160.0,210.204.160.255,210.204.160.0/24,4766,Korea Telecom,kt.com,isp,KR,not_found
+212.176.192.0,212.176.212.255,212.176.192.0/19,2854,LLC Orange Business Services,orange-business.com,isp,RU,not_found
+216.86.164.0,216.86.167.255,216.86.164.0/22,26356,CRUSOE ENERGY SYSTEMS LLC,crusoe.ai,hosting,US,valid
+217.199.224.0,217.199.224.255,217.199.224.0/24,25299,Trinity Ltd,my-trinity.com,isp,RU,not_found
+222.175.102.0,222.175.102.255,222.175.102.0/24,58540,"Jinan,250000",chinatelecom.com.cn,hosting,CN,valid
+2001:559:c27b::,2001:559:c27b:ffff:ffff:ffff:ffff:ffff,2001:559:c27b::/48,33651,"Comcast Cable Communications, LLC",comcast.com,isp,US,valid
+2001:1248:5d4f::,2001:1248:5d4f:ffff:ffff:ffff:ffff:ffff,2001:1248:5d4f::/48,11172,"Alestra, S. de R.L. de C.V.",alestra.mx,isp,MX,valid
+2001:4cf8:8:801::,2001:4cf8:8:801:ffff:ffff:ffff:ffff,2001:4cf8:8:801::/64,14109,Sigma Aldrich Corporation,sigmaaldrich.com,business,US,not_found
+2401:5100::,2401:5100:307:ffff:ffff:ffff:ffff:ffff,2401:5100::/36,38442,Vodafone Fiji Limited,vodafone.com.fj,isp,FJ,valid
+2402:9d80:c6e::,2402:9d80:c6e:ffff:ffff:ffff:ffff:ffff,2402:9d80:c6e::/48,131429,MOBIFONE Corporation,mobifone.vn,isp,VN,valid
+2405:7600:4620::,2405:7600:462f:ffff:ffff:ffff:ffff:ffff,2405:7600:4620::/44,23956,AmberIT Limited,amberit.com.bd,isp,BD,valid
+2408:8956:cf80::,2408:8956:cf8f:ffff:ffff:ffff:ffff:ffff,2408:8956:cf80::/44,17622,China Unicom Guangzhou network,chinaunicom.cn,isp,CN,valid
+2409:896a:67c0::,2409:896a:67cf:ffff:ffff:ffff:ffff:ffff,2409:896a:67c0::/44,9808,"China Mobile Communications Group Co., Ltd.",chinamobile.com,isp,CN,valid
+240e:cf:9000::,240e:cf:9fff:ffff:ffff:ffff:ffff:ffff,240e:cf:9000::/36,139201,Jiangxi Jiujiang IDC,chinatelecom.com.cn,hosting,CN,valid
+2600:6c20:c45::,2600:6c20:c45:ffff:ffff:ffff:ffff:ffff,2600:6c20:c45::/48,20115,Charter Communications LLC,charter.com,isp,US,valid
+2604:2e88:3800::,2604:2e88:3bff:ffff:ffff:ffff:ffff:ffff,2604:2e88:3800::/38,30036,Mediacom Communications Corp,mediacomcc.com,isp,US,valid
+2607:fb91:3600::,2607:fb91:36ff:ffff:ffff:ffff:ffff:ffff,2607:fb90::/28,21928,"T-Mobile USA, Inc.",t-mobile.com,isp,US,valid
+2801:1b1:1::,2801:1b1:1:ffff:ffff:ffff:ffff:ffff,2801:1b1:1::/48,3816,COLOMBIA TELECOMUNICACIONES S.A. ESP BIC,movistar.com.co,isp,CO,not_found
+2804:180::,2804:180:ffff:ffff:ffff:ffff:ffff:ffff,2804:180::/32,26615,TIM S/A,tim.com.br,isp,BR,not_found
+2804:4580:700::,2804:4580:7ff:ffff:ffff:ffff:ffff:ffff,2804:4580:700::/40,266931,RE Servicos de Comunicacao Multimidia,novellinternet.com.br,isp,BR,valid
+2806:20d:590d::,2806:20d:590d:ffff:ffff:ffff:ffff:ffff,2806:20d:590d::/48,32098,Transtelco Inc,transtelco.net,isp,US,valid
+2a01:9700:9470::,2a01:9700:94ff:ffff:ffff:ffff:ffff:ffff,2a01:9700:9400::/40,8376,Jordan Data Communications Company LLC,go.com.jo,isp,JO,valid
+2a03:2884:13::,2a03:2884:13:ffff:ffff:ffff:ffff:ffff,2a03:2884:13::/48,11917,WhatsApp,meta.com,business,US,valid
+2a0a:5a00::,2a0a:5a07:ffff:ffff:ffff:ffff:ffff:ffff,2a0a:5a00::/29,28954,Fiberstaden AB,fiberstaden.se,isp,SE,valid
+2a0f:e6c3::,2a0f:e6c3:ffff:ffff:ffff:ffff:ffff:ffff,2a0f:e6c3::/32,402498,Compatible Network,creeper.today,business,US,valid

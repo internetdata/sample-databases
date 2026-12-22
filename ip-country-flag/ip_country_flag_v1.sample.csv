@@ -1,101 +1,101 @@
 start_ip,end_ip,country,country_name,flag_emoji,flag_unicode
 1.0.0.0,1.0.0.255,AU,Australia,🇦🇺,U+1F1E6 U+1F1FA
-5.196.123.104,5.196.123.107,PT,Portugal,🇵🇹,U+1F1F5 U+1F1F9
-17.92.48.0,17.92.127.255,US,United States,🇺🇸,U+1F1FA U+1F1F8
-23.255.28.72,23.255.28.95,US,United States,🇺🇸,U+1F1FA U+1F1F8
-37.59.72.164,37.59.72.167,ES,Spain,🇪🇸,U+1F1EA U+1F1F8
-40.87.196.0,40.87.199.255,SG,Singapore,🇸🇬,U+1F1F8 U+1F1EC
-45.84.16.0,45.84.19.255,TR,Turkey,🇹🇷,U+1F1F9 U+1F1F7
-46.105.139.32,46.105.139.255,FR,France,🇫🇷,U+1F1EB U+1F1F7
-51.89.25.208,51.89.26.15,FR,France,🇫🇷,U+1F1EB U+1F1F7
-52.101.232.0,52.101.233.255,MX,Mexico,🇲🇽,U+1F1F2 U+1F1FD
-62.67.234.8,62.67.234.31,DE,Germany,🇩🇪,U+1F1E9 U+1F1EA
-64.28.78.240,64.28.79.111,US,United States,🇺🇸,U+1F1FA U+1F1F8
-66.81.192.105,66.81.192.107,US,United States,🇺🇸,U+1F1FA U+1F1F8
-69.67.174.0,69.67.174.15,US,United States,🇺🇸,U+1F1FA U+1F1F8
-74.222.11.0,74.222.11.255,SG,Singapore,🇸🇬,U+1F1F8 U+1F1EC
-80.95.128.0,80.95.143.255,FI,Finland,🇫🇮,U+1F1EB U+1F1EE
-82.206.158.0,82.206.158.255,GB,United Kingdom,🇬🇧,U+1F1EC U+1F1E7
-87.121.208.0,87.121.215.255,FR,France,🇫🇷,U+1F1EB U+1F1F7
-91.148.133.0,91.148.133.255,US,United States,🇺🇸,U+1F1FA U+1F1F8
-93.94.41.143,93.94.41.143,GB,United Kingdom,🇬🇧,U+1F1EC U+1F1E7
-95.164.192.0,95.164.195.255,US,United States,🇺🇸,U+1F1FA U+1F1F8
-103.66.183.240,103.66.183.255,SG,Singapore,🇸🇬,U+1F1F8 U+1F1EC
-103.177.246.0,103.177.247.255,BD,Bangladesh,🇧🇩,U+1F1E7 U+1F1E9
-104.28.157.99,104.28.157.99,GB,United Kingdom,🇬🇧,U+1F1EC U+1F1E7
-104.30.183.86,104.30.183.86,PE,Peru,🇵🇪,U+1F1F5 U+1F1EA
-109.199.192.0,109.199.223.255,NO,Norway,🇳🇴,U+1F1F3 U+1F1F4
-131.229.133.142,131.229.133.142,CO,Colombia,🇨🇴,U+1F1E8 U+1F1F4
-138.16.109.0,138.16.109.255,MK,North Macedonia,🇲🇰,U+1F1F2 U+1F1F0
-143.204.89.0,143.204.90.255,ES,Spain,🇪🇸,U+1F1EA U+1F1F8
-148.135.240.0,148.135.243.255,US,United States,🇺🇸,U+1F1FA U+1F1F8
-150.241.239.0,150.241.239.255,GB,United Kingdom,🇬🇧,U+1F1EC U+1F1E7
-154.18.16.168,154.18.16.183,SG,Singapore,🇸🇬,U+1F1F8 U+1F1EC
-157.167.239.75,157.167.239.76,LU,Luxembourg,🇱🇺,U+1F1F1 U+1F1FA
-162.223.6.48,162.223.7.67,US,United States,🇺🇸,U+1F1FA U+1F1F8
-167.114.222.16,167.114.222.23,BR,Brazil,🇧🇷,U+1F1E7 U+1F1F7
-173.224.121.124,173.224.121.126,DE,Germany,🇩🇪,U+1F1E9 U+1F1EA
-178.18.158.184,178.18.158.184,NL,The Netherlands,🇳🇱,U+1F1F3 U+1F1F1
-184.107.46.192,184.107.46.199,IN,India,🇮🇳,U+1F1EE U+1F1F3
-185.58.140.242,185.58.140.242,JP,Japan,🇯🇵,U+1F1EF U+1F1F5
-185.143.28.0,185.143.31.255,NL,The Netherlands,🇳🇱,U+1F1F3 U+1F1F1
-185.238.252.0,185.238.255.255,DE,Germany,🇩🇪,U+1F1E9 U+1F1EA
-190.242.172.0,190.242.173.255,CO,Colombia,🇨🇴,U+1F1E8 U+1F1F4
-193.9.124.0,193.9.124.255,GB,United Kingdom,🇬🇧,U+1F1EC U+1F1E7
-193.235.115.0,193.235.115.255,DE,Germany,🇩🇪,U+1F1E9 U+1F1EA
-194.117.110.44,194.117.110.47,DE,Germany,🇩🇪,U+1F1E9 U+1F1EA
-194.194.200.0,194.194.202.255,ES,Spain,🇪🇸,U+1F1EA U+1F1F8
-195.184.244.0,195.184.244.255,NL,The Netherlands,🇳🇱,U+1F1F3 U+1F1F1
-198.176.56.0,198.176.56.255,US,United States,🇺🇸,U+1F1FA U+1F1F8
-202.133.90.0,202.133.90.255,TR,Turkey,🇹🇷,U+1F1F9 U+1F1F7
-205.205.212.8,205.205.212.31,CA,Canada,🇨🇦,U+1F1E8 U+1F1E6
-209.18.85.210,209.18.96.159,US,United States,🇺🇸,U+1F1FA U+1F1F8
-212.63.191.212,212.63.191.227,JP,Japan,🇯🇵,U+1F1EF U+1F1F5
-213.86.50.216,213.86.50.223,DE,Germany,🇩🇪,U+1F1E9 U+1F1EA
-216.97.228.0,216.97.234.255,IT,Italy,🇮🇹,U+1F1EE U+1F1F9
-2001:470:5:165::,2001:470:5:165:ffff:ffff:ffff:ffff,PR,Puerto Rico,🇵🇷,U+1F1F5 U+1F1F7
-2001:470:19:11d4::,2001:470:19:11d4:ffff:ffff:ffff:ffff,TW,Taiwan,🇹🇼,U+1F1F9 U+1F1FC
-2001:470:36:2a0::,2001:470:36:2a0:ffff:ffff:ffff:ffff,ID,Indonesia,🇮🇩,U+1F1EE U+1F1E9
-2001:470:7c:302::,2001:470:7c:307:ffff:ffff:ffff:ffff,US,United States,🇺🇸,U+1F1FA U+1F1F8
-2001:470:1f11:4e7::,2001:470:1f11:4e7:ffff:ffff:ffff:ffff,IQ,Iraq,🇮🇶,U+1F1EE U+1F1F6
-2001:470:1f2b:a7::,2001:470:1f2b:a7:ffff:ffff:ffff:ffff,BR,Brazil,🇧🇷,U+1F1E7 U+1F1F7
-2001:470:8c1a::,2001:470:8c20:ffff:ffff:ffff:ffff:ffff,JP,Japan,🇯🇵,U+1F1EF U+1F1F5
-2001:470:ffd3::,2001:470:ffd3:ffff:ffff:ffff:ffff:ffff,MN,Mongolia,🇲🇳,U+1F1F2 U+1F1F3
-2001:978:2:17::71:0,2001:978:2:17::7a:ffff,DE,Germany,🇩🇪,U+1F1E9 U+1F1EA
-2001:df5:68c0::,2001:df5:68c0:ffff:ffff:ffff:ffff:ffff,IN,India,🇮🇳,U+1F1EE U+1F1F3
-2400:cb00:590::,2400:cb00:590:ffff:ffff:ffff:ffff:ffff,ZA,South Africa,🇿🇦,U+1F1FF U+1F1E6
-2406:4200::,2406:4200:ffff:ffff:ffff:ffff:ffff:ffff,AU,Australia,🇦🇺,U+1F1E6 U+1F1FA
-2602:f34c:f124::,2602:f34c:f126:ffff:ffff:ffff:ffff:ffff,GB,United Kingdom,🇬🇧,U+1F1EC U+1F1E7
-2604:6040::,2604:6040:fff:ffff:ffff:ffff:ffff:ffff,US,United States,🇺🇸,U+1F1FA U+1F1F8
-2606:40:217f:a000::,2606:40:217f:a3ff:ffff:ffff:ffff:ffff,TV,Tuvalu,🇹🇻,U+1F1F9 U+1F1FB
-2606:54c1:1:1544::,2606:54c1:1:1544:ffff:ffff:ffff:ffff,CA,Canada,🇨🇦,U+1F1E8 U+1F1E6
-2620:e::,2620:e:0:ffff:ffff:ffff:ffff:ffff,US,United States,🇺🇸,U+1F1FA U+1F1F8
-2804:1e38::,2804:1e38:ffff:ffff:ffff:ffff:ffff:ffff,BR,Brazil,🇧🇷,U+1F1E7 U+1F1F7
-2a00:79e0:3c00:1800::,2a00:79e0:3c00:19ff:ffff:ffff:ffff:ffff,CH,Switzerland,🇨🇭,U+1F1E8 U+1F1ED
-2a01:4f9:2a:2b71::,2a01:4f9:2a:2b80:ffff:ffff:ffff:ffff,DE,Germany,🇩🇪,U+1F1E9 U+1F1EA
-2a01:4f9:3b:4acd::,2a01:4f9:3b:4acf:ffff:ffff:ffff:ffff,FI,Finland,🇫🇮,U+1F1EB U+1F1EE
-2a01:4f9:6a:4644::,2a01:4f9:6a:4644:ffff:ffff:ffff:ffff,DE,Germany,🇩🇪,U+1F1E9 U+1F1EA
-2a01:4f9:3081:2ee0::,2a01:4f9:3081:2ee1:ffff:ffff:ffff:ffff,FI,Finland,🇫🇮,U+1F1EB U+1F1EE
-2a02:26f7:140::,2a02:26f7:140:ffff:ffff:ffff:ffff:ffff,JP,Japan,🇯🇵,U+1F1EF U+1F1F5
-2a02:26f7:f0c0:4001::,2a02:26f7:f0c0:cd1f:ffff:ffff:ffff:ffff,NL,The Netherlands,🇳🇱,U+1F1F3 U+1F1F1
-2a04:4e41:200:3000::,2a04:4e41:200:3fff:ffff:ffff:ffff:ffff,AT,Austria,🇦🇹,U+1F1E6 U+1F1F9
-2a06:1282:20::,2a06:1282:2f:ffff:ffff:ffff:ffff:ffff,US,United States,🇺🇸,U+1F1FA U+1F1F8
-2a09:e02::,2a09:e05:ffff:ffff:ffff:ffff:ffff:ffff,AE,United Arab Emirates,🇦🇪,U+1F1E6 U+1F1EA
-2a09:bac1:1120:f88::,2a09:bac1:1120:f88:ffff:ffff:ffff:ffff,BR,Brazil,🇧🇷,U+1F1E7 U+1F1F7
-2a09:bac1:1e60:8a1::,2a09:bac1:1e60:8a7:ffff:ffff:ffff:ffff,US,United States,🇺🇸,U+1F1FA U+1F1F8
-2a09:bac1:64c0:1190::,2a09:bac1:64c0:1190:ffff:ffff:ffff:ffff,SE,Sweden,🇸🇪,U+1F1F8 U+1F1EA
-2a0b:5240::,2a0b:5247:ffff:ffff:ffff:ffff:ffff:ffff,GB,United Kingdom,🇬🇧,U+1F1EC U+1F1E7
-2a0c:b641:10f2:79f0::,2a0c:b641:10f2:79ff:ffff:ffff:ffff:ffff,IN,India,🇮🇳,U+1F1EE U+1F1F3
-2a0c:b641:10f6:b240::,2a0c:b641:10f6:b25f:ffff:ffff:ffff:ffff,AO,Angola,🇦🇴,U+1F1E6 U+1F1F4
-2a0c:b641:10fa:eaa0::,2a0c:b641:10fa:eabf:ffff:ffff:ffff:ffff,MA,Morocco,🇲🇦,U+1F1F2 U+1F1E6
-2a0c:b641:10ff:22f0::,2a0c:b641:10ff:22ff:ffff:ffff:ffff:ffff,TR,Turkey,🇹🇷,U+1F1F9 U+1F1F7
-2a0e:b107:2130::,2a0e:b107:213f:ffff:ffff:ffff:ffff:ffff,HK,Hong Kong,🇭🇰,U+1F1ED U+1F1F0
-2a10:2f00:14d::,2a10:2f00:14d:ffff:ffff:ffff:ffff:ffff,NL,The Netherlands,🇳🇱,U+1F1F3 U+1F1F1
-2a10:bf81:1038::,2a10:bf81:103f:ffff:ffff:ffff:ffff:ffff,KW,Kuwait,🇰🇼,U+1F1F0 U+1F1FC
-2a10:bf82:43d0::,2a10:bf82:43d7:ffff:ffff:ffff:ffff:ffff,GR,Greece,🇬🇷,U+1F1EC U+1F1F7
-2a10:bf83:7790::,2a10:bf83:7797:ffff:ffff:ffff:ffff:ffff,CI,Ivory Coast,🇨🇮,U+1F1E8 U+1F1EE
-2a10:bf84:aba0::,2a10:bf84:aba7:ffff:ffff:ffff:ffff:ffff,BN,Brunei,🇧🇳,U+1F1E7 U+1F1F3
-2a10:bf85:def8::,2a10:bf85:deff:ffff:ffff:ffff:ffff:ffff,RS,Serbia,🇷🇸,U+1F1F7 U+1F1F8
-2a10:bf87:1310::,2a10:bf87:1317:ffff:ffff:ffff:ffff:ffff,SV,El Salvador,🇸🇻,U+1F1F8 U+1F1FB
-2a11:7242:6000::,2a11:7242:6fff:ffff:ffff:ffff:ffff:ffff,BG,Bulgaria,🇧🇬,U+1F1E7 U+1F1EC
-2a13:9500:1e4:18bd::,2a13:9500:1e4:18bd:ffff:ffff:ffff:ffff,CN,China,🇨🇳,U+1F1E8 U+1F1F3
+5.196.56.0,5.196.56.55,FR,France,🇫🇷,U+1F1EB U+1F1F7
+17.66.92.0,17.66.95.255,AT,Austria,🇦🇹,U+1F1E6 U+1F1F9
+23.246.185.0,23.246.185.255,CA,Canada,🇨🇦,U+1F1E8 U+1F1E6
+34.184.2.0,34.184.2.255,AU,Australia,🇦🇺,U+1F1E6 U+1F1FA
+38.182.100.0,38.182.101.255,US,United States,🇺🇸,U+1F1FA U+1F1F8
+45.13.58.0,45.13.58.255,US,United States,🇺🇸,U+1F1FA U+1F1F8
+45.199.251.0,45.199.251.255,BY,Belarus,🇧🇾,U+1F1E7 U+1F1FE
+51.77.161.44,51.77.161.55,FR,France,🇫🇷,U+1F1EB U+1F1F7
+51.254.164.32,51.254.164.63,PT,Portugal,🇵🇹,U+1F1F5 U+1F1F9
+57.150.92.0,57.150.93.255,US,United States,🇺🇸,U+1F1FA U+1F1F8
+62.187.31.176,62.187.31.255,ZA,South Africa,🇿🇦,U+1F1FF U+1F1E6
+65.39.204.60,65.39.204.159,US,United States,🇺🇸,U+1F1FA U+1F1F8
+67.217.165.176,67.217.165.183,SG,Singapore,🇸🇬,U+1F1F8 U+1F1EC
+70.132.44.0,70.132.44.255,BR,Brazil,🇧🇷,U+1F1E7 U+1F1F7
+77.90.63.166,77.90.63.166,NL,The Netherlands,🇳🇱,U+1F1F3 U+1F1F1
+81.18.58.164,81.18.58.165,SE,Sweden,🇸🇪,U+1F1F8 U+1F1EA
+84.201.11.0,84.201.11.63,GB,United Kingdom,🇬🇧,U+1F1EC U+1F1E7
+89.40.213.0,89.40.213.255,PL,Poland,🇵🇱,U+1F1F5 U+1F1F1
+91.213.3.0,91.213.3.255,GB,United Kingdom,🇬🇧,U+1F1EC U+1F1E7
+94.46.40.50,94.46.40.50,SE,Sweden,🇸🇪,U+1F1F8 U+1F1EA
+99.84.101.0,99.84.127.255,US,United States,🇺🇸,U+1F1FA U+1F1F8
+103.94.27.0,103.94.27.255,IN,India,🇮🇳,U+1F1EE U+1F1F3
+103.200.99.0,103.200.99.255,JP,Japan,🇯🇵,U+1F1EF U+1F1F5
+104.28.174.253,104.28.175.2,CO,Colombia,🇨🇴,U+1F1E8 U+1F1F4
+104.97.77.0,104.97.77.255,US,United States,🇺🇸,U+1F1FA U+1F1F8
+109.236.206.0,109.236.207.255,GB,United Kingdom,🇬🇧,U+1F1EC U+1F1E7
+131.229.144.66,131.229.144.66,AT,Austria,🇦🇹,U+1F1E6 U+1F1F9
+138.0.40.224,138.0.40.227,VE,Venezuela,🇻🇪,U+1F1FB U+1F1EA
+143.20.37.0,143.20.37.255,DE,Germany,🇩🇪,U+1F1E9 U+1F1EA
+147.243.66.128,147.243.66.159,US,United States,🇺🇸,U+1F1FA U+1F1F8
+149.202.142.176,149.202.142.179,PT,Portugal,🇵🇹,U+1F1F5 U+1F1F9
+154.14.122.108,154.14.122.111,BE,Belgium,🇧🇪,U+1F1E7 U+1F1EA
+157.55.239.0,157.56.111.255,US,United States,🇺🇸,U+1F1FA U+1F1F8
+162.120.185.236,162.120.185.237,CL,Chile,🇨🇱,U+1F1E8 U+1F1F1
+165.225.126.0,165.225.126.255,US,United States,🇺🇸,U+1F1FA U+1F1F8
+172.225.71.160,172.225.71.191,NO,Norway,🇳🇴,U+1F1F3 U+1F1F4
+176.31.63.16,176.31.63.31,DE,Germany,🇩🇪,U+1F1E9 U+1F1EA
+180.87.69.56,180.87.69.255,IN,India,🇮🇳,U+1F1EE U+1F1F3
+185.21.84.0,185.21.87.255,PL,Poland,🇵🇱,U+1F1F5 U+1F1F1
+185.116.184.0,185.116.191.255,DK,Denmark,🇩🇰,U+1F1E9 U+1F1F0
+185.188.63.0,185.188.63.255,BE,Belgium,🇧🇪,U+1F1E7 U+1F1EA
+188.165.115.96,188.165.115.191,FR,France,🇫🇷,U+1F1EB U+1F1F7
+192.99.126.76,192.99.126.87,US,United States,🇺🇸,U+1F1FA U+1F1F8
+193.104.162.0,193.104.162.255,FR,France,🇫🇷,U+1F1EB U+1F1F7
+194.10.193.0,194.10.193.255,NL,The Netherlands,🇳🇱,U+1F1F3 U+1F1F1
+194.121.177.232,194.121.177.247,DE,Germany,🇩🇪,U+1F1E9 U+1F1EA
+195.21.36.0,195.21.36.7,CH,Switzerland,🇨🇭,U+1F1E8 U+1F1ED
+195.226.129.160,195.226.129.167,GG,Guernsey,🇬🇬,U+1F1EC U+1F1EC
+199.116.146.120,199.116.146.127,US,United States,🇺🇸,U+1F1FA U+1F1F8
+203.0.92.0,203.0.95.255,AU,Australia,🇦🇺,U+1F1E6 U+1F1FA
+206.25.69.168,206.25.69.223,US,United States,🇺🇸,U+1F1FA U+1F1F8
+209.38.0.0,209.38.3.255,CA,Canada,🇨🇦,U+1F1E8 U+1F1E6
+212.72.190.0,212.72.191.255,DE,Germany,🇩🇪,U+1F1E9 U+1F1EA
+213.86.10.0,213.86.10.255,GB,United Kingdom,🇬🇧,U+1F1EC U+1F1E7
+216.74.151.192,216.74.159.63,US,United States,🇺🇸,U+1F1FA U+1F1F8
+221.133.220.128,221.133.220.191,AU,Australia,🇦🇺,U+1F1E6 U+1F1FA
+2001:470:19:879::,2001:470:19:879:ffff:ffff:ffff:ffff,CN,China,🇨🇳,U+1F1E8 U+1F1F3
+2001:470:28:dc8::,2001:470:28:dc8:ffff:ffff:ffff:ffff,IL,Israel,🇮🇱,U+1F1EE U+1F1F1
+2001:470:71:1f1::,2001:470:71:1f1:ffff:ffff:ffff:ffff,BH,Bahrain,🇧🇭,U+1F1E7 U+1F1ED
+2001:470:1f0b:ddb::,2001:470:1f0b:ddb:ffff:ffff:ffff:ffff,DE,Germany,🇩🇪,U+1F1E9 U+1F1EA
+2001:470:1f1d:ee::,2001:470:1f1d:ee:ffff:ffff:ffff:ffff,IL,Israel,🇮🇱,U+1F1EE U+1F1F1
+2001:470:73a1::,2001:470:73a1:ffff:ffff:ffff:ffff:ffff,RU,Russia,🇷🇺,U+1F1F7 U+1F1FA
+2001:470:eef4::,2001:470:eef5:ffff:ffff:ffff:ffff:ffff,ID,Indonesia,🇮🇩,U+1F1EE U+1F1E9
+2001:67c:15ec::,2001:67c:15ec:ffff:ffff:ffff:ffff:ffff,SE,Sweden,🇸🇪,U+1F1F8 U+1F1EA
+2001:df0:eac0::,2001:df0:eac0:ffff:ffff:ffff:ffff:ffff,VN,Vietnam,🇻🇳,U+1F1FB U+1F1F3
+2001:4860:7:206::,2001:4860:7:206:ffff:ffff:ffff:ffff,BE,Belgium,🇧🇪,U+1F1E7 U+1F1EA
+2402:9880::,2402:9880:ff:ffff:ffff:ffff:ffff:ffff,HK,Hong Kong,🇭🇰,U+1F1ED U+1F1F0
+2600:2abb::,2600:2abb:ffff:ffff:ffff:ffff:ffff:ffff,CA,Canada,🇨🇦,U+1F1E8 U+1F1E6
+2602:fb5d::,2602:fb5d:ff:ffff:ffff:ffff:ffff:ffff,US,United States,🇺🇸,U+1F1FA U+1F1F8
+2605:59c7:a000:9ab::,2605:59c7:a000:9ab:ffff:ffff:ffff:ffff,IN,India,🇮🇳,U+1F1EE U+1F1F3
+2606:40:22c3:a000::,2606:40:22c3:a3ff:ffff:ffff:ffff:ffff,GB,United Kingdom,🇬🇧,U+1F1EC U+1F1E7
+2606:54c3:0:d51::,2606:54c3:0:d51:ffff:ffff:ffff:ffff,US,United States,🇺🇸,U+1F1FA U+1F1F8
+2620:16b::,2620:16c:fff:ffff:ffff:ffff:ffff:ffff,US,United States,🇺🇸,U+1F1FA U+1F1F8
+2804:48d4::,2804:48d4:ffff:ffff:ffff:ffff:ffff:ffff,BR,Brazil,🇧🇷,U+1F1E7 U+1F1F7
+2a00:79e1:4001:2a00::,2a00:79e1:4001:2aff:ffff:ffff:ffff:ffff,JP,Japan,🇯🇵,U+1F1EF U+1F1F5
+2a01:4f9:2b:195c::,2a01:4f9:2b:195f:ffff:ffff:ffff:ffff,FI,Finland,🇫🇮,U+1F1EB U+1F1EE
+2a01:4f9:4a:1a5f::,2a01:4f9:4a:1a66:ffff:ffff:ffff:ffff,FI,Finland,🇫🇮,U+1F1EB U+1F1EE
+2a01:4f9:6b:1480::,2a01:4f9:6b:148c:ffff:ffff:ffff:ffff,FI,Finland,🇫🇮,U+1F1EB U+1F1EE
+2a01:4f9:3081:35c0::,2a01:4f9:3081:35c0:ffff:ffff:ffff:ffff,FI,Finland,🇫🇮,U+1F1EB U+1F1EE
+2a02:26f0:b501::,2a02:26f0:b6ff:ffff:ffff:ffff:ffff:ffff,NL,The Netherlands,🇳🇱,U+1F1F3 U+1F1F1
+2a02:26f7:ef0c:4001::,2a02:26f7:ef0c:58ff:ffff:ffff:ffff:ffff,NL,The Netherlands,🇳🇱,U+1F1F3 U+1F1F1
+2a04:1d46:4f00::,2a04:1d46:4fff:ffff:ffff:ffff:ffff:ffff,ME,Montenegro,🇲🇪,U+1F1F2 U+1F1EA
+2a05:dfc1:1730::,2a05:dfc1:18ff:ffff:ffff:ffff:ffff:ffff,US,United States,🇺🇸,U+1F1FA U+1F1F8
+2a09:4c0:3e0:122d::,2a09:4c0:3e0:122e:ffff:ffff:ffff:ffff,US,United States,🇺🇸,U+1F1FA U+1F1F8
+2a09:bac0:1001:cc3::,2a09:bac0:1001:cc3:ffff:ffff:ffff:ffff,BR,Brazil,🇧🇷,U+1F1E7 U+1F1F7
+2a09:bac1:19c1:1719::,2a09:bac1:19c1:173f:ffff:ffff:ffff:ffff,US,United States,🇺🇸,U+1F1FA U+1F1F8
+2a09:bac1:4b00:1::,2a09:bac1:4b00:1f:ffff:ffff:ffff:ffff,US,United States,🇺🇸,U+1F1FA U+1F1F8
+2a0a:8e00:a002::,2a0a:8e00:afff:ffff:ffff:ffff:ffff:ffff,US,United States,🇺🇸,U+1F1FA U+1F1F8
+2a0d:7a00:3301::,2a0d:7a00:3301:ffff:ffff:ffff:ffff:ffff,FR,France,🇫🇷,U+1F1EB U+1F1F7
+2a0f:7a00::,2a0f:7a07:ffff:ffff:ffff:ffff:ffff:ffff,CH,Switzerland,🇨🇭,U+1F1E8 U+1F1ED
+2a10:bf80:4638::,2a10:bf80:463f:ffff:ffff:ffff:ffff:ffff,AU,Australia,🇦🇺,U+1F1E6 U+1F1FA
+2a10:bf81:6f98::,2a10:bf81:6f9f:ffff:ffff:ffff:ffff:ffff,AO,Angola,🇦🇴,U+1F1E6 U+1F1F4
+2a10:bf82:9890::,2a10:bf82:9897:ffff:ffff:ffff:ffff:ffff,HK,Hong Kong,🇭🇰,U+1F1ED U+1F1F0
+2a10:bf83:c1f8::,2a10:bf83:c1ff:ffff:ffff:ffff:ffff:ffff,ZA,South Africa,🇿🇦,U+1F1FF U+1F1E6
+2a10:bf84:eb30::,2a10:bf84:eb37:ffff:ffff:ffff:ffff:ffff,ZA,South Africa,🇿🇦,U+1F1FF U+1F1E6
+2a10:bf86:1438::,2a10:bf86:143f:ffff:ffff:ffff:ffff:ffff,HK,Hong Kong,🇭🇰,U+1F1ED U+1F1F0
+2a10:bf87:3d80::,2a10:bf87:3d87:ffff:ffff:ffff:ffff:ffff,MW,Malawi,🇲🇼,U+1F1F2 U+1F1FC
+2a11:ed40::,2a11:ed47:ffff:ffff:ffff:ffff:ffff:ffff,GB,United Kingdom,🇬🇧,U+1F1EC U+1F1E7
+2a13:9f40::,2a13:9f47:ffff:ffff:ffff:ffff:ffff:ffff,KZ,Kazakhstan,🇰🇿,U+1F1F0 U+1F1FF
