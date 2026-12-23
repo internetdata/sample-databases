@@ -2295,7 +2295,7 @@
             "docs": "https://docs.internetdata.io/database/ip-company",
             "page": "https://internetdata.io/databases/ip-company",
             "sample": {
-                "cut": "2026-12-15",
+                "cut": "2026-12-22",
                 "rows": 100,
                 "files": {
                     "csv": "ip-company/ip_company_v1.sample.csv",
@@ -2304,10 +2304,10 @@
                 }
             },
             "database": {
-                "entries": 10872183,
+                "entries": 10909513,
                 "size": {
-                    "csvgz": 175640227,
-                    "mmdb": 322476906
+                    "csvgz": 176077344,
+                    "mmdb": 323531691
                 }
             },
             "columns": {
@@ -2402,7 +2402,7 @@
             "docs": "https://docs.internetdata.io/database/domain-ip-ranges/domain-ip-ranges",
             "page": "https://internetdata.io/databases/domain-ip-ranges",
             "sample": {
-                "cut": "2026-12-15",
+                "cut": "2026-12-22",
                 "rows": 100,
                 "files": {
                     "csv": "domain-ip-ranges/domain_ip_ranges_v1.sample.csv",
@@ -2410,9 +2410,9 @@
                 }
             },
             "database": {
-                "entries": 9349827,
+                "entries": 9222704,
                 "size": {
-                    "csvgz": 67221913
+                    "csvgz": 66619659
                 }
             },
             "columns": {
@@ -2593,7 +2593,7 @@
             "docs": "https://docs.internetdata.io/database/ip-whois",
             "page": "https://internetdata.io/databases/ip-whois",
             "sample": {
-                "cut": "2026-12-15",
+                "cut": "2026-12-22",
                 "rows": 100,
                 "files": {
                     "csv": "ip-whois/ip_whois_v1.sample.csv",
@@ -2602,10 +2602,10 @@
                 }
             },
             "database": {
-                "entries": 12406161,
+                "entries": 12425643,
                 "size": {
-                    "csvgz": 507827110,
-                    "mmdb": 757245928
+                    "csvgz": 508712438,
+                    "mmdb": 758985212
                 }
             },
             "columns": {
@@ -3139,7 +3139,7 @@
             "docs": "https://docs.internetdata.io/database/asn/asn-extended",
             "page": "https://internetdata.io/databases/asn-extended",
             "sample": {
-                "cut": "2026-12-15",
+                "cut": "2026-12-22",
                 "rows": 100,
                 "files": {
                     "csv": "asn-extended/asn_extended_v1.sample.csv",
@@ -3147,9 +3147,9 @@
                 }
             },
             "database": {
-                "entries": 124077,
+                "entries": 124216,
                 "size": {
-                    "csvgz": 7659017
+                    "csvgz": 7721416
                 }
             },
             "columns": {
@@ -3474,7 +3474,7 @@
             "docs": "https://docs.internetdata.io/database/ip-abuse-contact",
             "page": "https://internetdata.io/databases/ip-abuse-contact",
             "sample": {
-                "cut": "2026-12-15",
+                "cut": "2026-12-22",
                 "rows": 100,
                 "files": {
                     "csv": "ip-abuse-contact/ip_abuse_contact_v1.sample.csv",
@@ -3483,10 +3483,10 @@
                 }
             },
             "database": {
-                "entries": 4228764,
+                "entries": 4241572,
                 "size": {
-                    "csvgz": 72264405,
-                    "mmdb": 249752636
+                    "csvgz": 72420939,
+                    "mmdb": 250529821
                 }
             },
             "columns": {
@@ -3868,7 +3868,7 @@
             "docs": "https://docs.internetdata.io/database/bgp-route",
             "page": "https://internetdata.io/databases/bgp-route",
             "sample": {
-                "cut": "2026-12-15",
+                "cut": "2026-12-22",
                 "rows": 100,
                 "files": {
                     "csv": "bgp-route/bgp_route_v1.sample.csv",
@@ -3876,9 +3876,9 @@
                 }
             },
             "database": {
-                "entries": 1463652,
+                "entries": 1468204,
                 "size": {
-                    "csvgz": 6346103
+                    "csvgz": 6378912
                 }
             },
             "columns": {
@@ -3923,7 +3923,7 @@
             "docs": "https://docs.internetdata.io/database/domain-list",
             "page": "https://internetdata.io/databases/domain-list",
             "sample": {
-                "cut": "2026-12-15",
+                "cut": "2026-12-22",
                 "rows": 100,
                 "files": {
                     "csv": "domain-list/domain_list_v1.sample.csv",
@@ -3931,9 +3931,9 @@
                 }
             },
             "database": {
-                "entries": 373145341,
+                "entries": 375496976,
                 "size": {
-                    "csvgz": 1520812379
+                    "csvgz": 1530691671
                 }
             },
             "columns": {
