@@ -19,7 +19,7 @@ Every allocated or announced AS number with its holder, domain, network type, an
 
 ## Overview
 
-One row per AS number the regional registries have allocated, and one per other AS number seen originating a route in global BGP, whose `registry` is empty. The holder's name, country, registry and allocation date come from the registries' own records. `domain` is the holder's own domain where one can be established, and `type` is our classification of the network the AS runs.
+One row per AS number that has been allocated, and one per other AS number seen originating a route in global BGP, whose `registry` is empty. The holder's name, country, registry and allocation date are the ones on record for the number. `domain` is the holder's own domain where one can be established, and `type` is our classification of the network the AS runs.
 
 The announcement columns count what the AS originates in the global routing table: `num_ips` its IPv4 addresses, `num_prefixes4` and `num_prefixes6` its prefixes, and `rpki_valid`, `rpki_invalid` and `rpki_not_found` its routes by RPKI validation state. An AS that announces nothing has zeros there.
 

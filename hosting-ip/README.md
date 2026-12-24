@@ -20,7 +20,9 @@ IPs owned and operated by hosting and cloud providers.
 
 ## Overview
 
-For telling automated infrastructure traffic from residential users, and filtering scraping or abuse that comes from cloud providers.
+Hosting IP has the ranges that belong to hosting, cloud and datacenter providers. In general people browse from a home, an office or a phone, so a sign-up or a login from one of these ranges is worth a closer look. It doesn't mean a bot by itself, since VPN exits, proxies and crawlers sit there alongside ordinary servers.
+
+`provider` is the company's ID where one is known, and [Hosting Provider](https://docs.internetdata.io/database/hosting-ip/hosting-provider?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=hosting-ip) gives its name and whether it sells cloud, VPS, dedicated, colocation or bulletproof hosting. `confidence` is how sure we are that the range is hosting space, `medium` being less sure than `high`. To let known crawlers through first, check [Bot IP](https://docs.internetdata.io/database/bot-ip/bot-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=hosting-ip).
 
 ## Fields
 

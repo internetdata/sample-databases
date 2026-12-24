@@ -7,8 +7,8 @@ The venue each IP range serves, from airports and hotels to stadiums and campuse
 | ID | `ip_place_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 1,069,314 entries, 22.7 MB as CSV and 66.7 MB as MMDB, on 2026-12-16 |
-| This sample | 100 rows from the 2026-12-16 build |
+| Full database | 1,091,033 entries, 23.5 MB as CSV and 68.5 MB as MMDB, on 2026-12-23 |
+| This sample | 100 rows from the 2026-12-23 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=IP+Place+Database+evaluation&products=IP+Place+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-place) |
 | Docs | [docs.internetdata.io/database/ip-place](https://docs.internetdata.io/database/ip-place?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-place) |
 
@@ -40,9 +40,9 @@ The lookup API answers it too. From Starter, an address lookup's `is_place` says
 | `end_ip` | `ipaddress` | End IP of the IP range. | `1.1.176.89` |
 | `category` | `string` | Kind of place the range serves. Values are listed below. | `government_office` |
 | `name` | `string` | Name of the place, empty where it is not known or the place moves. | `Office of Transport and Traffic Policy a...` |
-| `brand` | `string` | Brand or chain the place belongs to, empty where none is known. |  |
-| `latitude` | `float` | Latitude of the place itself, empty where the place's own point is not known. | `37.96216` |
-| `longitude` | `float` | Longitude of the place itself, empty where the place's own point is not known. | `-87.50541` |
+| `brand` | `string` | Brand or chain the place belongs to, empty where none is known. | `Holiday Inn Express` |
+| `latitude` | `float` | Latitude of the place itself, empty where the place's own point is not known. | `29.64221` |
+| `longitude` | `float` | Longitude of the place itself, empty where the place's own point is not known. | `-95.15957` |
 | `city` | `string` | City of the place, or of the range where the place's own is not known; empty for a place that moves. | `Bangkok` |
 | `country` | `string` | ISO 3166 country code of the place, or of the range where the place's own is not known; empty for a place that moves. | `TH` |
 | `iata` | `string` | IATA code of an airport; empty for any other place. |  |
@@ -138,9 +138,9 @@ Each record is looked up by IP address and holds:
 | --- | --- | --- | --- |
 | `category` | `string` | Kind of place the range serves. Values are listed below. | `government_office` |
 | `name` | `string` | Name of the place, empty where it is not known or the place moves. | `Office of Transport and Traffic Policy a...` |
-| `brand` | `string` | Brand or chain the place belongs to, empty where none is known. |  |
-| `latitude` | `float` | Latitude of the place itself, empty where the place's own point is not known. | `37.96216` |
-| `longitude` | `float` | Longitude of the place itself, empty where the place's own point is not known. | `-87.50541` |
+| `brand` | `string` | Brand or chain the place belongs to, empty where none is known. | `Holiday Inn Express` |
+| `latitude` | `float` | Latitude of the place itself, empty where the place's own point is not known. | `29.64221` |
+| `longitude` | `float` | Longitude of the place itself, empty where the place's own point is not known. | `-95.15957` |
 | `city` | `string` | City of the place, or of the range where the place's own is not known; empty for a place that moves. | `Bangkok` |
 | `country` | `string` | ISO 3166 country code of the place, or of the range where the place's own is not known; empty for a place that moves. | `TH` |
 | `iata` | `string` | IATA code of an airport; empty for any other place. |  |

@@ -20,7 +20,11 @@ IPs operated as commercial VPN exit infrastructure.
 
 ## Overview
 
-For treating traffic from a VPN exit apart from a direct residential connection, in a risk score or a geo policy.
+VPN IP has the ranges commercial VPN services send their users' traffic out from, IPv4 and IPv6 in one file. In general a visitor on a VPN shows you the VPN server's country and network rather than their own, so a rule that relies on either needs to know that first.
+
+`provider` is the service that runs the range, and [VPN Provider](https://docs.internetdata.io/database/vpn-ip/vpn-provider?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=vpn-ip) gives its name and homepage. It's empty where the range isn't tied to a named provider yet. `confidence` is how sure we are that the range is the provider's, so filter on `high` where a false positive costs you more than a miss. `last_seen` is the last day we observed it, which lets you set your own cutoff for how old a row may be.
+
+[VPN IP Extended](https://docs.internetdata.io/database/vpn-ip/vpn-ip-extended?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=vpn-ip) has the same ranges with the kind of evidence behind each one.
 
 ## Fields
 

@@ -20,7 +20,9 @@ Currently-active Tor node IPs.
 
 ## Overview
 
-Traffic from a Tor node is most often sent to extra fraud or abuse review.
+Tor IP has every public Tor node: the exits Tor traffic leaves the network from, and the guard and middle relays before them. In general you can't tell who is behind a request from an exit, since the address belongs to the node, so most teams send that traffic to an extra check.
+
+The file is rebuilt every day and a node that leaves the network drops out within a week, so a departed node stops matching. Most rows are a single address, with `start_ip` and `end_ip` the same. A match means the address is a Tor node, and whether to block it, challenge it or let it through is your policy.
 
 Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database: credit InternetData with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=tor-ip), and share what you build from it under the same license.
 

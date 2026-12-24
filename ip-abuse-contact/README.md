@@ -20,9 +20,9 @@ Who takes abuse reports for every address range, with the email, phone and addre
 
 ## Overview
 
-For each address range, the contact that takes its abuse reports: from the most specific registry record or RWHOIS network that names one. `network` is the block whose record named it, which can be larger than the range when the range inherits a parent's contact.
+For each address range, the contact that takes its abuse reports. Where several blocks cover an address, it's the contact of the most specific one that names one. `network` is the block whose record named it, which can be larger than the range when the range inherits a parent's contact.
 
-Registry placeholders, the masked or dummy emails, phone numbers and addresses some registries publish in their bulk data, are removed rather than passed on.
+Registry placeholders, the masked or dummy emails, phone numbers and addresses, are removed rather than passed on.
 
 ## Fields
 
