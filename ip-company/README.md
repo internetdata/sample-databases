@@ -7,8 +7,8 @@ The organization that uses each IP range, with its domain and type, and the AS t
 | ID | `ip_company_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 10,909,513 entries, 168 MB as CSV and 309 MB as MMDB, on 2026-12-22 |
-| This sample | 100 rows from the 2026-12-22 build |
+| Full database | 10,876,551 entries, 171 MB as CSV and 309 MB as MMDB, on 2026-12-25 |
+| This sample | 100 rows from the 2026-12-25 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=IP+Company+Database+evaluation&products=IP+Company+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-company) |
 | Docs | [docs.internetdata.io/database/ip-company](https://docs.internetdata.io/database/ip-company?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-company) |
 

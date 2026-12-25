@@ -7,8 +7,8 @@ Every address where a BitTorrent client was seen in the last 90 days, flagged ve
 | ID | `bittorrent_ip_v1` |
 | Formats | `csvgz` |
 | Update frequency | Daily |
-| Full database | 121,966,310 entries, 1.59 GB as CSV, on 2026-12-21 |
-| This sample | 100 rows from the 2026-12-21 build |
+| Full database | 128,013,314 entries, 1.68 GB as CSV, on 2026-12-25 |
+| This sample | 100 rows from the 2026-12-25 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=BitTorrent+IP+Database+evaluation&products=BitTorrent+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bittorrent-ip) |
 | Docs | [docs.internetdata.io/database/bittorrent-ip](https://docs.internetdata.io/database/bittorrent-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bittorrent-ip) |
 
@@ -41,7 +41,7 @@ Every IPv4 and IPv6 address where a BitTorrent client was seen in the last 90 da
 | `num_ports` | `integer` | The number of distinct ports BitTorrent clients used at the address in the window. | `1` |
 | `peak_num_ports` | `integer` | The most distinct ports seen at the address on one day: about how many clients shared it at once, high on a VPN exit or a carrier's NAT. | `1` |
 | `indexer` | `boolean` | Whether the address runs an indexer or crawler of the BitTorrent network rather than ordinary clients: far more client identities than ports. | `false` |
-| `clients` | `string` | Comma-joined two-letter codes the clients at the address identify themselves by, such as LT (libtorrent: qBittorrent, Deluge and others), UT (µTorrent) and lt (rTorrent); empty when none did. | `Az` |
+| `clients` | `string` | Comma-joined two-letter codes the clients at the address identify themselves by, such as LT (libtorrent: qBittorrent, Deluge and others), UT (µTorrent) and lt (rTorrent); empty when none did. | `LT,UT` |
 
 ## The full database
 

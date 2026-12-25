@@ -7,8 +7,8 @@ IPs operated as commercial VPN exit infrastructure.
 | ID | `vpn_ip_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 17,328,847 entries, 122 MB as CSV and 165 MB as MMDB, on 2026-12-22 |
-| This sample | 100 rows from the 2026-12-22 build |
+| Full database | 17,383,189 entries, 123 MB as CSV and 167 MB as MMDB, on 2026-12-25 |
+| This sample | 100 rows from the 2026-12-25 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=VPN+IP+Database+evaluation&products=VPN+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=vpn-ip) |
 | Docs | [docs.internetdata.io/database/vpn-ip/vpn-ip](https://docs.internetdata.io/database/vpn-ip/vpn-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=vpn-ip) |
 
@@ -34,7 +34,7 @@ VPN IP has the ranges commercial VPN services send their users' traffic out from
 | --- | --- | --- | --- |
 | `start_ip` | `ipaddress` | Start IP of the IP range. | `1.0.7.231` |
 | `end_ip` | `ipaddress` | End IP of the IP range. | `1.0.7.231` |
-| `provider` | `string` | Commercial VPN provider's unique ID. | `aura` |
+| `provider` | `string` | Commercial VPN provider's unique ID. | `vpngate` |
 | `confidence` | `string` | Confidence of the correctness of this observation. | `low` |
 | `last_seen` | `date` | Last time this observation was made. | `2026-12-18` |
 
@@ -44,7 +44,7 @@ Each record is looked up by IP address and holds:
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `provider` | `string` | Commercial VPN provider's unique ID. | `aura` |
+| `provider` | `string` | Commercial VPN provider's unique ID. | `vpngate` |
 | `confidence` | `string` | Confidence of the correctness of this observation. | `low` |
 | `last_seen` | `date` | Last time this observation was made. | `2026-12-18` |
 

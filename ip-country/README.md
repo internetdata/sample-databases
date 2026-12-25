@@ -7,8 +7,8 @@ Every IP range mapped to its continent and country, each as a code and a name, w
 | ID | `ip_country_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 2,591,076 entries, 21.7 MB as CSV and 8.57 MB as MMDB, on 2026-12-22 |
-| This sample | 100 rows from the 2026-12-22 build |
+| Full database | 2,434,184 entries, 20.7 MB as CSV and 8.29 MB as MMDB, on 2026-12-25 |
+| This sample | 100 rows from the 2026-12-25 build |
 | License | This sample and the full database: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Docs | [docs.internetdata.io/database/ip-country](https://docs.internetdata.io/database/ip-country?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country) |
 

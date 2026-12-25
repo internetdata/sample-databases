@@ -7,8 +7,8 @@ Addresses where public proxies listened or their traffic exited in the last 60 d
 | ID | `pubproxy_ip_60d_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 55,139 entries, 535 KB as CSV and 5.68 MB as MMDB, on 2026-12-22 |
-| This sample | 100 rows from the 2026-12-22 build |
+| Full database | 54,895 entries, 531 KB as CSV and 5.64 MB as MMDB, on 2026-12-25 |
+| This sample | 100 rows from the 2026-12-25 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Public+Proxy+IP+Database+evaluation&products=Public+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-60d) |
 | Docs | [docs.internetdata.io/database/pubproxy-ip/pubproxy-ip-60d](https://docs.internetdata.io/database/pubproxy-ip/pubproxy-ip-60d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-60d) |
 

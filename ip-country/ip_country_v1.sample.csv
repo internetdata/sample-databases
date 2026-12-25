@@ -1,101 +1,101 @@
 start_ip,end_ip,continent,continent_name,country,country_name,timezone,currency_code,currency_name,currency_symbol,flag_emoji,flag_unicode
 1.0.0.0,1.0.0.255,OC,Oceania,AU,Australia,Australia/Brisbane,AUD,Dollar,A$,🇦🇺,U+1F1E6 U+1F1FA
-12.7.168.8,12.7.168.15,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-12.69.0.160,12.69.0.255,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-12.166.14.0,12.166.14.111,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-12.220.91.56,12.220.91.63,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-17.71.224.0,17.71.239.255,EU,Europe,DE,Germany,Europe/Berlin,EUR,Euro,€,🇩🇪,U+1F1E9 U+1F1EA
-24.66.186.183,24.66.186.184,NA,North America,CA,Canada,America/Toronto,CAD,Dollar,CA$,🇨🇦,U+1F1E8 U+1F1E6
-24.79.234.161,24.79.234.164,NA,North America,CA,Canada,America/Toronto,CAD,Dollar,CA$,🇨🇦,U+1F1E8 U+1F1E6
-24.197.53.112,24.197.53.119,NA,North America,US,United States,America/Denver,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-37.59.76.24,37.59.76.35,EU,Europe,FR,France,Europe/Paris,EUR,Euro,€,🇫🇷,U+1F1EB U+1F1F7
-40.128.120.64,40.128.120.67,NA,North America,US,United States,America/Denver,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-40.139.208.84,40.139.208.87,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-45.153.88.0,45.153.88.255,EU,Europe,RO,Romania,Europe/Bucharest,RON,Leu,RON,🇷🇴,U+1F1F7 U+1F1F4
-50.65.149.249,50.65.149.249,NA,North America,CA,Canada,America/Toronto,CAD,Dollar,CA$,🇨🇦,U+1F1E8 U+1F1E6
-50.72.160.219,50.72.160.220,NA,North America,CA,Canada,America/Toronto,CAD,Dollar,CA$,🇨🇦,U+1F1E8 U+1F1E6
-52.97.11.64,52.97.21.127,SA,South America,BR,Brazil,America/Sao_Paulo,BRL,Real,R$,🇧🇷,U+1F1E7 U+1F1F7
-63.76.246.72,63.76.246.127,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-63.158.47.120,63.158.47.127,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-63.253.192.236,63.253.192.239,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-64.124.46.52,64.124.46.55,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-65.42.160.248,65.42.161.39,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-65.152.95.104,65.152.95.119,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-66.16.133.233,66.16.133.255,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-66.123.231.64,66.123.231.95,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-66.248.81.62,66.248.81.63,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-67.120.253.112,67.120.253.127,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-68.69.75.182,68.69.75.185,NA,North America,US,United States,America/Denver,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-68.144.145.247,68.144.145.249,NA,North America,CA,Canada,America/Toronto,CAD,Dollar,CA$,🇨🇦,U+1F1E8 U+1F1E6
-68.148.55.152,68.148.55.168,NA,North America,CA,Canada,America/Toronto,CAD,Dollar,CA$,🇨🇦,U+1F1E8 U+1F1E6
-68.151.245.159,68.151.245.159,NA,North America,CA,Canada,America/Edmonton,CAD,Dollar,CA$,🇨🇦,U+1F1E8 U+1F1E6
-69.77.229.9,69.77.229.13,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-70.37.188.240,70.37.188.251,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-70.77.105.214,70.77.105.216,NA,North America,CA,Canada,America/Vancouver,CAD,Dollar,CA$,🇨🇦,U+1F1E8 U+1F1E6
-71.86.6.100,71.86.6.103,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-72.170.224.0,72.170.252.255,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-74.143.246.104,74.143.246.111,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-76.12.227.120,76.12.227.127,NA,North America,US,United States,America/Denver,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-81.5.183.0,81.5.183.255,AS,Asia,ID,Indonesia,Asia/Jakarta,IDR,Rupiah,IDR,🇮🇩,U+1F1EE U+1F1E9
-89.140.45.48,89.140.45.55,EU,Europe,ES,Spain,Atlantic/Canary,EUR,Euro,€,🇪🇸,U+1F1EA U+1F1F8
-95.46.200.0,95.46.208.255,EU,Europe,BY,Belarus,Europe/Minsk,BYN,Belarusian ruble,BYN,🇧🇾,U+1F1E7 U+1F1FE
-97.86.94.184,97.86.94.211,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-99.76.242.0,99.76.243.255,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-103.208.164.0,103.208.164.255,OC,Oceania,AU,Australia,Australia/Sydney,AUD,Dollar,A$,🇦🇺,U+1F1E6 U+1F1FA
-104.135.196.0,104.135.196.3,EU,Europe,IE,Ireland,Europe/Dublin,EUR,Euro,€,🇮🇪,U+1F1EE U+1F1EA
-113.30.139.0,113.30.139.255,OC,Oceania,AU,Australia,Australia/Brisbane,AUD,Dollar,A$,🇦🇺,U+1F1E6 U+1F1FA
-135.125.194.140,135.125.194.143,EU,Europe,IT,Italy,Europe/Rome,EUR,Euro,€,🇮🇹,U+1F1EE U+1F1F9
-143.99.192.0,143.99.192.255,EU,Europe,CH,Switzerland,Europe/Zurich,CHF,Franc,CHF,🇨🇭,U+1F1E8 U+1F1ED
-148.223.54.18,148.223.54.18,NA,North America,MX,Mexico,America/Monterrey,MXN,Peso,MX$,🇲🇽,U+1F1F2 U+1F1FD
-154.5.249.192,154.5.249.207,NA,North America,CA,Canada,America/Edmonton,CAD,Dollar,CA$,🇨🇦,U+1F1E8 U+1F1E6
-160.81.49.56,160.81.49.63,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-165.1.178.99,165.1.178.99,NA,North America,US,United States,America/Denver,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-172.225.154.220,172.225.154.223,NA,North America,MX,Mexico,America/Hermosillo,MXN,Peso,MX$,🇲🇽,U+1F1F2 U+1F1FD
-174.142.62.216,174.142.62.223,EU,Europe,MT,Malta,Europe/Malta,EUR,Euro,€,🇲🇹,U+1F1F2 U+1F1F9
-181.13.222.160,181.13.222.167,SA,South America,AR,Argentina,America/Argentina/Tucuman,ARS,Peso,ARS,🇦🇷,U+1F1E6 U+1F1F7
-185.32.76.0,185.32.76.255,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-186.153.206.0,186.153.206.7,SA,South America,AR,Argentina,America/Argentina/Cordoba,ARS,Peso,ARS,🇦🇷,U+1F1E6 U+1F1F7
-188.165.181.176,188.165.181.183,EU,Europe,LT,Lithuania,Europe/Vilnius,EUR,Euro,€,🇱🇹,U+1F1F1 U+1F1F9
-192.111.146.228,192.111.146.231,NA,North America,CA,Canada,America/Toronto,CAD,Dollar,CA$,🇨🇦,U+1F1E8 U+1F1E6
-194.45.179.176,194.45.179.183,EU,Europe,NL,The Netherlands,Europe/Amsterdam,EUR,Euro,€,🇳🇱,U+1F1F3 U+1F1F1
-195.190.68.24,195.190.68.27,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-199.167.56.0,199.167.59.255,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-201.117.10.238,201.117.10.238,NA,North America,MX,Mexico,America/Merida,MXN,Peso,MX$,🇲🇽,U+1F1F2 U+1F1FD
-203.8.218.0,203.8.219.255,OC,Oceania,AU,Australia,Australia/Brisbane,AUD,Dollar,A$,🇦🇺,U+1F1E6 U+1F1FA
-205.186.114.0,205.186.115.255,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-207.98.248.44,207.98.248.87,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-208.101.212.0,208.101.218.255,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-209.64.84.248,209.64.84.255,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-209.211.185.192,209.211.185.199,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-212.222.138.232,212.222.138.239,EU,Europe,BE,Belgium,Europe/Brussels,EUR,Euro,€,🇧🇪,U+1F1E7 U+1F1EA
-216.103.69.200,216.103.69.255,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-217.72.96.0,217.72.111.255,EU,Europe,IT,Italy,Europe/Rome,EUR,Euro,€,🇮🇹,U+1F1EE U+1F1F9
-2001:470:28:24d::,2001:470:28:24d:ffff:ffff:ffff:ffff,EU,Europe,RU,Russia,Europe/Moscow,RUB,Ruble,RUB,🇷🇺,U+1F1F7 U+1F1FA
-2001:470:1f11:365::,2001:470:1f11:365:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2001:470:ca17::,2001:470:ca17:ffff:ffff:ffff:ffff:ffff,EU,Europe,AD,Andorra,Europe/Andorra,EUR,Euro,€,🇦🇩,U+1F1E6 U+1F1E9
-2001:920:1a21:7900::,2001:920:1a21:7bff:ffff:ffff:ffff:ffff,EU,Europe,DE,Germany,Europe/Berlin,EUR,Euro,€,🇩🇪,U+1F1E9 U+1F1EA
-2001:1890:1369:9e00::,2001:1890:1369:a3ff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2001:1890:15d3:d200::,2001:1890:15d3:deff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2001:1890:185a:6f00::,2001:1890:185a:7eff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2001:1890:1a99:3500::,2001:1890:1a99:35ff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2001:1890:1e64:8400::,2001:1890:1e64:84ff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2001:1890:1fb9:400::,2001:1890:1fb9:4ff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2402:fcc0::,2402:fcc0:ffff:ffff:ffff:ffff:ffff:ffff,AS,Asia,CN,China,Asia/Shanghai,CNY,Yuan Renminbi,CN¥,🇨🇳,U+1F1E8 U+1F1F3
-2600:5c00:152d::,2600:5c00:1531:ffff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Denver,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2600:6000:b81::,2600:6000:b82:ffff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2600:70ff:ab0d::,2600:70ff:ab0f:ffff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2605:59c7:a000:aff::,2605:59c7:a000:aff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2606:40:2010:2000::,2606:40:2010:23ff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Phoenix,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2607:21c0::,2607:21c0:ffff:ffff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2804:8d8c::,2804:8d8c:ffff:ffff:ffff:ffff:ffff:ffff,SA,South America,BR,Brazil,America/Campo_Grande,BRL,Real,R$,🇧🇷,U+1F1E7 U+1F1F7
-2a01:4f9:4a:1ec1::,2a01:4f9:4a:1ec1:ffff:ffff:ffff:ffff,EU,Europe,FI,Finland,Europe/Helsinki,EUR,Euro,€,🇫🇮,U+1F1EB U+1F1EE
-2a01:ce9c::,2a01:ce9c:7fff:ffff:ffff:ffff:ffff:ffff,AS,Asia,PK,Pakistan,Asia/Karachi,PKR,Rupee,PKR,🇵🇰,U+1F1F5 U+1F1F0
-2a03:b601:ac4::,2a03:b601:ac4:ffff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Detroit,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2a09:bac0:1000:d4::,2a09:bac0:1000:d4:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2a09:bac1:5080:17e9::,2a09:bac1:5080:1817:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2a09:bac1:76e0:e01::,2a09:bac1:76e0:e07:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2a0e:4007:1e::,2a0e:4007:1e:ffff:ffff:ffff:ffff:ffff,AN,Antarctica,HM,Heard Island and McDonald Islands,,AUD,Dollar,A$,🇭🇲,U+1F1ED U+1F1F2
-2a0f:6280:20b7:78a3::,2a0f:6280:20b7:7d0a:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
-2a10:bf81:7548::,2a10:bf81:754f:ffff:ffff:ffff:ffff:ffff,AF,Africa,NG,Nigeria,Africa/Lagos,NGN,Naira,NGN,🇳🇬,U+1F1F3 U+1F1EC
-2a10:bf84:a998::,2a10:bf84:a99f:ffff:ffff:ffff:ffff:ffff,AS,Asia,TH,Thailand,Asia/Bangkok,THB,Baht,THB,🇹🇭,U+1F1F9 U+1F1ED
-2a10:bf87:dd80::,2a10:bf87:dd87:ffff:ffff:ffff:ffff:ffff,NA,North America,CA,Canada,America/Toronto,CAD,Dollar,CA$,🇨🇦,U+1F1E8 U+1F1E6
+12.3.148.104,12.3.148.111,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+12.52.169.224,12.52.169.231,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+12.156.24.200,12.156.24.207,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+12.209.96.96,12.209.96.111,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+13.110.41.133,13.110.41.133,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+23.221.0.0,23.221.15.255,NA,North America,CA,Canada,America/Toronto,CAD,Dollar,CA$,🇨🇦,U+1F1E8 U+1F1E6
+24.149.197.64,24.149.198.127,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+32.59.201.168,32.59.201.175,NA,North America,MX,Mexico,America/Monterrey,MXN,Peso,MX$,🇲🇽,U+1F1F2 U+1F1FD
+38.120.120.0,38.120.120.1,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+40.134.60.232,40.134.60.235,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+43.247.82.64,43.247.82.64,OC,Oceania,AU,Australia,Australia/Sydney,AUD,Dollar,A$,🇦🇺,U+1F1E6 U+1F1FA
+46.243.208.0,46.243.208.255,AS,Asia,AM,Armenia,Asia/Yerevan,AMD,Dram,AMD,🇦🇲,U+1F1E6 U+1F1F2
+51.83.153.12,51.83.153.15,EU,Europe,FR,France,Europe/Paris,EUR,Euro,€,🇫🇷,U+1F1EB U+1F1F7
+62.67.188.4,62.67.188.15,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+63.114.247.248,63.114.247.255,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+63.236.201.0,63.236.201.15,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+64.65.180.48,64.65.180.87,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+64.210.153.153,64.210.153.153,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+65.125.216.144,65.125.216.255,NA,North America,US,United States,America/Denver,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+65.219.83.0,65.219.83.31,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+66.102.251.0,66.102.251.227,AS,Asia,CN,China,Asia/Shanghai,CNY,Yuan Renminbi,CN¥,🇨🇳,U+1F1E8 U+1F1F3
+66.188.116.224,66.188.116.231,NA,North America,US,United States,America/Denver,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+67.113.228.40,67.113.228.47,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+67.141.200.64,67.141.200.127,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+68.114.76.0,68.114.77.255,NA,North America,US,United States,America/Denver,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+69.50.206.15,69.50.206.15,AS,Asia,PH,Philippines,Asia/Manila,PHP,Peso,₱,🇵🇭,U+1F1F5 U+1F1ED
+69.174.107.0,69.174.107.255,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+70.62.232.104,70.62.232.111,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+71.13.138.12,71.13.138.15,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+72.32.105.120,72.32.105.135,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+74.120.13.0,74.120.13.255,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+75.4.224.0,75.4.239.255,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+76.233.88.0,76.233.95.255,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+83.143.48.0,83.143.48.32,EU,Europe,RU,Russia,Europe/Moscow,RUB,Ruble,RUB,🇷🇺,U+1F1F7 U+1F1FA
+91.192.82.0,91.192.82.255,EU,Europe,NL,The Netherlands,Europe/Amsterdam,EUR,Euro,€,🇳🇱,U+1F1F3 U+1F1F1
+96.11.170.4,96.11.170.15,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+98.100.8.224,98.100.8.227,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+102.164.122.0,102.164.122.255,AF,Africa,EG,Egypt,Africa/Cairo,EGP,Pound,EGP,🇪🇬,U+1F1EA U+1F1EC
+103.251.236.0,103.251.239.255,AS,Asia,HK,Hong Kong,Asia/Hong_Kong,HKD,Dollar,HK$,🇭🇰,U+1F1ED U+1F1F0
+104.204.225.0,104.204.229.255,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+119.17.160.132,119.17.160.132,OC,Oceania,AU,Australia,Australia/Sydney,AUD,Dollar,A$,🇦🇺,U+1F1E6 U+1F1FA
+135.196.6.0,135.196.6.255,EU,Europe,ES,Spain,Europe/Madrid,EUR,Euro,€,🇪🇸,U+1F1EA U+1F1F8
+143.137.96.0,143.137.99.255,SA,South America,CO,Colombia,America/Bogota,COP,Peso,COP,🇨🇴,U+1F1E8 U+1F1F4
+148.223.52.174,148.223.52.174,NA,North America,MX,Mexico,America/Monterrey,MXN,Peso,MX$,🇲🇽,U+1F1F2 U+1F1FD
+153.33.237.0,153.33.239.255,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+159.48.162.153,159.48.162.154,EU,Europe,DE,Germany,Europe/Berlin,EUR,Euro,€,🇩🇪,U+1F1E9 U+1F1EA
+163.116.176.115,163.116.176.116,EU,Europe,LU,Luxembourg,Europe/Luxembourg,EUR,Euro,€,🇱🇺,U+1F1F1 U+1F1FA
+172.68.98.0,172.68.98.255,AS,Asia,HK,Hong Kong,Asia/Hong_Kong,HKD,Dollar,HK$,🇭🇰,U+1F1ED U+1F1F0
+174.6.208.2,174.6.208.8,NA,North America,CA,Canada,America/Vancouver,CAD,Dollar,CA$,🇨🇦,U+1F1E8 U+1F1E6
+179.96.192.0,179.96.215.255,SA,South America,BR,Brazil,America/Sao_Paulo,BRL,Real,R$,🇧🇷,U+1F1E7 U+1F1F7
+184.182.129.73,184.182.129.73,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+185.203.34.120,185.203.34.127,AS,Asia,TR,Turkey,Europe/Istanbul,TRY,Lira,TRY,🇹🇷,U+1F1F9 U+1F1F7
+187.157.213.214,187.157.213.214,NA,North America,MX,Mexico,America/Cancun,MXN,Peso,MX$,🇲🇽,U+1F1F2 U+1F1FD
+191.96.176.0,191.96.176.255,EU,Europe,BE,Belgium,Europe/Brussels,EUR,Euro,€,🇧🇪,U+1F1E7 U+1F1EA
+193.141.148.56,193.141.148.87,EU,Europe,NL,The Netherlands,Europe/Amsterdam,EUR,Euro,€,🇳🇱,U+1F1F3 U+1F1F1
+194.196.130.0,194.196.130.255,EU,Europe,IT,Italy,Europe/Rome,EUR,Euro,€,🇮🇹,U+1F1EE U+1F1F9
+198.88.112.0,198.88.115.255,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+200.79.122.66,200.79.122.66,NA,North America,MX,Mexico,America/Monterrey,MXN,Peso,MX$,🇲🇽,U+1F1F2 U+1F1FD
+201.134.108.165,201.134.108.165,NA,North America,MX,Mexico,America/Monterrey,MXN,Peso,MX$,🇲🇽,U+1F1F2 U+1F1FD
+203.222.42.128,203.222.42.255,OC,Oceania,AU,Australia,Australia/Sydney,AUD,Dollar,A$,🇦🇺,U+1F1E6 U+1F1FA
+206.81.144.0,206.81.146.255,NA,North America,US,United States,America/Denver,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+207.144.233.0,207.145.3.255,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+208.127.189.127,208.127.189.128,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+209.89.79.24,209.89.79.39,NA,North America,CA,Canada,America/Edmonton,CAD,Dollar,CA$,🇨🇦,U+1F1E8 U+1F1E6
+209.218.158.160,209.218.158.175,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+212.222.199.112,212.222.199.119,EU,Europe,FI,Finland,Europe/Helsinki,EUR,Euro,€,🇫🇮,U+1F1EB U+1F1EE
+216.101.25.128,216.101.25.143,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+216.253.221.72,216.253.221.87,NA,North America,US,United States,America/Denver,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2001:470:24:5c9::,2001:470:24:5c9:ffff:ffff:ffff:ffff,AS,Asia,CN,China,Asia/Shanghai,CNY,Yuan Renminbi,CN¥,🇨🇳,U+1F1E8 U+1F1F3
+2001:470:1f0b:2c8::,2001:470:1f0b:2c8:ffff:ffff:ffff:ffff,EU,Europe,RU,Russia,Europe/Moscow,RUB,Ruble,RUB,🇷🇺,U+1F1F7 U+1F1FA
+2001:470:73d8::,2001:470:73d8:ffff:ffff:ffff:ffff:ffff,EU,Europe,BG,Bulgaria,Europe/Sofia,BGN,Lev,BGN,🇧🇬,U+1F1E7 U+1F1EC
+2001:550:2:d0::1f:0,2001:550:2:d1::ffff,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2001:1890:1232:9f00::,2001:1890:1232:a1ff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2001:1890:1489:1f00::,2001:1890:1489:24ff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2001:1890:173a:4100::,2001:1890:173a:42ff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2001:1890:1906:be00::,2001:1890:1906:c0ff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2001:1890:1bd0:9500::,2001:1890:1bd0:95ff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2001:1890:1eca:4500::,2001:1890:1eca:4cff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2001:1890:1ffd:7400::,2001:1890:1ffd:74ff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2406:840:a000::,2406:840:afff:ffff:ffff:ffff:ffff:ffff,AS,Asia,CN,China,Asia/Shanghai,CNY,Yuan Renminbi,CN¥,🇨🇳,U+1F1E8 U+1F1F3
+2600:5c00:31a3::,2600:5c00:31a5:ffff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Denver,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2600:6000:f445::,2600:6000:f445:ffff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2600:6c9c:7000:1c5::,2600:6c9c:7000:1c5:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2605:4a80:a400::,2605:4a80:a4ff:ffff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Denver,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2605:ed00:8971::,2605:ed00:8971:ffff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Denver,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2606:54c3:0:b47::,2606:54c3:0:b47:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2804:7f7:f4b6:10::,2804:7f7:f4b7:ffff:ffff:ffff:ffff:ffff,SA,South America,BR,Brazil,America/Sao_Paulo,BRL,Real,R$,🇧🇷,U+1F1E7 U+1F1F7
+2a01:4f9:2b:1029::,2a01:4f9:2b:102c:ffff:ffff:ffff:ffff,EU,Europe,FI,Finland,Europe/Helsinki,EUR,Euro,€,🇫🇮,U+1F1EB U+1F1EE
+2a01:4f9:3070:2ba9::,2a01:4f9:3070:2ba9:ffff:ffff:ffff:ffff,EU,Europe,DE,Germany,Europe/Berlin,EUR,Euro,€,🇩🇪,U+1F1E9 U+1F1EA
+2a02:26f7:d98c:ec68::,2a02:26f7:d98c:ec68:ffff:ffff:ffff:ffff,SA,South America,AR,Argentina,America/Argentina/Cordoba,ARS,Peso,ARS,🇦🇷,U+1F1E6 U+1F1F7
+2a05:b0c2:2c0::,2a05:b0c2:2ff:ffff:ffff:ffff:ffff:ffff,AF,Africa,DZ,Algeria,Africa/Algiers,DZD,Dinar,DZD,🇩🇿,U+1F1E9 U+1F1FF
+2a09:bac1:1120:ee9::,2a09:bac1:1120:f1f:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2a09:bac1:7680:ca50::,2a09:bac1:7680:ca50:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2a09:bac5:b9c8::,2a09:bac5:b9d7:ffff:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Chicago,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2a0f:6280:2027:8a0::,2a0f:6280:2027:8a0:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/New_York,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2a0f:6280:20df:e885::,2a0f:6280:20df:e8e5:ffff:ffff:ffff:ffff,NA,North America,US,United States,America/Los_Angeles,USD,Dollar,$,🇺🇸,U+1F1FA U+1F1F8
+2a10:bf82:b60::,2a10:bf82:b67:ffff:ffff:ffff:ffff:ffff,SA,South America,PE,Peru,America/Lima,PEN,Sol,PEN,🇵🇪,U+1F1F5 U+1F1EA
+2a10:bf85:e20::,2a10:bf85:e27:ffff:ffff:ffff:ffff:ffff,SA,South America,CL,Chile,America/Santiago,CLP,Peso,CLP,🇨🇱,U+1F1E8 U+1F1F1
+2a10:fa80:8000:88::,2a10:fa80:8000:88:ffff:ffff:ffff:ffff,NA,North America,CR,Costa Rica,America/Costa_Rica,CRC,Colon,CRC,🇨🇷,U+1F1E8 U+1F1F7
