@@ -7,8 +7,8 @@ The venue each IP range serves, from airports and hotels to stadiums and campuse
 | ID | `ip_place_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 1,091,033 entries, 23.5 MB as CSV and 68.5 MB as MMDB, on 2026-12-23 |
-| This sample | 100 rows from the 2026-12-23 build |
+| Full database | 1,167,237 entries, 33.5 MB as CSV and 86.1 MB as MMDB, on 2026-12-25 |
+| This sample | 100 rows from the 2026-12-25 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=IP+Place+Database+evaluation&products=IP+Place+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-place) |
 | Docs | [docs.internetdata.io/database/ip-place](https://docs.internetdata.io/database/ip-place?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-place) |
 
@@ -20,15 +20,17 @@ The venue each IP range serves, from airports and hotels to stadiums and campuse
 
 ## Overview
 
-Ranges that serve one place, each with the kind of place, its name and brand, its own coordinates where they're known, its city and country, an airport's IATA code and a confidence. Airports, hotels, stadiums, convention centers, malls, campuses, museums and restaurants are in one file, IPv4 and IPv6 together, with Wi-Fi on aircraft and ships.
+Ranges that serve one place, each with the kind of place, its name and brand, its coordinates and how exact they are, its city, region and country, an airport's IATA code and a confidence. Airports, hotels, stadiums, convention centers, malls, campuses, museums, restaurants and offices are in one file, IPv4 and IPv6 together, with Wi-Fi on aircraft and ships.
 
-`category` is the kind of place, such as `airport`, `hotel`, `stadium` or `conference_center`, one of the values listed with the columns. `name` is the place's name and `brand` the chain it belongs to. `latitude` and `longitude` are the place's own point, empty where it isn't known, so a row without them still names its place. `city` and `country` are the place's, or the range's own where the place's aren't known. `iata` is an airport's three-letter IATA code, empty for any other place.
+`category` is the kind of place, such as `airport`, `hotel`, `stadium` or `conference_center`, one of the values listed with the columns. `name` is the place's name and `brand` the chain it belongs to. `city`, `region` and `country` are the place's, or the range's own where the place's aren't known. `iata` is an airport's three-letter IATA code, empty for any other place.
 
-`in_flight` is Wi-Fi on an aircraft and `at_sea` Wi-Fi on a ship, so their rows carry no name, city or country. `hotspot` is a venue's guest Wi-Fi gateway whose venue isn't named. Places of worship (`mosque`, `church`, `synagogue`, `temple` and `place_of_worship`), schools from preschool to high school, hospitals, clinics, dentists and nursing homes, police and fire stations, prisons and military bases, and government offices, courthouses, embassies and post offices each have a category. A row names the place, never anyone on its network.
+`latitude` and `longitude` say where the place is, and `coord_precision` says what they point at. `place` is the place itself and `address` is its street address, so both put you at the building. `postal_code` and `city` are the center of the place's postal code or city, for a place whose address isn't known. If you draw places on a map or measure a distance to them, filter on `place` and `address`. If you only need the area, every row but a moving one has a point.
+
+`in_flight` is Wi-Fi on an aircraft and `at_sea` Wi-Fi on a ship, so their rows carry no name, coordinates, city or country. `hotspot` is a venue's guest Wi-Fi gateway whose venue isn't named. Places of worship (`mosque`, `church`, `synagogue`, `temple` and `place_of_worship`), schools from preschool to high school, hospitals, clinics, dentists and nursing homes, police and fire stations, prisons and military bases, and government offices, courthouses, embassies and post offices each have a category. A row names the place, never anyone on its network.
 
 `confidence` is how certain it is that the range serves the place: `high` when it surely does, and `medium` when it likely does. Filter on `high` where a false positive costs you more than a miss.
 
-The lookup API answers it too. From Starter, an address lookup's `is_place` says whether the address's range serves a place; from Scale, `place` names it with these columns, less the coordinates, which Max adds, `null` where they aren't known.
+The lookup API answers it too. From Starter, an address lookup's `is_place` says whether the address's range serves a place. From Scale, `place` names it with these columns, less the coordinates. Max adds `latitude`, `longitude` and `coord_precision`; the first two are `null` for a place that moves.
 
 ## Fields
 
@@ -40,10 +42,12 @@ The lookup API answers it too. From Starter, an address lookup's `is_place` says
 | `end_ip` | `ipaddress` | End IP of the IP range. | `1.1.176.89` |
 | `category` | `string` | Kind of place the range serves. Values are listed below. | `government_office` |
 | `name` | `string` | Name of the place, empty where it is not known or the place moves. | `Office of Transport and Traffic Policy a...` |
-| `brand` | `string` | Brand or chain the place belongs to, empty where none is known. | `Holiday Inn Express` |
-| `latitude` | `float` | Latitude of the place itself, empty where the place's own point is not known. | `29.64221` |
-| `longitude` | `float` | Longitude of the place itself, empty where the place's own point is not known. | `-95.15957` |
+| `brand` | `string` | Brand or chain the place belongs to, empty where none is known. | `KeyBank` |
+| `latitude` | `float` | Latitude of the place, as exact as coord_precision says; empty for a place that moves. | `13.75398` |
+| `longitude` | `float` | Longitude of the place, as exact as coord_precision says; empty for a place that moves. | `100.50144` |
+| `coord_precision` | `string` | What latitude and longitude point at. Values are listed below; empty for a place that moves. | `city` |
 | `city` | `string` | City of the place, or of the range where the place's own is not known; empty for a place that moves. | `Bangkok` |
+| `region` | `string` | Region (state/province) name of the city, if any; empty for a place that moves. | `Bangkok` |
 | `country` | `string` | ISO 3166 country code of the place, or of the range where the place's own is not known; empty for a place that moves. | `TH` |
 | `iata` | `string` | IATA code of an airport; empty for any other place. |  |
 | `confidence` | `string` | How sure we are that the range serves the place. Values are listed below. | `high` |
@@ -121,7 +125,20 @@ The lookup API answers it too. From Starter, an address lookup's `is_place` says
 | `public_space` | Public Wi-Fi a city or town runs in its streets, squares, parks or transit. |
 | `coworking_space` | A coworking space or serviced office center. |
 | `training_center` | A training center, language school or driving school for adults. |
+| `business_services` | A professional firm's office: a law or accounting firm, an insurance, mortgage or staffing agency, an advertising, architecture or engineering firm. |
+| `home_services` | A home services company's office: a plumber, electrician, roofer, landscaper, mover, or a heating and cooling or pest control company. |
+| `travel_agency` | A travel agency or tour operator. |
+| `car_rental` | A car or truck rental office. |
 | `hotspot` | A public Wi-Fi network at a venue whose name and kind are not known. |
+
+`coord_precision` is one of:
+
+| Value | Description |
+| --- | --- |
+| `place` | The place's own point on the map. |
+| `address` | The street address the place is registered at, or a number close by on its street. |
+| `postal_code` | The center of the place's postal code. |
+| `city` | The center of the city in the city column. |
 
 `confidence` is one of:
 
@@ -138,10 +155,12 @@ Each record is looked up by IP address and holds:
 | --- | --- | --- | --- |
 | `category` | `string` | Kind of place the range serves. Values are listed below. | `government_office` |
 | `name` | `string` | Name of the place, empty where it is not known or the place moves. | `Office of Transport and Traffic Policy a...` |
-| `brand` | `string` | Brand or chain the place belongs to, empty where none is known. | `Holiday Inn Express` |
-| `latitude` | `float` | Latitude of the place itself, empty where the place's own point is not known. | `29.64221` |
-| `longitude` | `float` | Longitude of the place itself, empty where the place's own point is not known. | `-95.15957` |
+| `brand` | `string` | Brand or chain the place belongs to, empty where none is known. | `KeyBank` |
+| `latitude` | `float` | Latitude of the place, as exact as coord_precision says; empty for a place that moves. | `13.75398` |
+| `longitude` | `float` | Longitude of the place, as exact as coord_precision says; empty for a place that moves. | `100.50144` |
+| `coord_precision` | `string` | What latitude and longitude point at. Values are listed below; empty for a place that moves. | `city` |
 | `city` | `string` | City of the place, or of the range where the place's own is not known; empty for a place that moves. | `Bangkok` |
+| `region` | `string` | Region (state/province) name of the city, if any; empty for a place that moves. | `Bangkok` |
 | `country` | `string` | ISO 3166 country code of the place, or of the range where the place's own is not known; empty for a place that moves. | `TH` |
 | `iata` | `string` | IATA code of an airport; empty for any other place. |  |
 | `confidence` | `string` | How sure we are that the range serves the place. Values are listed below. | `high` |
