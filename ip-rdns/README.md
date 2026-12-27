@@ -7,8 +7,8 @@ The reverse DNS name of every IPv4 and IPv6 address that answers a PTR query.
 | ID | `ip_rdns_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 1,289,341,525 entries, 9.75 GB as CSV, on 2026-12-19 |
-| This sample | 100 rows from the 2026-12-19 build |
+| Full database | 1,293,643,773 entries, 9.61 GB as CSV, on 2026-12-26 |
+| This sample | 100 rows from the 2026-12-26 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=IP+RDNS+Database+evaluation&products=IP+RDNS+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-rdns) |
 | Docs | [docs.internetdata.io/database/ip-rdns](https://docs.internetdata.io/database/ip-rdns?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-rdns) |
 
@@ -29,9 +29,9 @@ IPv6 addresses are written in their compressed form, as in every other database 
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `ip` | `ipaddress` | The IP address, IPv4 or IPv6. | `13.53.15.105` |
-| `domain` | `string` | The host name its reverse DNS (PTR) record points to. | `ec2-13-53-15-105.eu-north-1.compute.amaz...` |
-| `forward_confirmed` | `boolean` | Whether the host name's own forward record (A for IPv4, AAAA for IPv6) points back to the address: "true" or "false", or empty when it hasn't been asked yet or every lookup failed. | `true` |
+| `ip` | `ipaddress` | The IP address, IPv4 or IPv6. | `61.182.147.3` |
+| `domain` | `string` | The host name its reverse DNS (PTR) record points to. | `hebei.182.61.IN-ADDR.ARPA` |
+| `forward_confirmed` | `boolean` | Whether the host name's own forward record (A for IPv4, AAAA for IPv6) points back to the address: "true" or "false", or empty when it hasn't been asked yet or every lookup failed. | `false` |
 
 ## The full database
 
