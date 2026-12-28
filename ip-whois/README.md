@@ -64,19 +64,19 @@ The MMDB answers each address with the most specific record holding it, in fewer
 | `abuse_email` | `string` | Email of the record's abuse contact. | `abuse@pldt.com.ph` |
 | `abuse_name` | `string` | Name of the record's abuse contact. | `ABUSE PLDTPH` |
 | `abuse_phone` | `string` | Phone number of the record's abuse contact. | `+1-800-829-0420` |
-| `abuse_kind` | `string` | What the abuse contact is: person, role (a role account) or irt (an incident response team). | `role` |
+| `abuse_kind` | `string` | What the abuse contact is: person, role (a role account) or irt (an incident response team). LACNIC registers every contact as a person, so about one in six of its person rows is really a team or a company. Empty where the record names no abuse contact, or where a network operator's own RWHOIS server names one without saying what it is. | `role` |
 | `abuse_country` | `string` | ISO 3166 country code of the abuse contact, where the registry states one (ARIN, APNIC, IDNIC). | `US` |
 | `abuse_city` | `string` | City of the abuse contact, where the registry states one (ARIN). | `Littleton` |
 | `admin_name` | `string` | Name of the administrative contact. | `Intelsat Ripe Admin` |
 | `admin_email` | `string` | Email of the administrative contact. | `doc@intelsat.com` |
 | `admin_phone` | `string` | Phone number of the administrative contact. | `+1-800-829-0420` |
-| `admin_kind` | `string` | What the administrative contact is: person or role (a role account). | `role` |
+| `admin_kind` | `string` | What the administrative contact is: person or role (a role account). LACNIC registers every contact as a person, so about one in six of its person rows is really a team or a company. Empty where the record names no administrative contact, or where a network operator's own RWHOIS server names one without saying what it is. | `role` |
 | `admin_country` | `string` | ISO 3166 country code of the administrative contact, where the registry states one (ARIN, APNIC, IDNIC). | `US` |
 | `admin_city` | `string` | City of the administrative contact, where the registry states one (ARIN). | `Littleton` |
 | `tech_name` | `string` | Name of the technical contact. | `Intelsat Ripe Admin` |
 | `tech_email` | `string` | Email of the technical contact. | `doc@intelsat.com` |
 | `tech_phone` | `string` | Phone number of the technical contact. | `+1-800-829-0420` |
-| `tech_kind` | `string` | What the technical contact is: person or role (a role account). | `role` |
+| `tech_kind` | `string` | What the technical contact is: person or role (a role account). LACNIC registers every contact as a person, so about one in six of its person rows is really a team or a company. Empty where the record names no technical contact, or where a network operator's own RWHOIS server names one without saying what it is. | `role` |
 | `tech_country` | `string` | ISO 3166 country code of the technical contact, where the registry states one (ARIN, APNIC, IDNIC). | `US` |
 | `tech_city` | `string` | City of the technical contact, where the registry states one (ARIN). | `Littleton` |
 | `org_name` | `string` | Name of the holding organization. | `FROST BANK` |

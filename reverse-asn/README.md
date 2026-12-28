@@ -7,8 +7,8 @@ Every AS whose addresses registered domains resolve to, with how many domains th
 | ID | `reverse_asn_v1` |
 | Formats | `csvgz` |
 | Update frequency | Weekly |
-| Full database | 53,400 entries, 37.6 MB as CSV, on 2026-12-20 |
-| This sample | 100 rows from the 2026-12-20 build |
+| Full database | 53,474 entries, 37.6 MB as CSV, on 2026-12-27 |
+| This sample | 100 rows from the 2026-12-27 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Reverse+ASN+Database+evaluation&products=Reverse+ASN+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-asn) |
 | Docs | [docs.internetdata.io/database/reverse-asn](https://docs.internetdata.io/database/reverse-asn?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-asn) |
 
