@@ -35,7 +35,7 @@ For letting a verified crawler through bot rules by the operator that vouches fo
 | `categories` | `string` | What those bots do, joined by \|, empty where unknown. | `ai_assistant` |
 | `identity` | `string` | How we know the range is a bot's. | `undeclared` |
 | `verified_by` | `string` | How a verified range verified, empty for any other identity. | `list` |
-| `confidence` | `string` | How sure we are the range is what the row says: high, medium or low. | `high` |
+| `confidence` | `string` | How sure we are the range is what the row says: high or medium. | `high` |
 | `first_seen` | `date` | The first day the range was seen as such. | `2026-11-21` |
 | `last_seen` | `date` | The last day the range was seen as such. | `2026-12-23` |
 
@@ -87,7 +87,7 @@ Each record is looked up by IP address and holds:
 | `categories` | `string` | What those bots do, joined by \|, empty where unknown. | `ai_assistant` |
 | `identity` | `string` | How we know the range is a bot's. | `undeclared` |
 | `verified_by` | `string` | How a verified range verified, empty for any other identity. | `list` |
-| `confidence` | `string` | How sure we are the range is what the row says: high, medium or low. | `high` |
+| `confidence` | `string` | How sure we are the range is what the row says: high or medium. | `high` |
 | `first_seen` | `date` | The first day the range was seen as such. | `2026-11-21` |
 | `last_seen` | `date` | The last day the range was seen as such. | `2026-12-23` |
 

@@ -93,6 +93,7 @@ The lookup API answers it too. From Starter, an address lookup's `is_place` says
 | `restaurant` | A restaurant, fast food or takeaway. |
 | `bar` | A bar, pub or brewery taproom. |
 | `coffee_shop` | A coffee shop, cafe or tea house. |
+| `internet_cafe` | An internet cafe, net bar or PC room, which rents computers and internet access by the hour. |
 | `bakery` | A bakery or patisserie. |
 | `nightclub` | A nightclub or dance club. |
 | `bank` | A bank or credit union branch. |
