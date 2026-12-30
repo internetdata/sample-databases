@@ -24,6 +24,8 @@ IPs of privacy relays, such as iCloud Private Relay, and of enterprise web gatew
 
 Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database: credit InternetData with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=relay-ip), and share what you build from it under the same license.
 
+Relay IP is also [on GitHub](https://github.com/internetdata/relay-ip-database), where you can download the same files with no account, or as a plain list of ranges.
+
 ## Fields
 
 ### CSV (`csvgz`)

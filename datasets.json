@@ -3939,7 +3939,7 @@
             "docs": "https://docs.internetdata.io/database/domain-list",
             "page": "https://internetdata.io/databases/domain-list",
             "sample": {
-                "cut": "2026-12-22",
+                "cut": "2026-12-29",
                 "rows": 100,
                 "files": {
                     "csv": "domain-list/domain_list_v1.sample.csv",
@@ -3947,9 +3947,9 @@
                 }
             },
             "database": {
-                "entries": 375496976,
+                "entries": 377354436,
                 "size": {
-                    "csvgz": 1530691671
+                    "csvgz": 1538184684
                 }
             },
             "columns": {

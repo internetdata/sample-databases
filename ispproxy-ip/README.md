@@ -46,7 +46,7 @@ A row's `provider` is an empty string where the address isn't attributed to a pr
 | --- | --- |
 | `high` | We are sure the address is an ISP proxy. |
 | `medium` | The address is likely an ISP proxy, less certainly than a high one. |
-| `low` | The address may be an ISP proxy, on evidence too weak to block it on alone. |
+| `low` | We list the address as an ISP proxy, less certainly than a medium one. |
 
 ### MMDB (`mmdb`)
 
