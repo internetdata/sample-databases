@@ -9,7 +9,7 @@
 | Database | What it holds | Formats | Updated |
 | --- | --- | --- | --- |
 | [IP Geolocation](ip-geolocation/) | Every IP range mapped to continent, country, region and city, with the city's coordinates, timezone, postal code and GeoNames ID, an accuracy radius, the date the location last changed, and a US range's DMA code. | CSV, MMDB | Daily |
-| [IP Place](ip-place/) | The venue each IP range serves, from airports and hotels to stadiums and campuses, with its name, brand, point, city and country, an airport's IATA code and a confidence. | CSV, MMDB | Daily |
+| [IP Place](ip-place/) | The venue each IP range serves, from airports and hotels to stadiums and campuses, with its name, brand, coordinates and how exact they are, city, region and country, an airport's IATA code and a confidence. | CSV, MMDB | Daily |
 | [IP Country](ip-country/) (Open) | Every IP range mapped to its continent and country, each as a code and a name, with its timezone and the country's currency and flag. | CSV, MMDB | Daily |
 | [IP Timezone](ip-timezone/) (Open) | Every IP range mapped to an IANA timezone, with its country. | CSV, MMDB | Daily |
 | [IP Country Flag](ip-country-flag/) (Open) | Every IP range mapped to its country's flag, as an emoji and its Unicode code points. | CSV, MMDB | Daily |
@@ -68,7 +68,7 @@
 
 | Database | What it holds | Formats | Updated |
 | --- | --- | --- | --- |
-| [Domain List](domain-list/) | Every registered domain in the generic top-level domains, .com, .net and .org among them, and in .fr, .se, .sk and a few other country codes, with the domains in use under the rest, .de and .uk among them, one name per row. | CSV | Weekly |
+| [Domain List](domain-list/) | Every active domain in the generic top-level domains, .com, .net and .org among them, and in .fr, .se, .sk and a few other country codes, with the domains in use under the rest, .de and .uk among them, one name per row. | CSV | Weekly |
 | [Newly Registered Domains](newly-registered-domains/) | Every domain added to the generic top-level domains in the last 30 days, updated daily, with the day it was added, the day it was removed if it was, the last day it was listed before, its nameservers and its IPv4 addresses, one row each time a domain is added. | CSV | Daily |
 | [Domain DNS A](domain-dns-a/) | Each domain's IPv4 addresses from its A records, with CNAMEs followed, one address per row. | CSV | Weekly |
 | [Domain DNS AAAA](domain-dns-aaaa/) | Each domain's IPv6 addresses from its AAAA records, with CNAMEs followed, one address per row. | CSV | Weekly |

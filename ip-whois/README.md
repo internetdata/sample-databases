@@ -20,7 +20,7 @@ Every network record the registries publish, with its holder, status, contacts a
 
 ## Overview
 
-One row per network record in the public data of AFRINIC, APNIC, ARIN, LACNIC and the RIPE NCC, the national registries under APNIC, and operators' RWHOIS servers, at every level of nesting, IPv4 and IPv6. `source` says where a record comes from, and `parent` names the smallest other record that contains it.
+One row per network record in the public data of AFRINIC, APNIC, ARIN, LACNIC and the RIPE NCC, the national registries under APNIC, and operators' RWHOIS servers, at every level of nesting, IPv4 and IPv6. `source` says where a record comes from, and `parent` names the smallest other enclosing record (skipping registry placeholders, so a top-level allocation has no parent).
 
 Admin and technical contacts are the record's own, else its organization's. The abuse contact is the record's own, else its incident response team's, else its organization's. Bulk registry data leaves out what privacy rules withhold, most often a personal contact's email, so those fields are empty there.
 

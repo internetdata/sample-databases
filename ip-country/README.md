@@ -28,7 +28,7 @@ Every IPv4 and IPv6 range matched to its continent and country, each by code and
 - `currency_code`, `currency_name` and `currency_symbol`: the country's currency, by its ISO 4217 code.
 - `flag_emoji` and `flag_unicode`: the country's flag as an emoji and as its two Unicode code points.
 
-Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database: credit InternetData with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country), and share what you build from it under the same license.
+Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database, commercial use included. If you share the data itself, name InternetData, with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country), and the license, with a link to it. A changed copy that you publish keeps that license.
 
 ## Fields
 

@@ -22,7 +22,7 @@ Every IP range mapped to an IANA timezone, with its country.
 
 Every IPv4 and IPv6 range mapped to an IANA timezone, with the country alongside it. A range's zone is the one [IP Geolocation](https://docs.internetdata.io/database/ip-geolocation?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-timezone) gives it, the zone of its city, and neighboring ranges in the same zone are merged into one row, so this file holds fewer rows than IP Geolocation. The few ranges with no city, in Bouvet Island (BV) and Heard Island (HM), have no zone and are left out.
 
-Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database: credit InternetData with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-timezone), and share what you build from it under the same license.
+Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database, commercial use included. If you share the data itself, name InternetData, with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-timezone), and the license, with a link to it. A changed copy that you publish keeps that license.
 
 ## Fields
 

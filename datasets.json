@@ -160,7 +160,7 @@
         {
             "id": "ip_place_v1",
             "name": "IP Place",
-            "summary": "The venue each IP range serves, from airports and hotels to stadiums and campuses, with its name, brand, point, city and country, an airport's IATA code and a confidence.",
+            "summary": "The venue each IP range serves, from airports and hotels to stadiums and campuses, with its name, brand, coordinates and how exact they are, city, region and country, an airport's IATA code and a confidence.",
             "folder": "ip-place",
             "formats": [
                 "csvgz",
@@ -2465,7 +2465,7 @@
             "docs": "https://docs.internetdata.io/database/domain-ip-ranges/domain-ip-ranges-alias",
             "page": "https://internetdata.io/databases/domain-ip-ranges#domain-ip-ranges-alias",
             "sample": {
-                "cut": "2026-12-23",
+                "cut": "2026-12-30",
                 "rows": 100,
                 "files": {
                     "csv": "domain-ip-ranges-alias/domain_ip_ranges_alias_v1.sample.csv",
@@ -2473,9 +2473,9 @@
                 }
             },
             "database": {
-                "entries": 764574,
+                "entries": 1035421,
                 "size": {
-                    "csvgz": 6157237
+                    "csvgz": 8464945
                 }
             },
             "columns": {
@@ -3929,7 +3929,7 @@
         {
             "id": "domain_list_v1",
             "name": "Domain List",
-            "summary": "Every registered domain in the generic top-level domains, .com, .net and .org among them, and in .fr, .se, .sk and a few other country codes, with the domains in use under the rest, .de and .uk among them, one name per row.",
+            "summary": "Every active domain in the generic top-level domains, .com, .net and .org among them, and in .fr, .se, .sk and a few other country codes, with the domains in use under the rest, .de and .uk among them, one name per row.",
             "folder": "domain-list",
             "formats": [
                 "csvgz"
@@ -3974,7 +3974,7 @@
             "docs": "https://docs.internetdata.io/database/newly-registered-domains",
             "page": "https://internetdata.io/databases/newly-registered-domains",
             "sample": {
-                "cut": "2026-12-23",
+                "cut": "2026-12-30",
                 "rows": 100,
                 "files": {
                     "csv": "newly-registered-domains/newly_registered_domains_v1.sample.csv",
@@ -3982,9 +3982,9 @@
                 }
             },
             "database": {
-                "entries": 9138185,
+                "entries": 11969475,
                 "size": {
-                    "csvgz": 138303387
+                    "csvgz": 185796479
                 }
             },
             "columns": {

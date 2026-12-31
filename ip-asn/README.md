@@ -24,7 +24,7 @@ Every range in the global routing table, split so that each address belongs to t
 
 `rpki_status` is the route's validation against the published RPKI data (RFC 6811). Bogon space and reserved AS numbers are left out.
 
-Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database: credit InternetData with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-asn), and share what you build from it under the same license.
+Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database, commercial use included. If you share the data itself, name InternetData, with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-asn), and the license, with a link to it. A changed copy that you publish keeps that license.
 
 ## Fields
 

@@ -22,7 +22,7 @@ Every IP range mapped to its country's currency: the code, the name and the symb
 
 Every IPv4 and IPv6 range matched to its country's official currency: the ISO 4217 code, the name and the symbol. The country is the one [IP Geolocation](https://docs.internetdata.io/database/ip-geolocation?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country-currency) gives the same range. A handful of countries and territories share a currency or use another's; each range still carries its own country code alongside the currency it uses there.
 
-Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database: credit InternetData with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country-currency), and share what you build from it under the same license.
+Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database, commercial use included. If you share the data itself, name InternetData, with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country-currency), and the license, with a link to it. A changed copy that you publish keeps that license.
 
 ## Fields
 

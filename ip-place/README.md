@@ -1,6 +1,6 @@
 # IP Place
 
-The venue each IP range serves, from airports and hotels to stadiums and campuses, with its name, brand, point, city and country, an airport's IATA code and a confidence.
+The venue each IP range serves, from airports and hotels to stadiums and campuses, with its name, brand, coordinates and how exact they are, city, region and country, an airport's IATA code and a confidence.
 
 | Field | Value |
 | --- | --- |

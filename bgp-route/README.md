@@ -19,7 +19,7 @@ Every announced BGP prefix with its origin AS, collector visibility and RPKI sta
 
 ## Overview
 
-A prefix that more than one AS originates (MOAS) has a row per origin. `peer_count` counts the collector peers that saw the route, a measure of how widely it's visible, and `first_seen` is the first day it appeared in our routing history.
+A prefix that more than one AS originates (MOAS) has a row per origin. `peer_count` counts the collector peers that saw the route, a measure of how widely it's visible, and `first_seen` is the first day it appeared in our routing history. That history starts on October 2, 2026, so a route with that date was announced on that day and may be much older.
 
 ## Fields
 
@@ -32,7 +32,7 @@ A prefix that more than one AS originates (MOAS) has a row per origin. `peer_cou
 | `origin_asn` | `integer` | The origin AS announcing this prefix. A prefix with several origins (MOAS) appears once per origin. | `13335` |
 | `peer_count` | `integer` | How many route collector peers saw this (prefix, origin): a measure of how widely it's visible. | `17` |
 | `rpki_status` | `string` | RFC 6811 route origin validation: valid, invalid:origin, invalid:length, or not_found. | `valid` |
-| `first_seen` | `date` | The first day this (prefix, origin) was observed in our BGP history. | `2026-10-02` |
+| `first_seen` | `date` | The first day this (prefix, origin) was observed in our BGP history, which starts on 2026-10-02. | `2026-10-02` |
 
 ## The full database
 

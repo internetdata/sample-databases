@@ -22,7 +22,7 @@ Every IP range mapped to its country's flag, as an emoji and its Unicode code po
 
 Every IPv4 and IPv6 range matched to its country, with the flag as both an emoji and its Unicode code points: `flag_emoji` for a system that renders emoji, `flag_unicode` for one that does not. The country is the one [IP Geolocation](https://docs.internetdata.io/database/ip-geolocation?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country-flag) gives the same range; this file carries no region or city.
 
-Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database: credit InternetData with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country-flag), and share what you build from it under the same license.
+Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database, commercial use included. If you share the data itself, name InternetData, with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country-flag), and the license, with a link to it. A changed copy that you publish keeps that license.
 
 ## Fields
 

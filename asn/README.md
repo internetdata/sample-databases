@@ -25,7 +25,7 @@ The announcement columns count what the AS originates in the global routing tabl
 
 [IP ASN](https://docs.internetdata.io/database/ip-asn?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=asn) maps every announced range to its origin AS, and [ASN Whois](https://docs.internetdata.io/database/asn-whois?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=asn) carries each AS number's registry record and contacts. [ASN Extended](https://docs.internetdata.io/database/asn/asn-extended?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=asn) adds each AS number's upstreams, peers and downstreams, its customer cone, its rank, whether it is Tier 1 and the other AS numbers its organization holds.
 
-Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database: credit InternetData with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=asn), and share what you build from it under the same license.
+Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database, commercial use included. If you share the data itself, name InternetData, with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=asn), and the license, with a link to it. A changed copy that you publish keeps that license.
 
 ## Fields
 

@@ -22,7 +22,7 @@ IPs of privacy relays and enterprise web gateways.
 
 IPs of privacy relays, such as iCloud Private Relay, and of enterprise web gateways, such as Zscaler. Use it to tell relayed traffic from direct traffic without blocking it outright: relay users are typically real people with a privacy setting on, and a gateway carries a company's staff at work.
 
-Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database: credit InternetData with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=relay-ip), and share what you build from it under the same license.
+Free under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like every Open database, commercial use included. If you share the data itself, name InternetData, with a link to [internetdata.io](https://internetdata.io/?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=relay-ip), and the license, with a link to it. A changed copy that you publish keeps that license.
 
 Relay IP is also [on GitHub](https://github.com/internetdata/relay-ip-database), where you can download the same files with no account, or as a plain list of ranges.
 
