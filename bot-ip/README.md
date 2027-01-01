@@ -96,8 +96,12 @@ Each record is looked up by IP address and holds:
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Bot+IP+Database+evaluation&products=Bot+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bot-ip) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o bot_ip_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=bot_ip_v1&format=csvgz&apikey=$APIKEY"
-curl -L -o bot_ip_v1.mmdb "https://internetdata.io/api/v2/database/download?id=bot_ip_v1&format=mmdb&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=bot_ip_v1&format=csvgz" \
+  -o "bot_ip_v1.csv.gz.new" && mv "bot_ip_v1.csv.gz.new" "bot_ip_v1.csv.gz"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=bot_ip_v1&format=mmdb" \
+  -o "bot_ip_v1.mmdb.new" && mv "bot_ip_v1.mmdb.new" "bot_ip_v1.mmdb"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/bot-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bot-ip), cut from the latest build.

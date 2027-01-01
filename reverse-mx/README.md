@@ -42,7 +42,9 @@ To find the domains that share a domain's mail servers, look up its MX records i
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Reverse+MX+Database+evaluation&products=Reverse+MX+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-mx) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o reverse_mx_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=reverse_mx_v1&format=csvgz&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=reverse_mx_v1&format=csvgz" \
+  -o "reverse_mx_v1.csv.gz.new" && mv "reverse_mx_v1.csv.gz.new" "reverse_mx_v1.csv.gz"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/reverse-mx?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-mx), cut from the latest build.

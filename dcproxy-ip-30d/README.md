@@ -7,8 +7,8 @@ Datacenter-hosted proxy IPs seen in the last 30 days, with provider attribution.
 | ID | `dcproxy_ip_30d_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 1,174,725 entries, 4.86 MB as CSV and 7.30 MB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 3,332,335 entries, 10.6 MB as CSV and 6.30 MB as MMDB, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Datacenter+Proxy+IP+Database+evaluation&products=Datacenter+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-30d) |
 | Docs | [docs.internetdata.io/database/dcproxy-ip/dcproxy-ip-30d](https://docs.internetdata.io/database/dcproxy-ip/dcproxy-ip-30d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-30d) |
 
@@ -54,8 +54,12 @@ Each record is looked up by IP address and holds:
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Datacenter+Proxy+IP+Database+evaluation&products=Datacenter+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-30d) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o dcproxy_ip_30d_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=dcproxy_ip_30d_v1&format=csvgz&apikey=$APIKEY"
-curl -L -o dcproxy_ip_30d_v1.mmdb "https://internetdata.io/api/v2/database/download?id=dcproxy_ip_30d_v1&format=mmdb&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=dcproxy_ip_30d_v1&format=csvgz" \
+  -o "dcproxy_ip_30d_v1.csv.gz.new" && mv "dcproxy_ip_30d_v1.csv.gz.new" "dcproxy_ip_30d_v1.csv.gz"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=dcproxy_ip_30d_v1&format=mmdb" \
+  -o "dcproxy_ip_30d_v1.mmdb.new" && mv "dcproxy_ip_30d_v1.mmdb.new" "dcproxy_ip_30d_v1.mmdb"
 ```
 
 It's part of [Datacenter Proxy IP](https://internetdata.io/databases/datacenter-proxy-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=dcproxy-ip-30d) on internetdata.io.

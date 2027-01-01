@@ -7,8 +7,8 @@ Every IP range mapped to continent, country, region and city, with the city's co
 | ID | `ip_geolocation_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 13,072,253 entries, 161 MB as CSV and 107 MB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 13,014,711 entries, 162 MB as CSV and 111 MB as MMDB, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=IP+Geolocation+Database+evaluation&products=IP+Geolocation+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-geolocation) |
 | Docs | [docs.internetdata.io/database/ip-geolocation](https://docs.internetdata.io/database/ip-geolocation?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-geolocation) |
 
@@ -52,7 +52,7 @@ The continent, the country, the timezone, the currency and the flag of every ran
 | `geoname_id` | `string` | GeoNames ID of the city. | `2174003` |
 | `accuracy_radius` | `integer` | Radius in km around the latitude and longitude that holds the true location with 67% confidence; 20000 for an anycast range, which answers from many places. | `20000` |
 | `last_changed` | `date` | Date the range's location (country, region, city or coordinates) last changed. The earliest date in the file means on or before that day. | `2026-10-13` |
-| `dma_code` | `string` | The city's US TV market (DMA, designated market area) as its 3-digit code: 501 is New York, 803 Los Angeles. Empty outside the US. | `534` |
+| `dma_code` | `string` | The city's US TV market (DMA, designated market area) as its 3-digit code: 501 is New York, 803 Los Angeles. Empty outside the US. | `623` |
 
 ### MMDB (`mmdb`)
 
@@ -73,15 +73,19 @@ Each record is looked up by IP address and holds:
 | `geoname_id` | `string` | GeoNames ID of the city. | `2174003` |
 | `accuracy_radius` | `integer` | Radius in km around the latitude and longitude that holds the true location with 67% confidence; 20000 for an anycast range, which answers from many places. | `20000` |
 | `last_changed` | `date` | Date the range's location (country, region, city or coordinates) last changed. The earliest date in the file means on or before that day. | `2026-10-13` |
-| `dma_code` | `string` | The city's US TV market (DMA, designated market area) as its 3-digit code: 501 is New York, 803 Los Angeles. Empty outside the US. | `534` |
+| `dma_code` | `string` | The city's US TV market (DMA, designated market area) as its 3-digit code: 501 is New York, 803 Los Angeles. Empty outside the US. | `623` |
 
 ## The full database
 
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=IP+Geolocation+Database+evaluation&products=IP+Geolocation+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-geolocation) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o ip_geolocation_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=ip_geolocation_v1&format=csvgz&apikey=$APIKEY"
-curl -L -o ip_geolocation_v1.mmdb "https://internetdata.io/api/v2/database/download?id=ip_geolocation_v1&format=mmdb&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=ip_geolocation_v1&format=csvgz" \
+  -o "ip_geolocation_v1.csv.gz.new" && mv "ip_geolocation_v1.csv.gz.new" "ip_geolocation_v1.csv.gz"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=ip_geolocation_v1&format=mmdb" \
+  -o "ip_geolocation_v1.mmdb.new" && mv "ip_geolocation_v1.mmdb.new" "ip_geolocation_v1.mmdb"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/ip-geolocation?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-geolocation), cut from the latest build.

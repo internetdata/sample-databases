@@ -7,8 +7,8 @@ Addresses where public proxies listened or their traffic exited in the last 7 da
 | ID | `pubproxy_ip_7d_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 24,195 entries, 183 KB as CSV and 1.39 MB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 24,034 entries, 183 KB as CSV and 1.39 MB as MMDB, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Public+Proxy+IP+Database+evaluation&products=Public+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-7d) |
 | Docs | [docs.internetdata.io/database/pubproxy-ip/pubproxy-ip-7d](https://docs.internetdata.io/database/pubproxy-ip/pubproxy-ip-7d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-7d) |
 
@@ -45,8 +45,8 @@ Public Proxy IP comes in six windows, 1, 7, 14, 30, 60 and 90 days. A shorter on
 | `num_ports` | `integer` | Number of distinct ports a public proxy listened on at this address; 0 when it is only an exit, or its port is not known. | `1` |
 | `num_proxies` | `integer` | Number of distinct public proxies whose traffic left from this address; 0 when it is only an entry. | `0` |
 | `country` | `string` | ISO 3166-1 alpha-2 country code of the IP address. | `TH` |
-| `last_seen` | `date` | Last time within the last 7 days this address was seen at either end of a public proxy. | `2026-12-24` |
-| `last_usable` | `date` | Last time within the last 7 days a request through a public proxy was answered with this address at either end; empty when none was. | `2026-12-24` |
+| `last_seen` | `date` | Last time within the last 7 days this address was seen at either end of a public proxy. | `2026-12-28` |
+| `last_usable` | `date` | Last time within the last 7 days a request through a public proxy was answered with this address at either end; empty when none was. | `2026-12-31` |
 
 `protocols` is one of:
 
@@ -69,16 +69,20 @@ Each record is looked up by IP address and holds:
 | `num_ports` | `integer` | Number of distinct ports a public proxy listened on at this address; 0 when it is only an exit, or its port is not known. | `1` |
 | `num_proxies` | `integer` | Number of distinct public proxies whose traffic left from this address; 0 when it is only an entry. | `0` |
 | `country` | `string` | ISO 3166-1 alpha-2 country code of the IP address. | `TH` |
-| `last_seen` | `date` | Last time within the last 7 days this address was seen at either end of a public proxy. | `2026-12-24` |
-| `last_usable` | `date` | Last time within the last 7 days a request through a public proxy was answered with this address at either end; empty when none was. | `2026-12-24` |
+| `last_seen` | `date` | Last time within the last 7 days this address was seen at either end of a public proxy. | `2026-12-28` |
+| `last_usable` | `date` | Last time within the last 7 days a request through a public proxy was answered with this address at either end; empty when none was. | `2026-12-31` |
 
 ## The full database
 
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Public+Proxy+IP+Database+evaluation&products=Public+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-7d) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o pubproxy_ip_7d_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=pubproxy_ip_7d_v1&format=csvgz&apikey=$APIKEY"
-curl -L -o pubproxy_ip_7d_v1.mmdb "https://internetdata.io/api/v2/database/download?id=pubproxy_ip_7d_v1&format=mmdb&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=pubproxy_ip_7d_v1&format=csvgz" \
+  -o "pubproxy_ip_7d_v1.csv.gz.new" && mv "pubproxy_ip_7d_v1.csv.gz.new" "pubproxy_ip_7d_v1.csv.gz"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=pubproxy_ip_7d_v1&format=mmdb" \
+  -o "pubproxy_ip_7d_v1.mmdb.new" && mv "pubproxy_ip_7d_v1.mmdb.new" "pubproxy_ip_7d_v1.mmdb"
 ```
 
 It's part of [Public Proxy IP](https://internetdata.io/databases/public-proxy-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-7d) on internetdata.io.

@@ -21,7 +21,7 @@ The registry record of every AS number, with its holder and contacts.
 
 One row per AS number, taken from the registry that delegated it. Where another registry keeps a stub that points elsewhere, or a national registry shares the record with APNIC, the delegating registry's record is the one published.
 
-Contacts are resolved to names, emails and phone numbers: admin and technical from the record, else its organization; abuse from the record, else its incident response team, else its organization. Bulk registry data leaves out what privacy rules withhold, most often a personal contact's email, so those fields are empty there.
+Contacts are resolved to names, emails and phone numbers: admin and technical from the record, else its organization (for RIPE, role accounts only, leaving out redacted personal contacts); abuse from the record, else its incident response team, else its organization or an abuse or operations mailbox on its contacts. Where privacy rules withhold a personal contact's details, those fields stay empty.
 
 ## Fields
 
@@ -75,7 +75,9 @@ Contacts are resolved to names, emails and phone numbers: admin and technical fr
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=ASN+Whois+Database+evaluation&products=ASN+Whois+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=asn-whois) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o asn_whois_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=asn_whois_v1&format=csvgz&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=asn_whois_v1&format=csvgz" \
+  -o "asn_whois_v1.csv.gz.new" && mv "asn_whois_v1.csv.gz.new" "asn_whois_v1.csv.gz"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/asn-whois?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=asn-whois), cut from the latest build.

@@ -7,8 +7,8 @@ Addresses where public proxies listened or their traffic exited in the last 90 d
 | ID | `pubproxy_ip_90d_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 61,214 entries, 594 KB as CSV and 6.22 MB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 63,523 entries, 621 KB as CSV and 6.51 MB as MMDB, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Public+Proxy+IP+Database+evaluation&products=Public+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-90d) |
 | Docs | [docs.internetdata.io/database/pubproxy-ip/pubproxy-ip-90d](https://docs.internetdata.io/database/pubproxy-ip/pubproxy-ip-90d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-90d) |
 
@@ -77,8 +77,12 @@ Each record is looked up by IP address and holds:
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Public+Proxy+IP+Database+evaluation&products=Public+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-90d) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o pubproxy_ip_90d_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=pubproxy_ip_90d_v1&format=csvgz&apikey=$APIKEY"
-curl -L -o pubproxy_ip_90d_v1.mmdb "https://internetdata.io/api/v2/database/download?id=pubproxy_ip_90d_v1&format=mmdb&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=pubproxy_ip_90d_v1&format=csvgz" \
+  -o "pubproxy_ip_90d_v1.csv.gz.new" && mv "pubproxy_ip_90d_v1.csv.gz.new" "pubproxy_ip_90d_v1.csv.gz"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=pubproxy_ip_90d_v1&format=mmdb" \
+  -o "pubproxy_ip_90d_v1.mmdb.new" && mv "pubproxy_ip_90d_v1.mmdb.new" "pubproxy_ip_90d_v1.mmdb"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/public-proxy-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-90d), cut from the latest build.

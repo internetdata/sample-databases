@@ -7,8 +7,8 @@ Addresses where public proxies listened or their traffic exited in the last 24 h
 | ID | `pubproxy_ip_1d_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 18,424 entries, 129 KB as CSV and 940 KB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 17,913 entries, 126 KB as CSV and 910 KB as MMDB, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Public+Proxy+IP+Database+evaluation&products=Public+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-1d) |
 | Docs | [docs.internetdata.io/database/pubproxy-ip/pubproxy-ip-1d](https://docs.internetdata.io/database/pubproxy-ip/pubproxy-ip-1d?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-1d) |
 
@@ -38,15 +38,15 @@ Public Proxy IP comes in six windows, 1, 7, 14, 30, 60 and 90 days. A shorter on
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `ip` | `ipaddress` | IP address a public proxy listened on, or sent its traffic out from, within the last 24 hours. | `1.0.170.5` |
-| `exit` | `boolean` | Whether a public proxy's traffic left from this address within the last 24 hours: the address a request through the proxy arrives from. | `false` |
+| `ip` | `ipaddress` | IP address a public proxy listened on, or sent its traffic out from, within the last 24 hours. | `1.0.171.167` |
+| `exit` | `boolean` | Whether a public proxy's traffic left from this address within the last 24 hours: the address a request through the proxy arrives from. | `true` |
 | `entry` | `boolean` | Whether a public proxy listened on this address within the last 24 hours. | `true` |
-| `protocols` | `string` | Comma-joined protocols of the proxies listening on or leaving from this address; empty when only the address is known. Values are listed below. | `socks4` |
+| `protocols` | `string` | Comma-joined protocols of the proxies listening on or leaving from this address; empty when only the address is known. Values are listed below. | `socks5` |
 | `num_ports` | `integer` | Number of distinct ports a public proxy listened on at this address; 0 when it is only an exit, or its port is not known. | `1` |
-| `num_proxies` | `integer` | Number of distinct public proxies whose traffic left from this address; 0 when it is only an entry. | `0` |
+| `num_proxies` | `integer` | Number of distinct public proxies whose traffic left from this address; 0 when it is only an entry. | `1` |
 | `country` | `string` | ISO 3166-1 alpha-2 country code of the IP address. | `TH` |
-| `last_seen` | `date` | Last time within the last 24 hours this address was seen at either end of a public proxy. | `2026-12-24` |
-| `last_usable` | `date` | Last time within the last 24 hours a request through a public proxy was answered with this address at either end; empty when none was. | `2026-12-24` |
+| `last_seen` | `date` | Last time within the last 24 hours this address was seen at either end of a public proxy. | `2026-12-31` |
+| `last_usable` | `date` | Last time within the last 24 hours a request through a public proxy was answered with this address at either end; empty when none was. | `2026-12-31` |
 
 `protocols` is one of:
 
@@ -63,22 +63,26 @@ Each record is looked up by IP address and holds:
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `exit` | `boolean` | Whether a public proxy's traffic left from this address within the last 24 hours: the address a request through the proxy arrives from ("true" or "false"). | `false` |
+| `exit` | `boolean` | Whether a public proxy's traffic left from this address within the last 24 hours: the address a request through the proxy arrives from ("true" or "false"). | `true` |
 | `entry` | `boolean` | Whether a public proxy listened on this address within the last 24 hours ("true" or "false"). | `true` |
-| `protocols` | `string` | Comma-joined protocols of the proxies listening on or leaving from this address; empty when only the address is known. Values are listed below. | `socks4` |
+| `protocols` | `string` | Comma-joined protocols of the proxies listening on or leaving from this address; empty when only the address is known. Values are listed below. | `socks5` |
 | `num_ports` | `integer` | Number of distinct ports a public proxy listened on at this address; 0 when it is only an exit, or its port is not known. | `1` |
-| `num_proxies` | `integer` | Number of distinct public proxies whose traffic left from this address; 0 when it is only an entry. | `0` |
+| `num_proxies` | `integer` | Number of distinct public proxies whose traffic left from this address; 0 when it is only an entry. | `1` |
 | `country` | `string` | ISO 3166-1 alpha-2 country code of the IP address. | `TH` |
-| `last_seen` | `date` | Last time within the last 24 hours this address was seen at either end of a public proxy. | `2026-12-24` |
-| `last_usable` | `date` | Last time within the last 24 hours a request through a public proxy was answered with this address at either end; empty when none was. | `2026-12-24` |
+| `last_seen` | `date` | Last time within the last 24 hours this address was seen at either end of a public proxy. | `2026-12-31` |
+| `last_usable` | `date` | Last time within the last 24 hours a request through a public proxy was answered with this address at either end; empty when none was. | `2026-12-31` |
 
 ## The full database
 
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Public+Proxy+IP+Database+evaluation&products=Public+Proxy+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-1d) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o pubproxy_ip_1d_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=pubproxy_ip_1d_v1&format=csvgz&apikey=$APIKEY"
-curl -L -o pubproxy_ip_1d_v1.mmdb "https://internetdata.io/api/v2/database/download?id=pubproxy_ip_1d_v1&format=mmdb&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=pubproxy_ip_1d_v1&format=csvgz" \
+  -o "pubproxy_ip_1d_v1.csv.gz.new" && mv "pubproxy_ip_1d_v1.csv.gz.new" "pubproxy_ip_1d_v1.csv.gz"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=pubproxy_ip_1d_v1&format=mmdb" \
+  -o "pubproxy_ip_1d_v1.mmdb.new" && mv "pubproxy_ip_1d_v1.mmdb.new" "pubproxy_ip_1d_v1.mmdb"
 ```
 
 It's part of [Public Proxy IP](https://internetdata.io/databases/public-proxy-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=pubproxy-ip-1d) on internetdata.io.

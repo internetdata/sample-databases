@@ -57,7 +57,7 @@ The MMDB answers each address with the most specific record holding it, in fewer
 | `as_type` | `string` | Kind of network that ASN runs. Values are listed below. | `isp` |
 | `created` | `date` | When the registry created the record; empty where it predates the registry recording it. | `2021-12-06` |
 | `descr` | `string` | The record's description lines, joined with " / ". | `IPv4 address block not managed by the RI...` |
-| `parent` | `string` | The smallest other record whose range encloses this one, as start-end. | `12.0.0.0-12.255.255.255` |
+| `parent` | `string` | The smallest other enclosing network record, as start-end, skipping registry placeholders; empty for a top-level allocation. | `12.0.0.0-12.255.255.255` |
 | `handle` | `string` | The registry's own handle for the record: ARIN's NetHandle, LACNIC's handle, an RWHOIS network's ID. Empty for RIPE, APNIC, AFRINIC and the national registries, which key a record by its range. | `NET-12-0-159-120-1` |
 | `as_route` | `string` | The prefix announced in global BGP that holds the range's start address. | `12.0.0.0/9` |
 | `remarks` | `string` | The record's remarks, joined with " / ", without the notices registries add to every record. | `For registration information, / you can ...` |
@@ -118,8 +118,12 @@ Each record is looked up by IP address and holds:
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=IP+Whois+Database+evaluation&products=IP+Whois+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-whois) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o ip_whois_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=ip_whois_v1&format=csvgz&apikey=$APIKEY"
-curl -L -o ip_whois_v1.mmdb "https://internetdata.io/api/v2/database/download?id=ip_whois_v1&format=mmdb&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=ip_whois_v1&format=csvgz" \
+  -o "ip_whois_v1.csv.gz.new" && mv "ip_whois_v1.csv.gz.new" "ip_whois_v1.csv.gz"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=ip_whois_v1&format=mmdb" \
+  -o "ip_whois_v1.mmdb.new" && mv "ip_whois_v1.mmdb.new" "ip_whois_v1.mmdb"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/ip-whois?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-whois), cut from the latest build.

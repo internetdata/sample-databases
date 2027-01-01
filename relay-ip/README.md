@@ -7,8 +7,8 @@ IPs of privacy relays and enterprise web gateways.
 | ID | `relay_ip_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 185,347 entries, 1.20 MB as CSV and 1.15 MB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 188,937 entries, 1.24 MB as CSV and 1.22 MB as MMDB, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample and the full database: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Docs | [docs.internetdata.io/database/relay-ip/relay-ip](https://docs.internetdata.io/database/relay-ip/relay-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=relay-ip) |
 
@@ -53,8 +53,12 @@ Each record is looked up by IP address and holds:
 Relay IP is an Open database, free under CC BY-SA 4.0 with an InternetData account: [sign up](https://internetdata.io/signup?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=relay-ip), then with your API key:
 
 ```bash
-curl -L -o relay_ip_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=relay_ip_v1&format=csvgz&apikey=$APIKEY"
-curl -L -o relay_ip_v1.mmdb "https://internetdata.io/api/v2/database/download?id=relay_ip_v1&format=mmdb&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=relay_ip_v1&format=csvgz" \
+  -o "relay_ip_v1.csv.gz.new" && mv "relay_ip_v1.csv.gz.new" "relay_ip_v1.csv.gz"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=relay_ip_v1&format=mmdb" \
+  -o "relay_ip_v1.mmdb.new" && mv "relay_ip_v1.mmdb.new" "relay_ip_v1.mmdb"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/relay-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=relay-ip), cut from the latest build.

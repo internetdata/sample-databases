@@ -7,8 +7,8 @@ Every IP range mapped to its continent and country, each as a code and a name, w
 | ID | `ip_country_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 2,434,184 entries, 20.7 MB as CSV and 8.29 MB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 2,476,556 entries, 21.0 MB as CSV and 8.40 MB as MMDB, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample and the full database: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Docs | [docs.internetdata.io/database/ip-country](https://docs.internetdata.io/database/ip-country?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country) |
 
@@ -71,8 +71,12 @@ Each record is looked up by IP address and holds:
 IP Country is an Open database, free under CC BY-SA 4.0 with an InternetData account: [sign up](https://internetdata.io/signup?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country), then with your API key:
 
 ```bash
-curl -L -o ip_country_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=ip_country_v1&format=csvgz&apikey=$APIKEY"
-curl -L -o ip_country_v1.mmdb "https://internetdata.io/api/v2/database/download?id=ip_country_v1&format=mmdb&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=ip_country_v1&format=csvgz" \
+  -o "ip_country_v1.csv.gz.new" && mv "ip_country_v1.csv.gz.new" "ip_country_v1.csv.gz"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=ip_country_v1&format=mmdb" \
+  -o "ip_country_v1.mmdb.new" && mv "ip_country_v1.mmdb.new" "ip_country_v1.mmdb"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/ip-country?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country), cut from the latest build.

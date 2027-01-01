@@ -7,8 +7,8 @@ IPs operated as commercial VPN exit infrastructure.
 | ID | `vpn_ip_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 17,383,189 entries, 123 MB as CSV and 167 MB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 18,999,521 entries, 134 MB as CSV and 178 MB as MMDB, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=VPN+IP+Database+evaluation&products=VPN+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=vpn-ip) |
 | Docs | [docs.internetdata.io/database/vpn-ip/vpn-ip](https://docs.internetdata.io/database/vpn-ip/vpn-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=vpn-ip) |
 
@@ -34,9 +34,9 @@ VPN IP has the ranges commercial VPN services send their users' traffic out from
 | --- | --- | --- | --- |
 | `start_ip` | `ipaddress` | Start IP of the IP range. | `1.0.7.231` |
 | `end_ip` | `ipaddress` | End IP of the IP range. | `1.0.7.231` |
-| `provider` | `string` | Commercial VPN provider's unique ID. | `vpngate` |
+| `provider` | `string` | Commercial VPN provider's unique ID. | `draytek` |
 | `confidence` | `string` | Confidence of the correctness of this observation. | `low` |
-| `last_seen` | `date` | Last time this observation was made. | `2026-12-18` |
+| `last_seen` | `date` | Last time this observation was made. | `2026-12-25` |
 
 ### MMDB (`mmdb`)
 
@@ -44,17 +44,21 @@ Each record is looked up by IP address and holds:
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `provider` | `string` | Commercial VPN provider's unique ID. | `vpngate` |
+| `provider` | `string` | Commercial VPN provider's unique ID. | `draytek` |
 | `confidence` | `string` | Confidence of the correctness of this observation. | `low` |
-| `last_seen` | `date` | Last time this observation was made. | `2026-12-18` |
+| `last_seen` | `date` | Last time this observation was made. | `2026-12-25` |
 
 ## The full database
 
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=VPN+IP+Database+evaluation&products=VPN+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=vpn-ip) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o vpn_ip_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=vpn_ip_v1&format=csvgz&apikey=$APIKEY"
-curl -L -o vpn_ip_v1.mmdb "https://internetdata.io/api/v2/database/download?id=vpn_ip_v1&format=mmdb&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=vpn_ip_v1&format=csvgz" \
+  -o "vpn_ip_v1.csv.gz.new" && mv "vpn_ip_v1.csv.gz.new" "vpn_ip_v1.csv.gz"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=vpn_ip_v1&format=mmdb" \
+  -o "vpn_ip_v1.mmdb.new" && mv "vpn_ip_v1.mmdb.new" "vpn_ip_v1.mmdb"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/vpn-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=vpn-ip), cut from the latest build.

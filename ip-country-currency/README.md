@@ -7,8 +7,8 @@ Every IP range mapped to its country's currency: the code, the name and the symb
 | ID | `ip_country_currency_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 940,125 entries, 6.77 MB as CSV and 4.02 MB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 941,821 entries, 6.78 MB as CSV and 4.03 MB as MMDB, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample and the full database: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Docs | [docs.internetdata.io/database/ip-country-currency](https://docs.internetdata.io/database/ip-country-currency?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country-currency) |
 
@@ -53,8 +53,12 @@ Each record is looked up by IP address and holds:
 IP Country Currency is an Open database, free under CC BY-SA 4.0 with an InternetData account: [sign up](https://internetdata.io/signup?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country-currency), then with your API key:
 
 ```bash
-curl -L -o ip_country_currency_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=ip_country_currency_v1&format=csvgz&apikey=$APIKEY"
-curl -L -o ip_country_currency_v1.mmdb "https://internetdata.io/api/v2/database/download?id=ip_country_currency_v1&format=mmdb&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=ip_country_currency_v1&format=csvgz" \
+  -o "ip_country_currency_v1.csv.gz.new" && mv "ip_country_currency_v1.csv.gz.new" "ip_country_currency_v1.csv.gz"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=ip_country_currency_v1&format=mmdb" \
+  -o "ip_country_currency_v1.mmdb.new" && mv "ip_country_currency_v1.mmdb.new" "ip_country_currency_v1.mmdb"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/ip-country-currency?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-country-currency), cut from the latest build.

@@ -44,7 +44,9 @@ Reverse ASN was named ASN Hosted Domains until December 2, 2026. Its old ID, `as
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Reverse+ASN+Database+evaluation&products=Reverse+ASN+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-asn) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o reverse_asn_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=reverse_asn_v1&format=csvgz&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=reverse_asn_v1&format=csvgz" \
+  -o "reverse_asn_v1.csv.gz.new" && mv "reverse_asn_v1.csv.gz.new" "reverse_asn_v1.csv.gz"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/reverse-asn?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-asn), cut from the latest build.

@@ -7,8 +7,8 @@ IPs owned and operated by hosting and cloud providers.
 | ID | `hosting_ip_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 457,995 entries, 3.18 MB as CSV and 6.00 MB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 464,634 entries, 3.23 MB as CSV and 5.95 MB as MMDB, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Hosting+IP+Database+evaluation&products=Hosting+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=hosting-ip) |
 | Docs | [docs.internetdata.io/database/hosting-ip/hosting-ip](https://docs.internetdata.io/database/hosting-ip/hosting-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=hosting-ip) |
 
@@ -32,9 +32,9 @@ Hosting IP has the ranges that belong to hosting, cloud and datacenter providers
 | --- | --- | --- | --- |
 | `start_ip` | `ipaddress` | Start IP of the IP range. | `1.0.0.0` |
 | `end_ip` | `ipaddress` | End IP of the IP range. | `1.0.0.255` |
-| `provider` | `string` | Hosting provider's unique ID. | `ovh` |
+| `provider` | `string` | Hosting provider's unique ID. | `aspnix` |
 | `confidence` | `string` | Confidence of the correctness of this observation. | `medium` |
-| `last_seen` | `date` | Last time this observation was made. | `2026-12-24` |
+| `last_seen` | `date` | Last time this observation was made. | `2026-12-31` |
 
 ### MMDB (`mmdb`)
 
@@ -42,17 +42,21 @@ Each record is looked up by IP address and holds:
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `provider` | `string` | Hosting provider's unique ID. | `ovh` |
+| `provider` | `string` | Hosting provider's unique ID. | `aspnix` |
 | `confidence` | `string` | Confidence of the correctness of this observation. | `medium` |
-| `last_seen` | `date` | Last time this observation was made. | `2026-12-24` |
+| `last_seen` | `date` | Last time this observation was made. | `2026-12-31` |
 
 ## The full database
 
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Hosting+IP+Database+evaluation&products=Hosting+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=hosting-ip) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o hosting_ip_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=hosting_ip_v1&format=csvgz&apikey=$APIKEY"
-curl -L -o hosting_ip_v1.mmdb "https://internetdata.io/api/v2/database/download?id=hosting_ip_v1&format=mmdb&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=hosting_ip_v1&format=csvgz" \
+  -o "hosting_ip_v1.csv.gz.new" && mv "hosting_ip_v1.csv.gz.new" "hosting_ip_v1.csv.gz"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=hosting_ip_v1&format=mmdb" \
+  -o "hosting_ip_v1.mmdb.new" && mv "hosting_ip_v1.mmdb.new" "hosting_ip_v1.mmdb"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/hosting-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=hosting-ip), cut from the latest build.

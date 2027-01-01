@@ -38,7 +38,9 @@ IPv6 addresses are written in their compressed form, as in every other database 
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=IP+RDNS+Database+evaluation&products=IP+RDNS+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-rdns) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o ip_rdns_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=ip_rdns_v1&format=csvgz&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=ip_rdns_v1&format=csvgz" \
+  -o "ip_rdns_v1.csv.gz.new" && mv "ip_rdns_v1.csv.gz.new" "ip_rdns_v1.csv.gz"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/ip-rdns?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-rdns), cut from the latest build.

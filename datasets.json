@@ -15,7 +15,7 @@
             "docs": "https://docs.internetdata.io/database/ip-geolocation",
             "page": "https://internetdata.io/databases/ip-geolocation",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "ip-geolocation/ip_geolocation_v1.sample.csv",
@@ -24,10 +24,10 @@
                 }
             },
             "database": {
-                "entries": 13072253,
+                "entries": 13014711,
                 "size": {
-                    "csvgz": 168653379,
-                    "mmdb": 111944317
+                    "csvgz": 170051851,
+                    "mmdb": 115878585
                 }
             },
             "columns": {
@@ -303,7 +303,7 @@
             "docs": "https://docs.internetdata.io/database/ip-country",
             "page": "https://internetdata.io/databases/ip-country",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "ip-country/ip_country_v1.sample.csv",
@@ -312,10 +312,10 @@
                 }
             },
             "database": {
-                "entries": 2434184,
+                "entries": 2476556,
                 "size": {
-                    "csvgz": 21699327,
-                    "mmdb": 8691838
+                    "csvgz": 22025696,
+                    "mmdb": 8809284
                 }
             },
             "columns": {
@@ -427,7 +427,7 @@
             "docs": "https://docs.internetdata.io/database/ip-timezone",
             "page": "https://internetdata.io/databases/ip-timezone",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "ip-timezone/ip_timezone_v1.sample.csv",
@@ -436,10 +436,10 @@
                 }
             },
             "database": {
-                "entries": 2434043,
+                "entries": 2476415,
                 "size": {
-                    "csvgz": 17724961,
-                    "mmdb": 8669730
+                    "csvgz": 18015051,
+                    "mmdb": 8787116
                 }
             },
             "columns": {
@@ -487,7 +487,7 @@
             "docs": "https://docs.internetdata.io/database/ip-country-flag",
             "page": "https://internetdata.io/databases/ip-country-flag",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "ip-country-flag/ip_country_flag_v1.sample.csv",
@@ -496,10 +496,10 @@
                 }
             },
             "database": {
-                "entries": 940125,
+                "entries": 941821,
                 "size": {
-                    "csvgz": 7894346,
-                    "mmdb": 4221738
+                    "csvgz": 7905055,
+                    "mmdb": 4231428
                 }
             },
             "columns": {
@@ -563,7 +563,7 @@
             "docs": "https://docs.internetdata.io/database/ip-country-currency",
             "page": "https://internetdata.io/databases/ip-country-currency",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "ip-country-currency/ip_country_currency_v1.sample.csv",
@@ -572,10 +572,10 @@
                 }
             },
             "database": {
-                "entries": 940125,
+                "entries": 941821,
                 "size": {
-                    "csvgz": 7097198,
-                    "mmdb": 4215062
+                    "csvgz": 7106830,
+                    "mmdb": 4224759
                 }
             },
             "columns": {
@@ -639,7 +639,7 @@
             "docs": "https://docs.internetdata.io/database/vpn-ip/vpn-ip",
             "page": "https://internetdata.io/databases/vpn-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "vpn-ip/vpn_ip_v1.sample.csv",
@@ -648,10 +648,10 @@
                 }
             },
             "database": {
-                "entries": 17383189,
+                "entries": 18999521,
                 "size": {
-                    "csvgz": 129160142,
-                    "mmdb": 175575040
+                    "csvgz": 140780088,
+                    "mmdb": 186368197
                 }
             },
             "columns": {
@@ -707,7 +707,7 @@
             "docs": "https://docs.internetdata.io/database/vpn-ip/vpn-ip-extended",
             "page": "https://internetdata.io/databases/vpn-ip-extended",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "vpn-ip-extended/vpn_ip_extended_v1.sample.csv",
@@ -716,10 +716,10 @@
                 }
             },
             "database": {
-                "entries": 17448326,
+                "entries": 19063559,
                 "size": {
-                    "csvgz": 132499777,
-                    "mmdb": 176354320
+                    "csvgz": 144232450,
+                    "mmdb": 187151492
                 }
             },
             "columns": {
@@ -783,7 +783,7 @@
             "docs": "https://docs.internetdata.io/database/hosting-ip/hosting-ip",
             "page": "https://internetdata.io/databases/hosting-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "hosting-ip/hosting_ip_v1.sample.csv",
@@ -792,10 +792,10 @@
                 }
             },
             "database": {
-                "entries": 457995,
+                "entries": 464634,
                 "size": {
-                    "csvgz": 3339105,
-                    "mmdb": 6296003
+                    "csvgz": 3387924,
+                    "mmdb": 6236061
                 }
             },
             "columns": {
@@ -851,7 +851,7 @@
             "docs": "https://docs.internetdata.io/database/tor-ip",
             "page": "https://internetdata.io/databases/tor-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "tor-ip/tor_ip_v1.sample.csv",
@@ -860,10 +860,10 @@
                 }
             },
             "database": {
-                "entries": 13752,
+                "entries": 8985,
                 "size": {
-                    "csvgz": 114733,
-                    "mmdb": 962832
+                    "csvgz": 80359,
+                    "mmdb": 872784
                 }
             },
             "columns": {
@@ -911,7 +911,7 @@
             "docs": "https://docs.internetdata.io/database/relay-ip/relay-ip",
             "page": "https://internetdata.io/databases/relay-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "relay-ip/relay_ip_v1.sample.csv",
@@ -920,10 +920,10 @@
                 }
             },
             "database": {
-                "entries": 185347,
+                "entries": 188937,
                 "size": {
-                    "csvgz": 1255330,
-                    "mmdb": 1208930
+                    "csvgz": 1301412,
+                    "mmdb": 1279332
                 }
             },
             "columns": {
@@ -979,7 +979,7 @@
             "docs": "https://docs.internetdata.io/database/dcproxy-ip/dcproxy-ip-1d",
             "page": "https://internetdata.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-1d/dcproxy_ip_1d_v1.sample.csv",
@@ -988,10 +988,10 @@
                 }
             },
             "database": {
-                "entries": 807093,
+                "entries": 2988209,
                 "size": {
-                    "csvgz": 2306513,
-                    "mmdb": 488011
+                    "csvgz": 8286791,
+                    "mmdb": 542686
                 }
             },
             "columns": {
@@ -1067,7 +1067,7 @@
             "docs": "https://docs.internetdata.io/database/dcproxy-ip/dcproxy-ip-7d",
             "page": "https://internetdata.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-7d/dcproxy_ip_7d_v1.sample.csv",
@@ -1076,10 +1076,10 @@
                 }
             },
             "database": {
-                "entries": 936417,
+                "entries": 3092687,
                 "size": {
-                    "csvgz": 3174983,
-                    "mmdb": 1724231
+                    "csvgz": 9135140,
+                    "mmdb": 1719385
                 }
             },
             "columns": {
@@ -1155,7 +1155,7 @@
             "docs": "https://docs.internetdata.io/database/dcproxy-ip/dcproxy-ip-14d",
             "page": "https://internetdata.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-14d/dcproxy_ip_14d_v1.sample.csv",
@@ -1164,10 +1164,10 @@
                 }
             },
             "database": {
-                "entries": 1018612,
+                "entries": 3169871,
                 "size": {
-                    "csvgz": 3829923,
-                    "mmdb": 3505817
+                    "csvgz": 9697690,
+                    "mmdb": 2579632
                 }
             },
             "columns": {
@@ -1243,7 +1243,7 @@
             "docs": "https://docs.internetdata.io/database/dcproxy-ip/dcproxy-ip-30d",
             "page": "https://internetdata.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-30d/dcproxy_ip_30d_v1.sample.csv",
@@ -1252,10 +1252,10 @@
                 }
             },
             "database": {
-                "entries": 1174725,
+                "entries": 3332335,
                 "size": {
-                    "csvgz": 5097225,
-                    "mmdb": 7657425
+                    "csvgz": 11100375,
+                    "mmdb": 6605830
                 }
             },
             "columns": {
@@ -1331,7 +1331,7 @@
             "docs": "https://docs.internetdata.io/database/dcproxy-ip/dcproxy-ip-60d",
             "page": "https://internetdata.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-60d/dcproxy_ip_60d_v1.sample.csv",
@@ -1340,10 +1340,10 @@
                 }
             },
             "database": {
-                "entries": 1457030,
+                "entries": 3548077,
                 "size": {
-                    "csvgz": 7354606,
-                    "mmdb": 14172848
+                    "csvgz": 13011253,
+                    "mmdb": 12495343
                 }
             },
             "columns": {
@@ -1419,7 +1419,7 @@
             "docs": "https://docs.internetdata.io/database/dcproxy-ip/dcproxy-ip-90d",
             "page": "https://internetdata.io/databases/datacenter-proxy-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "dcproxy-ip-90d/dcproxy_ip_90d_v1.sample.csv",
@@ -1428,10 +1428,10 @@
                 }
             },
             "database": {
-                "entries": 1639347,
+                "entries": 3729373,
                 "size": {
-                    "csvgz": 9093401,
-                    "mmdb": 22193925
+                    "csvgz": 14901593,
+                    "mmdb": 20931172
                 }
             },
             "columns": {
@@ -1507,7 +1507,7 @@
             "docs": "https://docs.internetdata.io/database/ispproxy-ip/ispproxy-ip",
             "page": "https://internetdata.io/databases/isp-proxy-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "ispproxy-ip/ispproxy_ip_v1.sample.csv",
@@ -1516,10 +1516,10 @@
                 }
             },
             "database": {
-                "entries": 1605163,
+                "entries": 4093507,
                 "size": {
-                    "csvgz": 4529537,
-                    "mmdb": 85064
+                    "csvgz": 11320668,
+                    "mmdb": 102649
                 }
             },
             "columns": {
@@ -1579,7 +1579,7 @@
             "docs": "https://docs.internetdata.io/database/pubproxy-ip/pubproxy-ip-1d",
             "page": "https://internetdata.io/databases/public-proxy-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "pubproxy-ip-1d/pubproxy_ip_1d_v1.sample.csv",
@@ -1588,10 +1588,10 @@
                 }
             },
             "database": {
-                "entries": 18424,
+                "entries": 17913,
                 "size": {
-                    "csvgz": 132449,
-                    "mmdb": 962809
+                    "csvgz": 128713,
+                    "mmdb": 932030
                 }
             },
             "columns": {
@@ -1683,7 +1683,7 @@
             "docs": "https://docs.internetdata.io/database/pubproxy-ip/pubproxy-ip-7d",
             "page": "https://internetdata.io/databases/public-proxy-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "pubproxy-ip-7d/pubproxy_ip_7d_v1.sample.csv",
@@ -1692,10 +1692,10 @@
                 }
             },
             "database": {
-                "entries": 24195,
+                "entries": 24034,
                 "size": {
-                    "csvgz": 187281,
-                    "mmdb": 1453508
+                    "csvgz": 187653,
+                    "mmdb": 1457896
                 }
             },
             "columns": {
@@ -1787,7 +1787,7 @@
             "docs": "https://docs.internetdata.io/database/pubproxy-ip/pubproxy-ip-14d",
             "page": "https://internetdata.io/databases/public-proxy-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "pubproxy-ip-14d/pubproxy_ip_14d_v1.sample.csv",
@@ -1796,10 +1796,10 @@
                 }
             },
             "database": {
-                "entries": 28976,
+                "entries": 28275,
                 "size": {
-                    "csvgz": 242752,
-                    "mmdb": 2171827
+                    "csvgz": 231050,
+                    "mmdb": 1892102
                 }
             },
             "columns": {
@@ -1891,7 +1891,7 @@
             "docs": "https://docs.internetdata.io/database/pubproxy-ip/pubproxy-ip-30d",
             "page": "https://internetdata.io/databases/public-proxy-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "pubproxy-ip-30d/pubproxy_ip_30d_v1.sample.csv",
@@ -1900,10 +1900,10 @@
                 }
             },
             "database": {
-                "entries": 38777,
+                "entries": 38127,
                 "size": {
-                    "csvgz": 357608,
-                    "mmdb": 3606503
+                    "csvgz": 347505,
+                    "mmdb": 3411712
                 }
             },
             "columns": {
@@ -1995,7 +1995,7 @@
             "docs": "https://docs.internetdata.io/database/pubproxy-ip/pubproxy-ip-60d",
             "page": "https://internetdata.io/databases/public-proxy-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "pubproxy-ip-60d/pubproxy_ip_60d_v1.sample.csv",
@@ -2004,10 +2004,10 @@
                 }
             },
             "database": {
-                "entries": 54895,
+                "entries": 54266,
                 "size": {
-                    "csvgz": 543302,
-                    "mmdb": 5912703
+                    "csvgz": 535101,
+                    "mmdb": 5748329
                 }
             },
             "columns": {
@@ -2099,7 +2099,7 @@
             "docs": "https://docs.internetdata.io/database/pubproxy-ip/pubproxy-ip-90d",
             "page": "https://internetdata.io/databases/public-proxy-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "pubproxy-ip-90d/pubproxy_ip_90d_v1.sample.csv",
@@ -2108,10 +2108,10 @@
                 }
             },
             "database": {
-                "entries": 61214,
+                "entries": 63523,
                 "size": {
-                    "csvgz": 608725,
-                    "mmdb": 6518769
+                    "csvgz": 635899,
+                    "mmdb": 6821070
                 }
             },
             "columns": {
@@ -3641,7 +3641,7 @@
             "docs": "https://docs.internetdata.io/database/carrier-ip",
             "page": "https://internetdata.io/databases/carrier-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "carrier-ip/carrier_ip_v1.sample.csv",
@@ -3650,10 +3650,10 @@
                 }
             },
             "database": {
-                "entries": 243562,
+                "entries": 253907,
                 "size": {
-                    "csvgz": 1732858,
-                    "mmdb": 3916347
+                    "csvgz": 1796555,
+                    "mmdb": 3936684
                 }
             },
             "columns": {
@@ -3725,7 +3725,7 @@
             "docs": "https://docs.internetdata.io/database/satellite-ip/satellite-ip",
             "page": "https://internetdata.io/databases/satellite-ip",
             "sample": {
-                "cut": "2026-12-24",
+                "cut": "2026-12-31",
                 "rows": 100,
                 "files": {
                     "csv": "satellite-ip/satellite_ip_v1.sample.csv",
@@ -3734,10 +3734,10 @@
                 }
             },
             "database": {
-                "entries": 4720,
+                "entries": 4737,
                 "size": {
-                    "csvgz": 43671,
-                    "mmdb": 99840
+                    "csvgz": 43764,
+                    "mmdb": 99729
                 }
             },
             "columns": {
@@ -3817,7 +3817,7 @@
             "docs": "https://docs.internetdata.io/database/cdn-ip/cdn-ip",
             "page": "https://internetdata.io/databases/cdn-ip",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "cdn-ip/cdn_ip_v1.sample.csv",
@@ -3826,10 +3826,10 @@
                 }
             },
             "database": {
-                "entries": 261711,
+                "entries": 298322,
                 "size": {
-                    "csvgz": 1690674,
-                    "mmdb": 1971395
+                    "csvgz": 1919474,
+                    "mmdb": 2225183
                 }
             },
             "columns": {
@@ -3929,7 +3929,7 @@
         {
             "id": "domain_list_v1",
             "name": "Domain List",
-            "summary": "Every active domain in the generic top-level domains, .com, .net and .org among them, and in .fr, .se, .sk and a few other country codes, with the domains in use under the rest, .de and .uk among them, one name per row.",
+            "summary": "Every active domain under .com, .net, .org, over a thousand other generic top-level domains, .ee, .nu, .se and .sk, and the domains in use under other country codes like .de and .uk. Each row has one domain name.",
             "folder": "domain-list",
             "formats": [
                 "csvgz"
@@ -4471,7 +4471,7 @@
             "docs": "https://docs.internetdata.io/database/disposable-domain/disposable-domain",
             "page": "https://internetdata.io/databases/disposable-domain",
             "sample": {
-                "cut": "2026-12-25",
+                "cut": "2027-01-01",
                 "rows": 100,
                 "files": {
                     "csv": "disposable-domain/disposable_domain_v1.sample.csv",
@@ -4479,9 +4479,9 @@
                 }
             },
             "database": {
-                "entries": 42688,
+                "entries": 45026,
                 "size": {
-                    "csvgz": 499431
+                    "csvgz": 522077
                 }
             },
             "columns": {

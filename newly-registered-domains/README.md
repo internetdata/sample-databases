@@ -42,7 +42,9 @@ Names are lowercase, one label under their TLD, or two under .name. Internationa
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Newly+Registered+Domains+Database+evaluation&products=Newly+Registered+Domains+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=newly-registered-domains) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o newly_registered_domains_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=newly_registered_domains_v1&format=csvgz&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=newly_registered_domains_v1&format=csvgz" \
+  -o "newly_registered_domains_v1.csv.gz.new" && mv "newly_registered_domains_v1.csv.gz.new" "newly_registered_domains_v1.csv.gz"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/newly-registered-domains?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=newly-registered-domains), cut from the latest build.

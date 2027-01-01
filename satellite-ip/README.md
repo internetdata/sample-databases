@@ -7,8 +7,8 @@ Satellite internet address space, with the operator, its orbit and market, the s
 | ID | `satellite_ip_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 4,720 entries, 42.6 KB as CSV and 97.5 KB as MMDB, on 2026-12-24 |
-| This sample | 100 rows from the 2026-12-24 build |
+| Full database | 4,737 entries, 42.7 KB as CSV and 97.4 KB as MMDB, on 2026-12-31 |
+| This sample | 100 rows from the 2026-12-31 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Satellite+IP+Database+evaluation&products=Satellite+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=satellite-ip) |
 | Docs | [docs.internetdata.io/database/satellite-ip/satellite-ip](https://docs.internetdata.io/database/satellite-ip/satellite-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=satellite-ip) |
 
@@ -84,8 +84,12 @@ Each record is looked up by IP address and holds:
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Satellite+IP+Database+evaluation&products=Satellite+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=satellite-ip) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o satellite_ip_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=satellite_ip_v1&format=csvgz&apikey=$APIKEY"
-curl -L -o satellite_ip_v1.mmdb "https://internetdata.io/api/v2/database/download?id=satellite_ip_v1&format=mmdb&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=satellite_ip_v1&format=csvgz" \
+  -o "satellite_ip_v1.csv.gz.new" && mv "satellite_ip_v1.csv.gz.new" "satellite_ip_v1.csv.gz"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=satellite_ip_v1&format=mmdb" \
+  -o "satellite_ip_v1.mmdb.new" && mv "satellite_ip_v1.mmdb.new" "satellite_ip_v1.mmdb"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/satellite-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=satellite-ip), cut from the latest build.

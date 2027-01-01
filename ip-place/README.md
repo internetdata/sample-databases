@@ -109,6 +109,7 @@ The lookup API answers it too. From Starter, an address lookup's `is_place` says
 | `university` | A university, college or other higher education campus. |
 | `school` | A school below university, a preschool to a high school, or a school district's network serving its schools. |
 | `library` | A public, national or academic library. |
+| `research_institute` | A research institute or laboratory. |
 | `community_center` | A community, civic or cultural center, or a public hall. |
 | `mosque` | A mosque or Islamic center. |
 | `church` | A Christian church, cathedral or chapel. |
@@ -171,8 +172,12 @@ Each record is looked up by IP address and holds:
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=IP+Place+Database+evaluation&products=IP+Place+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-place) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o ip_place_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=ip_place_v1&format=csvgz&apikey=$APIKEY"
-curl -L -o ip_place_v1.mmdb "https://internetdata.io/api/v2/database/download?id=ip_place_v1&format=mmdb&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=ip_place_v1&format=csvgz" \
+  -o "ip_place_v1.csv.gz.new" && mv "ip_place_v1.csv.gz.new" "ip_place_v1.csv.gz"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=ip_place_v1&format=mmdb" \
+  -o "ip_place_v1.mmdb.new" && mv "ip_place_v1.mmdb.new" "ip_place_v1.mmdb"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/ip-place?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-place), cut from the latest build.

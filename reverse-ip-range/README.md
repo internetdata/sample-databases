@@ -45,7 +45,9 @@ Reverse IP Range was named Range Hosted Domains until December 2, 2026. Its old 
 The full database needs a license: [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Reverse+IP+Range+Database+evaluation&products=Reverse+IP+Range+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-ip-range) to test the whole file first. With a licensed API key:
 
 ```bash
-curl -L -o reverse_ip_range_v1.csv.gz "https://internetdata.io/api/v2/database/download?id=reverse_ip_range_v1&format=csvgz&apikey=$APIKEY"
+curl -fL -H "Authorization: Bearer $APIKEY" \
+  "https://internetdata.io/api/v2/database/download?id=reverse_ip_range_v1&format=csvgz" \
+  -o "reverse_ip_range_v1.csv.gz.new" && mv "reverse_ip_range_v1.csv.gz.new" "reverse_ip_range_v1.csv.gz"
 ```
 
 Today's sample is on [its page](https://internetdata.io/databases/reverse-ip-range?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=reverse-ip-range), cut from the latest build.
