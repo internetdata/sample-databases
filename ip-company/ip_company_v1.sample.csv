@@ -1,101 +1,101 @@
 start_ip,end_ip,name,domain,type,country,asn,as_name,as_domain,as_type
 1.0.0.0,1.0.0.255,APNIC and Cloudflare DNS Resolver project,cloudflare.com,hosting,AU,13335,"Cloudflare, Inc.",cloudflare.com,hosting
-12.0.154.40,12.0.154.47,"MOMENTUM TELECOM, INC-MAJESTI",,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
-12.50.55.136,12.50.55.143,KIPP INSPIRED ACADEMY,kippstl.org,education,US,7018,"AT&T Enterprises, LLC",att.com,isp
-12.164.101.0,12.164.101.255,"COUNTY OF ST CLAIR, MI",stclaircounty.org,government,US,7018,"AT&T Enterprises, LLC",att.com,isp
-12.226.118.0,12.226.118.7,EVERI GAMES INC,everi.com,business,US,7018,"AT&T Enterprises, LLC",att.com,isp
-24.73.156.48,24.73.157.103,Charter Communications LLC,charter.com,isp,US,33363,Charter Communications LLC,charter.com,isp
-31.194.129.76,31.194.129.79,AZIENDA USL VALLE D'AOSTA,,government,IT,3269,Telecom Italia S.p.A.,telecomitalia.it,isp
-38.49.160.0,38.49.191.255,OXIO,oxio.ca,isp,CA,398721,OXIO,oxio.ca,isp
-40.137.187.16,40.137.187.23,HEMATOLOGY ONCOLOGY ASSOC OF THE PALM BEACHES,,business,US,7029,Windstream Communications LLC,uniti.com,isp
-46.18.221.112,46.18.221.127,Virtual1 Limited,virtual1.com,isp,GB,47474,Virtual1 Limited,virtual1.com,isp
-50.73.23.96,50.73.23.119,"Comcast Cable Communications, LLC",comcast.com,isp,US,7922,"Comcast Cable Communications, LLC",comcast.com,isp
-51.255.212.48,51.255.212.91,OVH SAS,ovhcloud.com,hosting,FR,16276,OVH SAS,ovhcloud.com,hosting
-59.100.64.80,59.100.64.119,AAPT Limited,vocus.com.au,isp,AU,2764,AAPT Limited,vocus.com.au,isp
-61.143.202.180,61.143.202.183,CHINA GUANGDONG PROVINCE MEIZHOU NODE BAOHUA RO XY NETBAR,,business,CN,4134,CHINANET-BACKBONE,chinatelecom.com.cn,isp
-62.58.0.248,62.58.1.39,Odido Netherlands B.V.,odido.nl,isp,NL,13127,Odido Netherlands B.V.,odido.nl,isp
-62.207.135.192,62.207.135.199,RAE Benelux BV,rae.nl,business,NL,1136,KPN B.V.,kpn.com,isp
-63.194.39.67,63.194.39.79,"AT&T Enterprises, LLC",att.com,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
-64.50.98.128,64.50.98.159,Alzheimer's Association,cssystems.com,business,US,2828,Verizon Business,verizon.com,isp
-64.191.78.4,64.191.78.7,Interbank - Throckmorton,interbank.com,business,US,53828,"NETWORK INNOVATIONS, LLC",nitelusa.com,isp
-65.121.36.200,65.121.36.207,UNITED DISPATCH,uniteddispatch.com,business,US,209,"CenturyLink Communications, LLC",lumen.com,isp
-66.32.60.8,66.32.60.9,WU YEE CHILDREN S SERVICES,wuyee.org,business,US,7029,Windstream Communications LLC,uniti.com,isp
-66.207.122.64,66.207.122.71,Royal Lepage Burloak Real Estate Services Ltd.,rlpburloak.ca,business,CA,812,Rogers Communications Canada Inc.,rogers.com,isp
-67.125.73.192,67.125.73.199,Gt Capital,gtcapital.com.ph,business,US,7018,"AT&T Enterprises, LLC",att.com,isp
-68.182.64.0,68.182.67.255,TELUS Communications Inc.,telus.com,isp,CA,54004,Cablevision Lightpath LLC,lightpathfiber.com,isp
-69.182.14.136,69.182.14.143,"AT&T Enterprises, LLC",att.com,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
-70.118.9.120,70.118.9.135,Charter Communications LLC,charter.com,isp,US,11427,Charter Communications LLC,charter.com,isp
-71.138.234.144,71.138.234.159,"AT&T Enterprises, LLC",att.com,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
-74.43.123.128,74.43.123.135,Enxco,enxco.com,business,US,5650,Verizon Business,verizon.com,isp
-75.39.52.0,75.39.53.255,"AT&T Enterprises, LLC",att.com,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
-76.80.100.88,76.80.100.91,FOUNDATION RISK PARTNERS CORPORATION NTL,foundationrp.com,business,US,20001,Charter Communications LLC,charter.com,isp
-77.43.70.88,77.43.70.95,Retelit Digital Services S.p.A.,retelit.it,isp,IT,3302,Retelit Digital Services S.p.A.,retelit.it,isp
-78.100.53.72,78.100.53.79,Private Engineering office,,business,QA,8781,Ooredoo Q.S.C.,ooredoo.qa,isp
-80.120.198.160,80.120.198.167,EDV-Klein elektronische Datenverarbeitungs GmbH,edv-klein.at,business,AT,8447,A1 Telekom Austria AG,a1.net,isp
-81.14.216.192,81.14.216.199,Volkswagen AG,volkswagen.de,business,DE,13045,htp GmbH,htp.net,isp
-81.219.96.240,81.219.96.243,LPP S.A.,lpp.com.pl,business,PL,12741,Netia SA,netia.pl,isp
-82.188.243.16,82.188.243.23,COMECS.A.S.DIMANGIAROTTIF. C.,comecs.it,business,IT,3269,Telecom Italia S.p.A.,telecomitalia.it,isp
-83.218.159.136,83.218.159.139,Callmaster Mobile Ltd,callmastermobile.co.uk,isp,GB,16082,Spitfire Network Services Limited,spitfire.co.uk,isp
-85.44.44.176,85.44.44.183,ATLETICOLUCIANO,,business,IT,3269,Telecom Italia S.p.A.,telecomitalia.it,isp
-87.63.245.144,87.63.245.183,TDC Holding A/S,tdcgroup.com,isp,DK,3292,TDC Holding A/S,tdcgroup.com,isp
-88.51.113.0,88.51.113.7,COSMO AMBIENTE SRL,cosmogruppo.it,business,IT,3269,Telecom Italia S.p.A.,telecomitalia.it,isp
-89.118.175.29,89.118.175.29,FOOD SERVICE SNC,foodservicemilano.com,business,IT,8968,RETELIT-X S.R.L.,retelit.it,isp
-90.85.223.65,90.85.223.65,TEREVA,tereva.fr,business,FR,3215,Orange S.A.,orange.com,isp
-92.45.89.240,92.45.89.247,HALIKARNAS OZEL SAGLIK HIZM. A.S.,,business,TR,34984,Superonline Iletisim Hizmetleri A.S.,superonline.net,isp
-92.175.194.175,92.175.194.175,Orange S.A.,orange.com,isp,FR,3215,Orange S.A.,orange.com,isp
-94.23.96.96,94.23.96.127,OVH SAS,ovhcloud.com,hosting,FR,16276,OVH SAS,ovhcloud.com,hosting
-95.138.137.200,95.138.137.201,North 51 Ltd,,business,GB,15395,Rackspace Ltd.,rackspace.com,hosting
-98.129.95.72,98.129.95.79,Kaboom.org,kaboom.org,business,US,33070,Rackspace Hosting,rackspace.com,hosting
-99.89.142.32,99.89.142.39,"AT&T Enterprises, LLC",att.com,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
-100.43.3.0,100.43.3.255,Morehouse College,morehouse.edu,education,US,395597,Boldyn Networks Higher Ed LLC,boldyn.com,isp
-107.197.88.160,107.197.88.167,"AT&T Enterprises, LLC",att.com,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
-110.175.133.132,110.175.133.167,AZZURRI COMMUNICATIONS PTY LTD,azzurricommunications.co.uk,isp,AU,2764,AAPT Limited,vocus.com.au,isp
-117.239.57.24,117.239.57.31,SPICER INDIA LIMITED,spicerindia.in,business,IN,9829,National Internet Backbone,bsnl.co.in,isp
-122.53.73.42,122.53.73.46,Philippine Long Distance Telephone Co.,pldt.com,isp,PH,9299,Philippine Long Distance Telephone Company,pldt.com,isp
-123.141.115.51,123.141.115.51,한국부동산원,realtyprice.kr,business,KR,3786,LG DACOM Corporation,lguplus.com,isp
-125.23.196.196,125.23.196.199,Tata Consultancy Services,tcs.com,business,IN,9498,BHARTI Airtel Ltd.,airtel.in,isp
-141.105.159.232,141.105.159.255,TIMENET SPA,timenet.it,isp,IT,51580,TIMENET SPA,timenet.it,isp
-151.9.111.16,151.9.111.39,WIND TRE S.P.A.,windtre.it,isp,IT,1267,WIND TRE S.P.A.,windtre.it,isp
-160.187.78.0,160.187.79.255,OPTIMAL TELEMEDIA PRIVATE LIMITED,optimaltele.net,isp,IN,137107,Jtm Internet Private Limited,jtminternet.com,isp
-170.82.198.160,170.82.198.163,Pneumax Com. Equip. Pneum. P/ Automacao Ltda,pnx.com.br,business,BR,263297,VERO S.A,verointernet.com.br,isp
-173.166.199.16,173.166.199.23,INTERFAC SECURITY,,business,US,7922,"Comcast Cable Communications, LLC",comcast.com,isp
-177.37.175.186,177.37.175.205,BRISANET SERVICOS DE TELECOMUNICACOES S.A,brisanet.com.br,isp,BR,28126,BRISANET SERVICOS DE TELECOMUNICACOES S.A,brisanet.com.br,isp
-180.168.6.240,180.168.6.243,"Shanghai Hanao Electron Technology Co.,Ltd.",,business,CN,4812,China Telecom (Group),chinatelecom.com.cn,isp
-182.253.60.184,182.253.60.191,PENGADILAN NEGERI KUDUS,pn-kudus.go.id,government,ID,38482,Biznet ISP,biznetnetworks.com,isp
-185.176.246.0,185.176.247.255,Open Infra ISP Production International AB,internetnord.se,isp,SE,206774,Internetnord AB,internetnord.se,isp
-188.44.32.0,188.44.33.255,Federal State Budgetary Educational Institution of Higher Education Lomonosov Moscow State University,msu.ru,education,RU,2848,Federal State Budgetary Educational Institution of Higher Education Lomonosov Moscow State University,msu.ru,education
-189.84.212.248,189.84.214.95,Dinamica Telecomunicacoes Ltda,dinamicatelecom.com.br,isp,BR,28173,Dinamica Telecomunicacoes Ltda,dinamicatelecom.com.br,isp
-192.16.190.0,192.16.190.255,Verizon Nederland B.V.,verizon.com,isp,NL,702,Verizon Business,verizon.com,isp
-193.210.148.56,193.210.148.63,KappAhl Sverige AB,kappahl.com,business,FI,1759,Telia Finland Oyj,telia.fi,isp
-194.158.239.160,194.158.239.163,Sunrise GmbH,sunrise.ch,isp,CH,6730,Sunrise GmbH,sunrise.ch,isp
-195.25.228.16,195.25.228.31,APTAR STELMI SAS,aptar.com,business,FR,3215,Orange S.A.,orange.com,isp
-195.146.65.248,195.146.65.255,Mayers Medical,,business,RU,8241,Nets and Services JCS,relline.ru,isp
-198.24.248.236,198.24.248.239,Newport Thin Film,,business,US,14265,TPx Communications,tpx.com,isp
-200.113.3.24,200.113.3.31,CIRCULO DE EMPRESAS PANAMERICANA NORTE A-G,cirpan.cl,business,CL,15311,TELEFONICA EMPRESAS CHILE SA,movistar.cl,isp
-201.219.246.88,201.219.246.95,HOSPITAL UNIVERSITARIO DEL VALLE,huv.gov.co,education,CO,27941,CONSULNETWORK LTDA,cnw.co,isp
-203.115.198.208,203.115.198.223,Datamed Clinical Computing Services Sdn Bhd,,business,MY,10204,Arcnet NTT MSC ISP,nttdata.com,isp
-206.64.18.164,206.64.18.183,Verizon Business,verizon.com,isp,US,701,Verizon Business,verizon.com,isp
-208.42.234.240,208.42.234.255,"Sport Clips, Inc.",sportclips.com,business,US,29863,"Latisys-Denver, LLC",databank.com,hosting
-209.65.241.184,209.65.241.191,NATIONAL EQUIPMENT DEALERS LLC,ned.us,business,US,7018,"AT&T Enterprises, LLC",att.com,isp
-209.255.152.144,209.255.152.175,Windstream Communications LLC,uniti.com,isp,US,7029,Windstream Communications LLC,uniti.com,isp
-211.254.166.0,211.254.166.255,Songpabaongsong,,business,KR,3786,LG DACOM Corporation,lguplus.com,isp
-212.152.174.128,212.152.174.159,Hutchison Drei Austria GmbH,drei.at,isp,AT,8437,Hutchison Drei Austria GmbH,drei.at,isp
-213.25.189.28,213.25.189.31,Empik sp. z .o.o,empik.com,business,PL,5617,Orange Polska Spolka Akcyjna,orange.pl,isp
-213.146.57.168,213.146.57.175,Tygrys Network,,business,PL,12741,Netia SA,netia.pl,isp
-216.74.243.152,216.74.243.159,CHRIST THE KING PRESBYTERIAN CHURCH,christtheking.com,business,US,25956,Logix,logix.com,isp
-217.38.216.232,217.38.217.111,British Telecommunications Limited,bt.net,isp,GB,2856,British Telecommunications Limited,bt.net,isp
-217.193.120.88,217.193.120.88,TCA Thermoclima AG,tca.ch,business,CH,3303,Swisscom (Schweiz) AG,swisscom.ch,isp
-218.232.252.13,218.232.252.13,sangsangin savings bank,sangsanginsb.com,business,KR,9318,SK Broadband Co Ltd,skbroadband.com,isp
-221.215.142.200,221.215.142.207,China Unicom Shandong province network,chinaunicom.cn,isp,CN,4837,CHINA UNICOM China169 Backbone,chinaunicom.cn,isp
-2001:67c:eb8::,2001:67c:eb8:ffff:ffff:ffff:ffff:ffff,nLogic AS,nlogic.no,business,NO,214710,nLogic AS,nlogic.no,business
-2001:1890:146e:a900::,2001:1890:146e:a9ff:ffff:ffff:ffff:ffff,NIT551497 POPPY B,,business,US,7018,"AT&T Enterprises, LLC",att.com,isp
-2001:1890:193f:2b00::,2001:1890:193f:2bff:ffff:ffff:ffff:ffff,TEXAS DEPARTMENT OF CRIMINAL,,government,US,7018,"AT&T Enterprises, LLC",att.com,isp
-2001:1890:1f4c:3900::,2001:1890:1f4c:39ff:ffff:ffff:ffff:ffff,"AT&T Enterprises, LLC",att.com,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
-2001:4450:4dff:1688::1,2001:4450:4dff:1688:ffff:ffff:ffff:ffff,Philippine Long Distance Telephone Co.,pldt.com,isp,PH,9299,Philippine Long Distance Telephone Company,pldt.com,isp
-2003:f4:6016::,2003:f4:6016:ffff:ffff:ffff:ffff:ffff,Fiducia & GAD IT AG,atruvia.de,business,DE,3320,Deutsche Telekom AG,telekom.com,isp
-2600:5c01:537e::,2600:5c01:537e:ffff:ffff:ffff:ffff:ffff,MENTAL HEALTH SERVICES CLARK COUNTY,,government,US,10796,Charter Communications LLC,charter.com,isp
-2605:ed00:8b17::,2605:ed00:8b17:ffff:ffff:ffff:ffff:ffff,CONTINUITY AERO,continuityaero.com,business,US,11427,Charter Communications LLC,charter.com,isp
-2a00:2381:d305:100::,2a00:2381:d305:ffff:ffff:ffff:ffff:ffff,CLEARWAY ENVIRONMENTAL SERVICES (U K) LIMITED,,business,GB,2856,British Telecommunications Limited,bt.net,isp
-2a01:4f8:192:2157::,2a01:4f8:192:2160:ffff:ffff:ffff:ffff,Hetzner Online GmbH,hetzner.com,hosting,DE,24940,Hetzner Online GmbH,hetzner.com,hosting
-2a01:4f9:2b:200e::,2a01:4f9:2b:2010:ffff:ffff:ffff:ffff,Hetzner Online GmbH,hetzner.com,hosting,DE,24940,Hetzner Online GmbH,hetzner.com,hosting
-2a02:1630:d100:43cd::,2a02:1630:d100:43cd:ffff:ffff:ffff:ffff,GAIANI RINO SAS,gaianirino.it,business,IT,30848,UNIDATA S.p.A.,twt.it,isp
+12.0.164.32,12.0.164.39,ONLINE TRANSPORT,onlinetransport.com,business,US,7018,"AT&T Enterprises, LLC",att.com,isp
+12.50.108.56,12.50.108.63,"AT&T Enterprises, LLC",att.com,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
+12.164.239.216,12.164.239.223,CYPRESS ORTHODONTIC AND PEDIAT,cypressorthopedo.com,business,US,7018,"AT&T Enterprises, LLC",att.com,isp
+12.227.41.16,12.227.41.31,"ACS MANUFACTURING, INC.",acsmanufacturing.com,business,US,7018,"AT&T Enterprises, LLC",att.com,isp
+24.89.156.248,24.89.156.255,Cablevision Systems Corp.,optimum.net,isp,US,6128,Cablevision Systems Corp.,optimum.net,isp
+31.195.23.128,31.195.23.131,AMBIENTE LEGAL CONSULTING - SOCIETA' TRA AVVOCATI - SOCIETA,,business,IT,3269,Telecom Italia S.p.A.,telecomitalia.it,isp
+38.69.141.0,38.69.141.63,"Cogent Communications, LLC",cogentco.com,isp,US,174,"Cogent Communications, LLC",cogentco.com,isp
+40.138.34.212,40.138.34.215,GOODWILL POWDERSVILLE,goodwill.org,business,US,7029,Windstream Communications LLC,uniti.com,isp
+46.23.195.162,46.23.195.162,DIOCESI DI MACERATA,diocesimacerata.it,business,IT,60822,Wispone S.R.L.,wispone.it,isp
+50.73.176.8,50.73.176.15,HEETER PRINTING CO,heeter.com,business,US,7922,"Comcast Cable Communications, LLC",comcast.com,isp
+54.37.195.40,54.37.195.47,Hutter Richard,quattro-soft.de,hosting,DE,16276,OVH SAS,ovhcloud.com,hosting
+59.120.223.128,59.120.223.143,"Bingotimes Digital Technology Co., Ltd.",bingotimes.com.tw,business,TW,3462,Data Communication Business Group,hinet.net,isp
+61.153.4.128,61.153.4.191,Zhejiang Hangzhou Branch,,isp,CN,4134,CHINANET-BACKBONE,chinatelecom.com.cn,isp
+62.31.228.32,62.31.228.39,W12-MAINTENANCE-LIMITED,,business,GB,5089,Virgin Media Limited,virginmedia.com,isp
+62.184.100.0,62.184.100.255,Network of VD CHAUSSON,chausson.fr,business,FR,,,,
+63.149.159.120,63.149.159.127,MetTel,mettel.net,isp,US,209,"CenturyLink Communications, LLC",lumen.com,isp
+64.37.200.56,64.37.200.63,"CenturyLink Communications, LLC",lumen.com,isp,US,3561,"CenturyLink Communications, LLC",lumen.com,isp
+64.174.217.136,64.174.217.143,Wilshire Acquisition,,business,US,7018,"AT&T Enterprises, LLC",att.com,isp
+65.112.161.120,65.112.161.255,"CenturyLink Communications, LLC",lumen.com,isp,US,209,"CenturyLink Communications, LLC",lumen.com,isp
+66.19.89.48,66.19.89.51,Windstream Communications LLC,uniti.com,isp,US,7029,Windstream Communications LLC,uniti.com,isp
+66.182.6.240,66.182.6.247,CLUB TRAVEL INC.,clubtravels.com,business,US,7385,"Allstream Business US, LLC",electriclightwave.com,isp
+67.120.19.80,67.120.19.95,"AT&T Enterprises, LLC",att.com,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
+68.126.246.64,68.126.246.71,ABD OFFICE MACHINES INC,abdofficesolutions.com,business,US,7018,"AT&T Enterprises, LLC",att.com,isp
+69.164.164.96,69.164.164.103,"Allstream Business US, LLC",wci.com,isp,US,32016,"Allstream Business US, LLC",wci.com,isp
+70.91.79.152,70.91.79.167,"Comcast Cable Communications, LLC",comcast.com,isp,US,7922,"Comcast Cable Communications, LLC",comcast.com,isp
+71.132.77.136,71.132.77.143,"AT&T Enterprises, LLC",att.com,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
+74.10.14.128,74.10.14.143,THE ANGELES CLINIC AND RESEARCH INSTITUTE - LA,theangelesclinic.org,business,US,7029,Windstream Communications LLC,uniti.com,isp
+75.32.169.240,75.32.170.23,"AT&T Enterprises, LLC",att.com,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
+76.76.172.0,76.76.175.255,Cable and Wireless Tortola,,isp,VG,11139,Cable & Wireless Dominica,cwc.com,isp
+76.254.178.8,76.254.178.15,"AT&T Enterprises, LLC",att.com,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
+78.38.128.0,78.38.128.255,Faragostar Shargh,faragostar.net,isp,IR,58224,Iran Telecommunication Company PJS,tci.ir,isp
+80.113.96.160,80.113.96.191,Regus,regus.com,business,NL,33915,Vodafone Libertel B.V.,vodafone.nl,isp
+81.2.72.182,81.2.72.186,Andrews & Arnold Ltd,aa.net.uk,isp,GB,20712,Andrews & Arnold Ltd,aa.net.uk,isp
+81.198.124.64,81.198.124.79,"IIZI BROKERS, SIA",,business,LV,12578,SIA Tet,tet.lv,isp
+82.186.190.232,82.186.190.239,TECNOCOMP SRL,,business,IT,3269,Telecom Italia S.p.A.,telecomitalia.it,isp
+83.174.154.192,83.174.154.255,Connecticore Telecommunications Information Technology S.A,connecticore.com,isp,GR,197580,Connecticore Telecommunications Information Technology S.A,connecticore.com,isp
+85.41.49.96,85.41.49.103,ASFALTI SINTEX S.P.A.,asfaltisintex.it,business,IT,3269,Telecom Italia S.p.A.,telecomitalia.it,isp
+87.50.206.16,87.50.206.31,TDC Holding A/S,tdcgroup.com,isp,DK,3292,TDC Holding A/S,tdcgroup.com,isp
+88.48.229.16,88.48.229.23,IDEALOGY S.R.L.,idealogy.it,business,IT,3269,Telecom Italia S.p.A.,telecomitalia.it,isp
+89.97.170.60,89.97.170.63,GRUPPO PAM,gruppopam.it,business,IT,12874,Fastweb SpA,fastweb.it,isp
+90.85.107.236,90.85.107.236,Orange S.A.,orange.com,isp,FR,3215,Orange S.A.,orange.com,isp
+91.222.52.74,91.222.52.74,B2M,b2m.cz,business,CZ,198346,NETFORMS s.r.o.,netforms.cz,business
+92.174.68.184,92.174.68.191,NEXITY,nexity.fr,business,FR,3215,Orange S.A.,orange.com,isp
+93.184.5.232,93.184.5.239,BCI Telecommunication & Advanced Technology Company,bnet.ps,isp,PS,47253,BCI Telecommunication & Advanced Technology Company,bnet.ps,isp
+95.56.245.208,95.56.245.211,JSC Kazakhtelecom,telecom.kz,isp,KZ,9198,JSC Kazakhtelecom,telecom.kz,isp
+98.103.165.208,98.103.165.215,Charter Communications LLC,charter.com,isp,US,10796,Charter Communications LLC,charter.com,isp
+99.70.3.112,99.70.3.119,OTIS,otis.com,business,US,7018,"AT&T Enterprises, LLC",att.com,isp
+99.188.146.192,99.188.146.239,"AT&T Enterprises, LLC",att.com,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
+107.144.133.120,107.144.133.143,Charter Communications LLC,charter.com,isp,US,33363,Charter Communications LLC,charter.com,isp
+109.238.18.144,109.238.18.151,PANDORA ITALIA S.R.L.,pandora.net,business,IT,51580,TIMENET SPA,timenet.it,isp
+116.236.196.104,116.236.196.119,CHINANET Shanghai province network,chinatelecom.cn,isp,CN,4812,China Telecom (Group),chinatelecom.com.cn,isp
+122.52.171.12,122.52.171.13,Philippine Long Distance Telephone Co.,pldt.com,isp,PH,9299,Philippine Long Distance Telephone Company,pldt.com,isp
+122.248.154.232,122.248.154.239,Asia Pacific Operations,att.com,isp,JP,2687,"AT&T Enterprises, LLC",att.com,isp
+125.22.178.0,125.22.178.3,B G EXPLORATION & PRODUCT,,business,IN,9498,BHARTI Airtel Ltd.,airtel.in,isp
+139.99.186.192,139.99.186.195,MGE TECH,,business,AE,16276,OVH SAS,ovhcloud.com,hosting
+151.0.239.32,151.0.239.39,FARMACIA F.G.A. DEL DOTTOR ARCIERO ACHILLE,,business,IT,12874,Fastweb SpA,fastweb.it,isp
+159.198.77.180,159.198.77.180,Purple Vibe LLC,,business,US,22612,"Namecheap, Inc.",namecheap.com,hosting
+170.51.64.0,170.51.71.255,AMX Paraguay SA,claro.com.py,isp,PY,11664,Techtel LMDS Comunicaciones Interactivas S.A.,claro.com.ar,isp
+173.165.109.208,173.165.109.223,DIGITAL MANAGEMENT INC,dmit.co.nz,business,US,7922,"Comcast Cable Communications, LLC",comcast.com,isp
+177.10.203.4,177.10.203.7,ISPTEC Sistemas de Comunicação Eireli,isptec.com.br,isp,BR,263025,ISPTEC Sistemas de Comunicação Eireli,isptec.com.br,isp
+180.42.80.192,180.42.80.223,"NTT DOCOMO BUSINESS,Inc.",ntt.com,isp,JP,4713,"NTT DOCOMO BUSINESS,Inc.",ntt.com,isp
+182.79.120.24,182.79.120.27,JUBILANT FOOD WORKS LIMITED,jubilantfoodworks.com,business,IN,9498,BHARTI Airtel Ltd.,airtel.in,isp
+185.155.188.0,185.155.188.255,Duisburger Versorgungs- und Verkehrsgesellschaft mbH,dvv.de,business,DE,206141,Duisburger Versorgungs- und Verkehrsgesellschaft mbH,dvv.de,business
+188.21.182.255,188.21.183.0,A1 Telekom Austria AG,a1.net,isp,AT,8447,A1 Telekom Austria AG,a1.net,isp
+189.52.126.144,189.52.126.159,SALUX INFORMATIZAÇÃO EM SAÚDE,salux.com.br,business,BR,4230,CLARO S.A.,embratel.com.br,isp
+191.240.93.188,191.240.93.191,MASTER S/A,soumaster.com.br,isp,BR,28202,MASTER S/A,soumaster.com.br,isp
+193.195.237.248,193.195.237.251,Triage Central Limited,triage.net,business,GB,1273,Vodafone Group PLC,vodafone.com,isp
+194.157.168.76,194.157.168.79,CLEANKEYOY,,business,FI,719,Elisa Oyj,elisa.fi,isp
+195.25.94.180,195.25.94.180,MANPOWER FRANCE,manpower.com,business,FR,3215,Orange S.A.,orange.com,isp
+195.142.205.192,195.142.205.195,Superonline Iletisim Hizmetleri A.S.,superonline.net,isp,TR,34984,Superonline Iletisim Hizmetleri A.S.,superonline.net,isp
+198.20.116.64,198.20.117.47,SingleHop BV,inap.com,hosting,NL,32475,Internap Holding LLC,inap.com,hosting
+200.94.133.206,200.94.138.74,"Alestra, S. de R.L. de C.V.",alestra.mx,isp,MX,11172,"Alestra, S. de R.L. de C.V.",alestra.mx,isp
+201.161.52.192,201.161.53.63,IENTC S DE RL DE CV,ientc.com,isp,MX,32098,Transtelco Inc,transtelco.net,isp
+203.111.134.112,203.111.134.143,New Telecom Australia (Partner),newtelecom.com.au,isp,AU,2764,AAPT Limited,vocus.com.au,isp
+206.47.102.152,206.47.102.159,Airespring Inc,airespring.com,isp,CA,577,Bell Canada,bell.ca,isp
+208.35.14.0,208.35.15.127,"Cogent Communications, LLC",cogentco.com,isp,US,174,"Cogent Communications, LLC",cogentco.com,isp
+209.64.46.168,209.64.46.175,LENTHOR ENGINEERING,lenthor.com,business,US,7018,"AT&T Enterprises, LLC",att.com,isp
+209.255.66.88,209.255.66.95,KURTIS KITCHEN AND BATH CENTER,kurtiskitchen.com,business,US,7029,Windstream Communications LLC,uniti.com,isp
+211.184.227.78,211.184.227.184,Korea Telecom,kt.com,isp,KR,4766,Korea Telecom,kt.com,isp
+212.150.97.109,212.150.97.111,Cellcom Fixed Line Communication L.P,cellcom.co.il,isp,IL,1680,Cellcom Fixed Line Communication L.P,cellcom.co.il,isp
+213.23.224.248,213.23.224.255,Vodafone GmbH,vodafone.de,isp,DE,3209,Vodafone GmbH,vodafone.de,isp
+213.138.148.75,213.138.148.77,Fujitsu Finland Oy,fujitsu.fi,isp,FI,1342,Fujitsu Invia Finland IP-network,fujitsu.fi,business
+216.66.23.224,216.66.23.255,ECS Federal LLC,ecs-federal.com,business,US,6939,Hurricane Electric LLC,he.net,isp
+217.30.113.252,217.30.113.253,Pulsant (Scotland) Ltd,pulsant.com,hosting,GB,12703,Pulsant (Scotland) Ltd,pulsant.com,hosting
+217.179.79.8,217.179.79.15,St Gregory's Catholic Comprehensive School,,education,GB,5503,RM Education Ltd,ifl.net,isp
+218.108.81.172,218.108.81.172,Huashu media&Network Limited,wasu.cn,isp,CN,24139,Huashu media&Network Limited,wasu.cn,isp
+221.199.192.24,221.199.192.27,InnerMongoliaXilinguoleLanqiHengfengbinguan,,business,CN,4837,CHINA UNICOM China169 Backbone,chinaunicom.cn,isp
+2001:628:20c1::,2001:628:20cf:ffff:ffff:ffff:ffff:ffff,ACONET,aco.net,education,AT,1853,ACONET,aco.net,education
+2001:1890:144a:2000::,2001:1890:144a:20ff:ffff:ffff:ffff:ffff,"AT&T Enterprises, LLC",att.com,isp,US,7018,"AT&T Enterprises, LLC",att.com,isp
+2001:1890:191b:3400::,2001:1890:191b:34ff:ffff:ffff:ffff:ffff,"TAILORED SHARED SERVICES, LLC",,business,US,7018,"AT&T Enterprises, LLC",att.com,isp
+2001:1890:1f36:3700::,2001:1890:1f36:37ff:ffff:ffff:ffff:ffff,KINDERMUSIK INTERNATIONAL,kindermusik.com,business,US,7018,"AT&T Enterprises, LLC",att.com,isp
+2001:4450:4dff:e8a::1,2001:4450:4dff:e8a:ffff:ffff:ffff:ffff,Philippine Long Distance Telephone Co.,pldt.com,isp,PH,9299,Philippine Long Distance Telephone Company,pldt.com,isp
+2003:ee:d034::,2003:ee:d034:ffff:ffff:ffff:ffff:ffff,Deutsche Telekom AG,telekom.com,isp,DE,3320,Deutsche Telekom AG,telekom.com,isp
+2600:5c01:4515::,2600:5c01:4515:ffff:ffff:ffff:ffff:ffff,WHITE OAK PARTNERS LLC,whiteoakpartners.com,business,US,10796,Charter Communications LLC,charter.com,isp
+2605:ed00:7d6b::,2605:ed00:7d6b:ffff:ffff:ffff:ffff:ffff,EL CENTRO DE BARRIO DBA CENTROMED,centromedsa.com,business,US,11427,Charter Communications LLC,charter.com,isp
+2a00:2381:cad6:cb00::,2a00:2381:cad6:ccff:ffff:ffff:ffff:ffff,British Telecommunications Limited,bt.net,isp,GB,2856,British Telecommunications Limited,bt.net,isp
+2a01:4f8:191:72ac::,2a01:4f8:191:72ac:ffff:ffff:ffff:ffff,Hetzner Online GmbH,hetzner.com,hosting,DE,24940,Hetzner Online GmbH,hetzner.com,hosting
+2a01:4f9:2b:bd2::,2a01:4f9:2b:bd7:ffff:ffff:ffff:ffff,Hetzner Online GmbH,hetzner.com,hosting,DE,24940,Hetzner Online GmbH,hetzner.com,hosting
+2a02:1630:d100:a9::,2a02:1630:d100:a9:ffff:ffff:ffff:ffff,Vergilius AK S,,business,IT,30848,UNIDATA S.p.A.,twt.it,isp

@@ -7,8 +7,8 @@ Every network record the registries publish, with its holder, status, contacts a
 | ID | `ip_whois_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 12,419,535 entries, 485 MB as CSV and 723 MB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 12,415,029 entries, 484 MB as CSV and 723 MB as MMDB, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=IP+Whois+Database+evaluation&products=IP+Whois+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-whois) |
 | Docs | [docs.internetdata.io/database/ip-whois](https://docs.internetdata.io/database/ip-whois?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-whois) |
 
@@ -34,58 +34,58 @@ The MMDB answers each address with the most specific record holding it, in fewer
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `start_ip` | `ipaddress` | Start IP of the registered range. | `0.0.0.0` |
-| `end_ip` | `ipaddress` | End IP of the registered range. | `1.178.111.255` |
-| `id` | `string` | The record's network name (netname) in the registry. | `NON-RIPE-NCC-MANAGED-ADDRESS-BLOCK` |
-| `name` | `string` | Name of the organization holding the range, else its description. | `IPv4 address block not managed by the RI...` |
-| `country` | `string` | ISO 3166 country code the record states. | `EU` |
-| `status` | `string` | The registry's assignment status, e.g. ALLOCATED PA, ASSIGNED PA, reassignment. | `ALLOCATED UNSPECIFIED` |
+| `start_ip` | `ipaddress` | Start IP of the registered range. | `2.0.0.0` |
+| `end_ip` | `ipaddress` | End IP of the registered range. | `2.2.255.255` |
+| `id` | `string` | The record's network name (netname) in the registry. | `SE-ORACLE-SE-20100712` |
+| `name` | `string` | Name of the organization holding the range, else its description. | `Oracle Svenska AB` |
+| `country` | `string` | ISO 3166 country code the record states. | `US` |
+| `status` | `string` | The registry's assignment status, e.g. ALLOCATED PA, ASSIGNED PA, reassignment. | `ALLOCATED PA` |
 | `tech` | `string` | Handles of the technical contacts, pipe-separated. | `ZC108-ARIN` |
-| `maintainer` | `string` | Handles of the maintainers allowed to change the record, pipe-separated. | `RIPE-NCC-HM-MNT` |
-| `admin` | `string` | Handles of the administrative contacts, pipe-separated. | `IRA4-AFRINIC` |
+| `maintainer` | `string` | Handles of the maintainers allowed to change the record, pipe-separated. | `ORCL-MNT\|RIPE-NCC-HM-MNT` |
+| `admin` | `string` | Handles of the administrative contacts, pipe-separated. |  |
 | `source` | `string` | Where the record comes from: the registry (arin, ripe, apnic, lacnic, afrinic, jpnic, krnic, twnic, idnic) or rwhois. | `ripe` |
-| `whois_domain` | `string` | The registrable domain of the record's contact emails. | `intelsat.com` |
-| `updated` | `date` | When the registry last changed the record. | `2021-12-06` |
-| `org` | `string` | The registry's handle for the holding organization. | `C11633046` |
+| `whois_domain` | `string` | The registrable domain of the record's contact emails. | `oracleemaildelivery.com` |
+| `updated` | `date` | When the registry last changed the record. | `2024-10-04` |
+| `org` | `string` | The registry's handle for the holding organization. | `ORG-OSA29-RIPE` |
 | `rdns_domain` | `string` | The registrable domain most reverse-DNS names inside the range belong to. | `spectrum.com` |
-| `domain` | `string` | The holder's domain: whois_domain, else rdns_domain. | `spectrum.com` |
-| `geoloc` | `string` | Latitude and longitude the record states. | `41.0291 28.9766` |
-| `org_address` | `string` | Postal address of the holding organization. | `101 E ABRAM ST, ARLINGTON, TX, 76010` |
+| `domain` | `string` | The holder's domain: whois_domain, else rdns_domain. | `oracleemaildelivery.com` |
+| `geoloc` | `string` | Latitude and longitude the record states. | `55.886569 37.513332` |
+| `org_address` | `string` | Postal address of the holding organization. | `Råsundavägen 4 Box 1429, 169 57, Solna, ...` |
 | `asn` | `integer` | The ASN announcing the start of the range in global BGP. | `7018` |
 | `as_name` | `string` | Name of that ASN's operator. | `AT&T Enterprises, LLC` |
 | `as_domain` | `string` | Domain of that ASN's operator. | `att.com` |
 | `as_type` | `string` | Kind of network that ASN runs. Values are listed below. | `isp` |
-| `created` | `date` | When the registry created the record; empty where it predates the registry recording it. | `2021-12-06` |
-| `descr` | `string` | The record's description lines, joined with " / ". | `IPv4 address block not managed by the RI...` |
+| `created` | `date` | When the registry created the record; empty where it predates the registry recording it. | `2024-05-30` |
+| `descr` | `string` | The record's description lines, joined with " / ". | `Webdiscount GmbH & Co. KG` |
 | `parent` | `string` | The smallest other enclosing network record, as start-end, skipping registry placeholders; empty for a top-level allocation. | `12.0.0.0-12.255.255.255` |
-| `handle` | `string` | The registry's own handle for the record: ARIN's NetHandle, LACNIC's handle, an RWHOIS network's ID. Empty for RIPE, APNIC, AFRINIC and the national registries, which key a record by its range. | `NET-12-0-159-120-1` |
+| `handle` | `string` | The registry's own handle for the record: ARIN's NetHandle, LACNIC's handle, an RWHOIS network's ID. Empty for RIPE, APNIC, AFRINIC and the national registries, which key a record by its range. | `NET-12-0-157-24-1` |
 | `as_route` | `string` | The prefix announced in global BGP that holds the range's start address. | `12.0.0.0/9` |
-| `remarks` | `string` | The record's remarks, joined with " / ", without the notices registries add to every record. | `For registration information, / you can ...` |
-| `abuse_email` | `string` | Email of the record's abuse contact. | `abuse@pldt.com.ph` |
-| `abuse_name` | `string` | Name of the record's abuse contact. | `ABUSE PLDTPH` |
-| `abuse_phone` | `string` | Phone number of the record's abuse contact. | `+1-800-829-0420` |
+| `remarks` | `string` | The record's remarks, joined with " / ", without the notices registries add to every record. |  |
+| `abuse_email` | `string` | Email of the record's abuse contact. | `abuse@oracleemaildelivery.com` |
+| `abuse_name` | `string` | Name of the record's abuse contact. | `Abuse-C Role` |
+| `abuse_phone` | `string` | Phone number of the record's abuse contact. | `+1-413-241-2771` |
 | `abuse_kind` | `string` | What the abuse contact is: person, role (a role account) or irt (an incident response team). LACNIC registers every contact as a person, so about one in six of its person rows is really a team or a company. Empty where the record names no abuse contact, or where a network operator's own RWHOIS server names one without saying what it is. | `role` |
 | `abuse_country` | `string` | ISO 3166 country code of the abuse contact, where the registry states one (ARIN, APNIC, IDNIC). | `US` |
-| `abuse_city` | `string` | City of the abuse contact, where the registry states one (ARIN). | `Littleton` |
-| `admin_name` | `string` | Name of the administrative contact. | `Intelsat Ripe Admin` |
-| `admin_email` | `string` | Email of the administrative contact. | `doc@intelsat.com` |
-| `admin_phone` | `string` | Phone number of the administrative contact. | `+1-800-829-0420` |
+| `abuse_city` | `string` | City of the abuse contact, where the registry states one (ARIN). | `Springfield` |
+| `admin_name` | `string` | Name of the administrative contact. | `Hostmaster` |
+| `admin_email` | `string` | Email of the administrative contact. | `hostmaster@thing5.com` |
+| `admin_phone` | `string` | Phone number of the administrative contact. | `+1-413-241-2771` |
 | `admin_kind` | `string` | What the administrative contact is: person or role (a role account). LACNIC registers every contact as a person, so about one in six of its person rows is really a team or a company. Empty where the record names no administrative contact, or where a network operator's own RWHOIS server names one without saying what it is. | `role` |
 | `admin_country` | `string` | ISO 3166 country code of the administrative contact, where the registry states one (ARIN, APNIC, IDNIC). | `US` |
-| `admin_city` | `string` | City of the administrative contact, where the registry states one (ARIN). | `Littleton` |
-| `tech_name` | `string` | Name of the technical contact. | `Intelsat Ripe Admin` |
-| `tech_email` | `string` | Email of the technical contact. | `doc@intelsat.com` |
-| `tech_phone` | `string` | Phone number of the technical contact. | `+1-800-829-0420` |
+| `admin_city` | `string` | City of the administrative contact, where the registry states one (ARIN). | `Springfield` |
+| `tech_name` | `string` | Name of the technical contact. | `Hostmaster` |
+| `tech_email` | `string` | Email of the technical contact. | `hostmaster@thing5.com` |
+| `tech_phone` | `string` | Phone number of the technical contact. | `+1-413-241-2771` |
 | `tech_kind` | `string` | What the technical contact is: person or role (a role account). LACNIC registers every contact as a person, so about one in six of its person rows is really a team or a company. Empty where the record names no technical contact, or where a network operator's own RWHOIS server names one without saying what it is. | `role` |
 | `tech_country` | `string` | ISO 3166 country code of the technical contact, where the registry states one (ARIN, APNIC, IDNIC). | `US` |
-| `tech_city` | `string` | City of the technical contact, where the registry states one (ARIN). | `Littleton` |
-| `org_name` | `string` | Name of the holding organization. | `FROST BANK` |
-| `org_country` | `string` | ISO 3166 country code of the holding organization. | `US` |
-| `org_city` | `string` | City of the holding organization, where the registry states one (ARIN). | `ARLINGTON` |
-| `maintainer_email` | `string` | Emails of the record's maintainers, pipe-separated, where the registry publishes them (APNIC, IDNIC). | `Noc_pldt@pldt.com.ph` |
-| `domain_maintainer` | `string` | Handles of the maintainers of the range's reverse DNS delegations (mnt-domains), pipe-separated. |  |
+| `tech_city` | `string` | City of the technical contact, where the registry states one (ARIN). | `Springfield` |
+| `org_name` | `string` | Name of the holding organization. | `Oracle Svenska AB` |
+| `org_country` | `string` | ISO 3166 country code of the holding organization. | `SE` |
+| `org_city` | `string` | City of the holding organization, where the registry states one (ARIN). | `CASS COUNTY` |
+| `maintainer_email` | `string` | Emails of the record's maintainers, pipe-separated, where the registry publishes them (APNIC, IDNIC). |  |
+| `domain_maintainer` | `string` | Handles of the maintainers of the range's reverse DNS delegations (mnt-domains), pipe-separated. | `interlir-mnt` |
 | `abuse_validated` | `boolean` | 1 when ARIN reports that the abuse contact answered its yearly validation, else empty. The other registries publish no such state. | `1` |
-| `abuse_unvalidated_since` | `date` | The date since which the abuse contact has not answered ARIN's yearly validation; empty when it has, or where the registry does not say. | `2020-08-12` |
+| `abuse_unvalidated_since` | `date` | The date since which the abuse contact has not answered ARIN's yearly validation; empty when it has, or where the registry does not say. |  |
 
 `as_type` is one of:
 
@@ -103,14 +103,14 @@ Each record is looked up by IP address and holds:
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `id` | `string` | Network name of the most specific record covering the address. | `NON-RIPE-NCC-MANAGED-ADDRESS-BLOCK` |
-| `name` | `string` | Name of the organization holding that record's range. | `IPv4 address block not managed by the RI...` |
-| `country` | `string` | ISO 3166 country code the record states. | `EU` |
-| `status` | `string` | The registry's assignment status. | `ALLOCATED UNSPECIFIED` |
-| `org` | `string` | The registry's handle for the holding organization. | `C11633046` |
+| `id` | `string` | Network name of the most specific record covering the address. | `SE-ORACLE-SE-20100712` |
+| `name` | `string` | Name of the organization holding that record's range. | `Oracle Svenska AB` |
+| `country` | `string` | ISO 3166 country code the record states. | `US` |
+| `status` | `string` | The registry's assignment status. | `ALLOCATED PA` |
+| `org` | `string` | The registry's handle for the holding organization. | `ORG-OSA29-RIPE` |
 | `source` | `string` | The registry the record comes from, or rwhois. | `ripe` |
-| `abuse_email` | `string` | Email of the record's abuse contact. | `abuse@pldt.com.ph` |
-| `domain` | `string` | The holder's domain. | `spectrum.com` |
+| `abuse_email` | `string` | Email of the record's abuse contact. | `abuse@oracleemaildelivery.com` |
+| `domain` | `string` | The holder's domain. | `oracleemaildelivery.com` |
 | `asn` | `integer` | The ASN announcing the record's start address. | `7018` |
 
 ## The full database

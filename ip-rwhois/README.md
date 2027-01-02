@@ -7,8 +7,8 @@ Reassignments published on network operators' RWHOIS servers, with their holders
 | ID | `ip_rwhois_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Weekly |
-| Full database | 221,047 entries, 6.35 MB as CSV and 11.8 MB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 219,342 entries, 6.32 MB as CSV and 11.7 MB as MMDB, on 2027-01-02 |
+| This sample | 100 rows from the 2027-01-02 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=IP+RWHOIS+Database+evaluation&products=IP+RWHOIS+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-rwhois) |
 | Docs | [docs.internetdata.io/database/ip-rwhois](https://docs.internetdata.io/database/ip-rwhois?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-rwhois) |
 
@@ -28,37 +28,37 @@ Operators publish the blocks they reassign to their own customers on RWHOIS serv
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `start_ip` | `ipaddress` | Start IP of the network. | `23.28.0.0` |
-| `end_ip` | `ipaddress` | End IP of the network. | `23.28.63.255` |
-| `id` | `string` | The network's identifier on the operator's RWHOIS server. | `ASTOUND-003` |
-| `name` | `string` | Name of the organization the network is assigned to. | `Private Customer` |
-| `descr` | `string` | The network's name on the RWHOIS server. | `ASTOUND-003` |
-| `host` | `string` | The RWHOIS server that published the network. | `rwhois.rcn.net` |
+| `start_ip` | `ipaddress` | Start IP of the network. | `23.29.112.128` |
+| `end_ip` | `ipaddress` | End IP of the network. | `23.29.112.131` |
+| `id` | `string` | The network's identifier on the operator's RWHOIS server. | `NET-239608.23.29.112.128/30` |
+| `name` | `string` | Name of the organization the network is assigned to. | `HIVELOCITY, LLC` |
+| `descr` | `string` | The network's name on the RWHOIS server. | `Primary assignment` |
+| `host` | `string` | The RWHOIS server that published the network. | `rwhois.hivelocity.net` |
 | `email` | `string` | Email of the network's point of contact. | `ipAdmin@hivelocity.net` |
 | `abuse` | `string` | Email of the network's abuse contact. | `abuse@hivelocity.net` |
 | `domain` | `string` | The registrable domain of the contact emails. | `hivelocity.net` |
 | `country` | `string` | ISO 3166 country code the record states. | `US` |
-| `city` | `string` | City of the assignee. | `Princeton` |
-| `street` | `string` | Street address of the assignee. | `650 College Road suite 3100` |
-| `postal` | `string` | Postal code of the assignee. | `20170` |
-| `updated` | `date` | When the operator last changed the record. | `2024-12-08` |
-| `imported` | `date` | When our scan collected the record. | `2026-12-24` |
-| `parent` | `string` | The enclosing network the RWHOIS server names, if any. | `NET-74.82.0.0/18` |
-| `source` | `string` | The operator whose RWHOIS server published the network. | `rcn_net` |
-| `created` | `date` | When the operator created the record. | `2024-11-20` |
+| `city` | `string` | City of the assignee. | `Orangeburg` |
+| `street` | `string` | Street address of the assignee. | `Amsterdam` |
+| `postal` | `string` | Postal code of the assignee. | `10962` |
+| `updated` | `date` | When the operator last changed the record. | `2026-11-12` |
+| `imported` | `date` | When our scan collected the record. | `2026-12-31` |
+| `parent` | `string` | The enclosing network the RWHOIS server names, if any. |  |
+| `source` | `string` | The operator whose RWHOIS server published the network. | `hivelocity_net` |
+| `created` | `date` | When the operator created the record. | `2026-10-09` |
 | `admin_name` | `string` | Name of the network's point of contact. | `Network Administrator` |
 | `admin_phone` | `string` | Phone number of the network's point of contact. | `888-869-4678` |
-| `admin_country` | `string` | ISO 3166 country code of the network's point of contact, where the server publishes contact objects. | `US` |
-| `admin_city` | `string` | City of the network's point of contact, where the server publishes contact objects. | `Fairview` |
+| `admin_country` | `string` | ISO 3166 country code of the network's point of contact, where the server publishes contact objects. |  |
+| `admin_city` | `string` | City of the network's point of contact, where the server publishes contact objects. |  |
 | `tech_name` | `string` | Name of the technical contact. | `Network Administrator` |
 | `tech_email` | `string` | Email of the technical contact. | `ipAdmin@hivelocity.net` |
 | `tech_phone` | `string` | Phone number of the technical contact. | `888-869-4678` |
-| `tech_country` | `string` | ISO 3166 country code of the technical contact, where the server publishes contact objects. | `US` |
-| `tech_city` | `string` | City of the technical contact, where the server publishes contact objects. | `Fremont` |
+| `tech_country` | `string` | ISO 3166 country code of the technical contact, where the server publishes contact objects. |  |
+| `tech_city` | `string` | City of the technical contact, where the server publishes contact objects. |  |
 | `abuse_name` | `string` | Name of the abuse contact. | `Hivelocity Abuse Department` |
 | `abuse_phone` | `string` | Phone number of the abuse contact. | `888-869-4678` |
-| `abuse_country` | `string` | ISO 3166 country code of the abuse contact, where the server publishes contact objects. | `US` |
-| `abuse_city` | `string` | City of the abuse contact, where the server publishes contact objects. | `Fremont` |
+| `abuse_country` | `string` | ISO 3166 country code of the abuse contact, where the server publishes contact objects. |  |
+| `abuse_city` | `string` | City of the abuse contact, where the server publishes contact objects. |  |
 
 ### MMDB (`mmdb`)
 
@@ -66,10 +66,10 @@ Each record is looked up by IP address and holds:
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `id` | `string` | Identifier of the most specific network covering the address. | `ASTOUND-003` |
-| `name` | `string` | Name of the organization that network is assigned to. | `Private Customer` |
+| `id` | `string` | Identifier of the most specific network covering the address. | `NET-239608.23.29.112.128/30` |
+| `name` | `string` | Name of the organization that network is assigned to. | `HIVELOCITY, LLC` |
 | `country` | `string` | ISO 3166 country code the record states. | `US` |
-| `source` | `string` | The operator whose RWHOIS server published it. | `rcn_net` |
+| `source` | `string` | The operator whose RWHOIS server published it. | `hivelocity_net` |
 | `abuse` | `string` | Email of the network's abuse contact. | `abuse@hivelocity.net` |
 | `domain` | `string` | The registrable domain of the contact emails. | `hivelocity.net` |
 

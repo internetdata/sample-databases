@@ -7,8 +7,8 @@ The venue each IP range serves, from airports and hotels to stadiums and campuse
 | ID | `ip_place_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 1,167,237 entries, 33.5 MB as CSV and 86.1 MB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 1,443,479 entries, 41.2 MB as CSV and 103 MB as MMDB, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=IP+Place+Database+evaluation&products=IP+Place+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-place) |
 | Docs | [docs.internetdata.io/database/ip-place](https://docs.internetdata.io/database/ip-place?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-place) |
 
@@ -42,7 +42,7 @@ The lookup API answers it too. From Starter, an address lookup's `is_place` says
 | `end_ip` | `ipaddress` | End IP of the IP range. | `1.1.176.89` |
 | `category` | `string` | Kind of place the range serves. Values are listed below. | `government_office` |
 | `name` | `string` | Name of the place, empty where it is not known or the place moves. | `Office of Transport and Traffic Policy a...` |
-| `brand` | `string` | Brand or chain the place belongs to, empty where none is known. | `KeyBank` |
+| `brand` | `string` | Brand or chain the place belongs to, empty where none is known. | `Ethan Allen` |
 | `latitude` | `float` | Latitude of the place, as exact as coord_precision says; empty for a place that moves. | `13.75398` |
 | `longitude` | `float` | Longitude of the place, as exact as coord_precision says; empty for a place that moves. | `100.50144` |
 | `coord_precision` | `string` | What latitude and longitude point at. Values are listed below; empty for a place that moves. | `city` |
@@ -157,7 +157,7 @@ Each record is looked up by IP address and holds:
 | --- | --- | --- | --- |
 | `category` | `string` | Kind of place the range serves. Values are listed below. | `government_office` |
 | `name` | `string` | Name of the place, empty where it is not known or the place moves. | `Office of Transport and Traffic Policy a...` |
-| `brand` | `string` | Brand or chain the place belongs to, empty where none is known. | `KeyBank` |
+| `brand` | `string` | Brand or chain the place belongs to, empty where none is known. | `Ethan Allen` |
 | `latitude` | `float` | Latitude of the place, as exact as coord_precision says; empty for a place that moves. | `13.75398` |
 | `longitude` | `float` | Longitude of the place, as exact as coord_precision says; empty for a place that moves. | `100.50144` |
 | `coord_precision` | `string` | What latitude and longitude point at. Values are listed below; empty for a place that moves. | `city` |

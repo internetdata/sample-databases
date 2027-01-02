@@ -1,101 +1,101 @@
-start_ip,end_ip,network,name,email,phone,country,address,validated,unvalidated_since
-1.0.0.0,1.0.0.255,1.0.0.0-1.0.0.255,Abuse,abuse@cloudflare.com,+1-650-319-8930,AU,"101 Townsend Street, San Francisco, CA, 94107",,2025-09-04
-12.16.49.0,12.16.49.63,12.16.49.0-12.16.49.63,Jose Lopez,jlopez@gaylordhotels.com,+1-407-433-3205,US,"8720 GEORGIA AVE STE 904, SILVER SPRING, MD, 20910",1,
-12.158.36.232,12.158.37.63,12.0.0.0-12.255.255.255,abuse,abuse@att.net,+1-919-319-8167,US,"2701 W 15th ST, Plano, TX, 75075",1,
-12.233.48.96,12.233.48.103,12.233.48.96-12.233.48.103,Chad Stallbaumer,stallbaumerc@macequipment.com,+1-785-284-6672,US,"107TH, KANSAS CITY, MO, 64153-1910",1,
-23.149.88.0,23.149.88.255,23.149.88.0-23.149.88.255,Jimmy Huber,support@ssl-wireless.com,+1-309-585-1005,US,"2280 E 2250 North Rd., Carlock, IL, 61725",1,
-36.37.96.240,36.37.96.255,36.37.96.240-36.37.96.255,,abuse@idola.net.id,,ID,"PT Aplikanusa Lintasarta, MH Thamrin Kav 3, Menara Thamrin Bulding 12th Floor, Jakarta 10250",,
-38.122.43.64,38.122.43.71,38.0.0.0-38.255.255.255,Cogent Abuse,abuse@cogentco.com,,CA,"2972 STENDER WAY, SANTA CLARA, CA, 95054",1,
-45.63.94.0,45.63.95.255,45.63.94.0-45.63.95.255,Vultr Abuse,abuse@vultr.com,+1-973-849-0500,US,"319 Clematis St. Suite 900, West Palm Beach, FL, 33401",1,
-49.229.40.216,49.229.40.223,49.228.0.0-49.230.255.255,ABUSE AWNCOLTDTH,abuseIPv4@ais.co.th,,TH,414 Phaholyothin Rd Samsen Nai Phayathai Thailand Bangkok 10400,,
-58.23.98.2,58.23.98.2,58.23.98.2-58.23.98.2,ABUSE CUCN,hqs-ipabuse@chinaunicom.cn,,CN,"No.21,Financial Street, Beijing,100033, P.R.China",,
-58.187.240.0,58.187.255.255,58.187.240.0-58.187.255.255,FPT Telecom Company,abuse@fpt.vn,,VN,"2nd floor FPT Building, Pham Hung Road, Cau Giay District, Hanoi",,
-60.241.174.236,60.241.174.239,60.241.174.236-60.241.174.239,ABUSE AAPTAU,abuse1@aapt.com.au,+61282644660,AU,"AAPT Limited, 30 Ross St, Glebe NSW 2037",,
-61.246.30.16,61.246.30.19,61.246.30.16-61.246.30.19,ABUSE BHARTIIN,ip.misuse@airtel.com,,IN,"Bharti Airtel Ltd., ISP Division - Transport Network Group, 234 , Okhla Industrial Estate,, Phase III, New Delhi-110020, INDIA",,
-62.132.71.232,62.132.71.239,62.132.44.0-62.132.113.255,KPN Internet,abuse@kpn.com,,NL,"Wilhelminakade 123, 3072AP, Rotterdam, NETHERLANDS",,
-63.235.83.32,63.235.83.39,63.232.0.0-63.235.255.255,Centurylink Abuse Desk,abuse@aup.lumen.com,+1-877-886-6515,US,"100 CENTURYLINK DR, Monroe, LA, 71203",1,
-65.103.138.168,65.103.138.175,65.103.138.168-65.103.138.175,Internet Operations U S WEST,dns-info@uswest.net,+1-800-672-8520,US,"600 Stinson Blvd, Minneapolis, MN, 55413",,2014-03-26
-65.157.63.8,65.157.63.39,65.128.0.0-65.159.255.255,Centurylink Abuse Desk,abuse@aup.lumen.com,+1-877-886-6515,US,"100 CENTURYLINK DR, Monroe, LA, 71203",1,
-67.132.125.192,67.132.125.199,67.132.125.192-67.132.125.199,MIKE KING,mking@amnutrition.com,+1-801-394-3477,US,"2813 WALL AVE, OGDEN, UT, 84401",,2021-01-18
-72.164.183.176,72.164.183.183,72.164.183.176-72.164.183.183,gabriel sebag,hns@chick-fil-a.com,+1-470-235-6652,US,"5200 BUFFINGTON RD, ATLANTA, GA, 30349",1,
-80.241.70.210,80.241.70.211,80.241.64.0-80.241.79.255,MASERGY ACCEPTABLE USE,aup-violations@Masergy.com,,EU,"2740 North Dallas Parkway Suite 260, 75093, Plano, UNITED STATES",,
-84.51.2.160,84.51.2.175,84.51.0.0-84.51.63.255,Abuse-C Role,abuse@turkcell.com.tr,,TR,"Yeni Mahalle Pamukkale Sokak No 3 Soganlik - Kartal, 34880, Istanbul, TURKEY",,
-89.144.52.185,89.144.52.185,89.144.52.185-89.144.52.185,GHOSTnet GmbH,abuse@ghostnet.de,,DE,"Am Dachsbau 17, 65812, Bad Soden a.Ts., GERMANY",,
-93.93.80.0,93.93.87.255,93.93.80.0-93.93.87.255,Gamesys NET Abuse contact,lir@gamesys.co.uk,,GB,"Colegrave House, 70 Berners Street, W1T 3NL, London, UNITED KINGDOM",,
-101.231.189.164,101.231.189.167,101.231.189.164-101.231.189.167,ABUSE CHINANETSH,shizhiming.sh@chinatelecom.cn,,CN,"14F NO.211,Information Building Century Avenue Shanghai, China",,
-103.162.148.96,103.162.148.103,103.162.148.96-103.162.148.103,ABUSE FIBERBEAMPVTLTDPK,ip.core@fiber-beam.net,,PK,Plot,,
-109.74.151.156,109.74.151.156,109.74.151.156-109.74.151.156,VNET_109.74.151.156,109.74.151.156@abuse.vnet.sk,,SK,"Cernysevskeho 48, 851 01 Bratislava",,
-115.64.185.80,115.64.185.87,115.64.185.80-115.64.185.87,ABUSE AAPTAU,abuse1@aapt.com.au,+61282644660,AU,"AAPT Limited, 30 Ross St, Glebe NSW 2037",,
-116.228.178.156,116.228.178.179,116.224.0.0-116.239.255.255,ABUSE CHINANETCN,anti-spam@chinatelecom.cn,,CN,"No.31 ,jingrong street,beijing, 100032",,
-119.92.250.146,119.92.250.146,119.92.250.146-119.92.250.146,ABUSE PLDTPH,abuse@pldt.com.ph,,PH,"Philippine Long Distance Telephone Company, G/F PLDT Smart Integrated Center (IOC), Nicanor Garcia St, Makati City, Philippines",,
-120.88.133.176,120.88.133.179,120.88.133.176-120.88.133.179,ABUSE AAPTAU,abuse1@aapt.com.au,+61282644660,AU,"AAPT Limited, 30 Ross St, Glebe NSW 2037",,
-122.3.183.98,122.3.183.98,122.3.183.98-122.3.183.98,ABUSE PLDTPH,abuse@pldt.com.ph,,PH,"Philippine Long Distance Telephone Company, G/F PLDT Smart Integrated Center (IOC), Nicanor Garcia St, Makati City, Philippines",,
-122.54.71.192,122.54.71.223,122.54.71.192-122.54.71.223,ABUSE PLDTPH,abuse@pldt.com.ph,,PH,"Philippine Long Distance Telephone Company, G/F PLDT Smart Integrated Center (IOC), Nicanor Garcia St, Makati City, Philippines",,
-122.186.46.80,122.186.46.87,122.186.46.80-122.186.46.87,ABUSE BHARTIIN,ip.misuse@airtel.com,,IN,"Bharti Airtel Ltd., ISP Division - Transport Network Group, 234 , Okhla Industrial Estate,, Phase III, New Delhi-110020, INDIA",,
-123.231.134.248,123.231.134.255,123.231.134.248-123.231.134.255,,abuse@idola.net.id,,ID,"PT Aplikanusa Lintasarta, MH Thamrin Kav 3, Menara Thamrin Bulding 12th Floor, Jakarta 10250",,
-124.105.111.192,124.105.111.192,124.105.111.192-124.105.111.192,ABUSE PLDTPH,abuse@pldt.com.ph,,PH,"Philippine Long Distance Telephone Company, G/F PLDT Smart Integrated Center (IOC), Nicanor Garcia St, Makati City, Philippines",,
-124.107.2.104,124.107.2.111,124.107.2.104-124.107.2.111,ABUSE PLDTPH,abuse@pldt.com.ph,,PH,"Philippine Long Distance Telephone Company, G/F PLDT Smart Integrated Center (IOC), Nicanor Garcia St, Makati City, Philippines",,
-125.17.236.35,125.17.236.48,125.16.0.0-125.23.255.255,ABUSE BHARTITELEMEDIAIN,dsltac2north.unoc@airtel.com,,IN,Bharti Airtel Ltd.,,
-131.229.139.0,131.229.139.48,131.229.139.0-131.229.139.255,Skyhigh Security Abuse Handling,abuse@skyhighsecurity.com,+49 5251 87170,US,"Ahornallee 9, Paderborn, 33106",1,
-145.239.137.164,145.239.137.179,145.239.0.0-145.239.255.255,Abuse-C Role,abuse@ovh.net,,FR,"2 rue Kellermann, 59100, Roubaix, FRANCE",,
-152.52.30.160,152.52.30.191,152.52.0.0-152.52.128.0,ABUSE BHARTIIN,ip.misuse@airtel.com,,IN,"Bharti Airtel Ltd., ISP Division - Transport Network Group, 234 , Okhla Industrial Estate,, Phase III, New Delhi-110020, INDIA",,
-159.200.217.203,159.200.217.203,159.200.217.203-159.200.217.203,Abuse Desk,Terra-Glacialis-AbuseTeam@proton.me,,GL,Nuuk,,
-168.232.172.231,168.232.172.231,168.232.172.231/32,Equipe SONIK,netops@sonik.net.br,,BR,BR,,
-176.235.137.184,176.235.137.187,176.235.137.184-176.235.137.187,Abuse-C Role,abuse@turkcell.com.tr,,TR,"Yeni Mahalle Pamukkale Sokak No 3 Soganlik - Kartal, 34880, ISTANBUL, TURKEY",,
-177.159.126.88,177.159.126.95,177.159.126.88/29,CSIRT TELEFONICA BR,abuse.br@telefonica.com,,BR,BR,,
-180.168.168.232,180.168.168.239,180.168.168.232-180.168.168.239,ABUSE CHINANETSH,shizhiming.sh@chinatelecom.cn,,CN,"14F NO.211,Information Building Century Avenue Shanghai, China",,
-181.199.6.24,181.199.6.31,181.199.6.24/29,Francisco Balarezo,hostmaster@megadatos.net,+593 02 2265050#5026,EC,"Edf. Torre, Nunez de Vela E3-13 y Av. Atahualpa, Quito, 0000000, EC",,
-182.73.253.200,182.73.253.207,182.73.253.200-182.73.253.207,ABUSE BHARTIIN,ip.misuse@airtel.com,,IN,"Bharti Airtel Ltd., ISP Division - Transport Network Group, 234 , Okhla Industrial Estate,, Phase III, New Delhi-110020, INDIA",,
-182.237.188.128,182.237.188.159,182.237.188.128-182.237.188.159,,nodal.officer@microscan.co.in,,IN,"A301/303, Everest Grande, Mahakali Caves Road, Andheri (E),, Mumbai, Maharashtra 400093, India",,
-185.92.139.0,185.92.139.255,185.92.139.0-185.92.139.255,Abuse-C Role,lir@mobile-win.ru,,RU,"38 Nikoloyamskaya str., bilding 2 office 6, 109004, Moscow, RUSSIAN FEDERATION",,
-186.103.139.96,186.103.139.127,186.103.128.0/17,Technical Contact Telefonica Chile,tecnical.isp.movistar@gmail.com,+56  26616815#0000,CL,"Piso 3, Providencia, santiago, 8320215, CL",,
-187.1.183.88,187.1.183.91,187.1.183.88/30,Abuse Century Telecom Ltda,abuse@century.net.br,,BR,BR,,
-189.3.141.80,189.3.141.87,189.3.141.80/29,Grupo de Segurança Internet da Embratel,abuse@embratel.net.br,,BR,BR,,
-189.143.11.0,189.143.11.255,189.143.11.0/24,SEGURIDAD DE RED UNINET,abuse@uninet.net.mx,+52 55 52237234,MX,"ALVARO OBREG, PERIFERICO SUR, MEXICO, 01900, MX",,
-190.66.207.240,190.66.207.247,190.66.207.240/29,Grupo de Administradores Internet,admin.internet@telecom.com.co,+57 1 7050000#74106,CO,"55, Transversal 60, BOGOTA DC, 571111, CO",,
-190.171.115.32,190.171.115.39,190.171.115.32/29,Telecable Residencial,juancarlos.rodriguez@telecablecr.com,+506  40804000#8004,CR,"na, 200 oeste banco nacional, Desamparados Costa Rica, San Jose, 262450, CR",,
-191.34.32.208,191.34.32.215,191.34.32.208/29,CSIRT TELEFONICA BR,abuse.br@telefonica.com,,BR,BR,,
-193.114.149.72,193.114.149.75,193.114.149.72-193.114.149.75,ABUSE AAPTAU,abuse1@aapt.com.au,+61282644660,AU,"AAPT Limited, 30 Ross St, Glebe NSW 2037",,
-194.123.219.216,194.123.219.231,194.123.165.0-194.123.255.255,KPN Internet,abuse@kpn.com,,NL,"Wilhelminakade 123, 3072AP, Rotterdam, NETHERLANDS",,
-195.200.70.0,195.200.71.255,195.200.70.0-195.200.71.255,Abuse-C Role,behoerdennetzdienste@bayern.de,,DE,"St.-Martin-Str. 47, D-81541 Muenchen, Germany",,
-199.59.109.192,199.59.109.223,199.59.109.192-199.59.109.223,Rudy Dellafiore,VCITOps-FL@kroger.com,+1-800-381-0759,US,"4700 Exchange Ct STE 200, Boca Raton, FL, 33431",1,
-200.54.182.240,200.54.182.247,200.54.182.240/29,Operaciones Telefonica Internet Empresas,oper@isp.tie.cl,+56 02 6911620,CL,"San Martin 50, Piso 5, Santiago, 02, CL",,
-200.166.26.192,200.166.26.215,200.166.0.0/16,Grupo de Segurança Internet da Embratel,abuse@embratel.net.br,,BR,BR,,
-200.215.8.192,200.215.8.223,200.215.8.192/27,Segurança da Informação Vtal,abuse@vtal.com,,BR,BR,,
-201.72.238.144,201.72.238.159,201.72.238.144/28,Grupo de Segurança Internet da Embratel,abuse@embratel.net.br,,BR,BR,,
-202.51.111.148,202.51.111.171,202.51.111.0-202.51.111.255,,hostmaster@iforte.co.id,,ID,"PT iForte Global Internet, Menara BCA - 41th Floor, Jl. MH. Thamrin No. 1, Jakarta 10310 - Indonesia",,
-203.107.244.16,203.107.244.23,203.107.244.16-203.107.244.23,ABUSE KSCTH,abuse-ip@ksc.net,,TH,"KSC Commercial Internet Co.,Ltd., Operation Department, 2/4 Chubb Tower 10th Fl., Viphavadee-Rangsit Rd.,, Thungsonghong, Laksi, BKK, 10210. TH.",,
-203.220.107.24,203.220.107.31,203.220.107.24-203.220.107.31,ABUSE AAPTAU,abuse1@aapt.com.au,+61282644660,AU,"AAPT Limited, 30 Ross St, Glebe NSW 2037",,
-207.53.44.192,207.53.44.255,207.53.44.192-207.53.44.255,Debbie Stevens,trouble@grid.net,+1-440-247-6422,US,"Althans Insurance, 543 Washington Street, South Russell, OH, 44022",,2010-09-06
-209.59.127.56,209.59.127.60,209.59.127.0-209.59.127.255,SLU Technology,SLU-LIMETechnology@lime.com,+1-758-453-9301,LC,"P.O.Box 111, Sans Souci, Castries",,2015-08-17
-210.87.7.120,210.87.7.127,210.87.7.120-210.87.7.127,ABUSE AAPTAU,abuse1@aapt.com.au,+61282644660,AU,"AAPT Limited, 30 Ross St, Glebe NSW 2037",,
-212.181.109.160,212.181.109.167,212.181.0.0-212.181.255.255,Abuse-C Role,abuse@telia.com,,SE,"Fibulavagan 12, 26274 Angelholm, SE",,
-213.252.98.180,213.252.98.183,213.252.98.180-213.252.98.183,Abuse-C Role,abuse@credo-telecom.ru,,RU,"r.522A, b.1, h. 4, 22km of Kievskoe shosse p.o. 2243, 108811, Moscow, RUSSIAN FEDERATION",,
-217.73.26.144,217.73.26.144,217.73.26.144-217.73.26.144,VNET_217.73.26.144,217.73.26.144@abuse.vnet.sk,,SK,"Cernysevskeho 48, 851 01 Bratislava",,
-220.255.13.160,220.255.13.167,220.255.13.160-220.255.13.167,ABUSE SINGNETSG,hostmaster@singnet.com.sg,,SG,"SingNet Engineering & Operations, 10 EUNOS ROAD 8,, Singapore 408600",,
-2001:a17:3d20:de00::,2001:a17:3d20:deff:ffff:ffff:ffff:ffff,2001:a17:3d20:de00::/56,NASK LIR,abuse@nask.pl,,PL,"ul. Kolska 12, 01-045, Warszawa, POLAND",,
-2001:1890:12b5:6a00::,2001:1890:12b5:6aff:ffff:ffff:ffff:ffff,2001:1890:12B5:6A00::-2001:1890:12B5:6AFF:FFFF:FFFF:FFFF:FFFF,Rob Fowler,rob@eeronline.com,+1-432-687-1575,US,"2141 F M 715, MIDLAND, TX, 79712",,2016-08-20
-2001:1890:16f9:ea00::,2001:1890:16f9:eaff:ffff:ffff:ffff:ffff,2001:1890:16F9:EA00::-2001:1890:16F9:EAFF:FFFF:FFFF:FFFF:FFFF,TOM KUCHARSKI,tkucharski@fitsolutions.biz,+1-619-618-2692,US,"475 29TH, OAK, CA, 94609",,2020-08-09
-2001:4450:4cfe:5000::,2001:4450:4cfe:50ff:ffff:ffff:ffff:ffff,2001:4450:4cfe:5000::/56,ABUSE PLDTPH,abuse@pldt.com.ph,,PH,"Philippine Long Distance Telephone Company, G/F PLDT Smart Integrated Center (IOC), Nicanor Garcia St, Makati City, Philippines",,
-2001:4450:4dff:ff11::,2001:4450:4dff:ff11::,2001:4450:4dff:ff11::/128,ABUSE PLDTPH,abuse@pldt.com.ph,,PH,"Philippine Long Distance Telephone Company, G/F PLDT Smart Integrated Center (IOC), Nicanor Garcia St, Makati City, Philippines",,
-2401:b60:86fa::,2401:b60:86fa:ffff:ffff:ffff:ffff:ffff,2401:b60:86fa::/48,ABUSE HNSLHK,abuse@hytron.io,,HK,"RM 1805-06, 18/F, HOLLYWOOD, PLAZA, 610 NATHAN ROAD,, KOWLOON KOWLOON 000000",,
-2401:4800:b6c2::,2401:4800:b6c2:ffff:ffff:ffff:ffff:ffff,2401:4800:b6c2::/48,,abuse@hns.net.in,,IN,"A-2009, Station Plaza,, Station Road Bhandup West, Mumbai, India",,
-2405:8780::,2405:8780:ffff:ffff:ffff:ffff:ffff:ffff,2405:8780::/32,,tengchuanyong@meituan.com,,CN,"Wangjing International R&D Park Phase 3,No.6 Wangjing East Road,, Chaoyang District,Beijing 100102,PRC",,
-2800:2b0::,2800:2b0:ffff:ffff:ffff:ffff:ffff:ffff,2800:2b0::/32,Juan Pablo Bianucci,juan.bianucci@telpin.com.ar,+54  2254456531#0000,AR,"-, Jason, Pinamar, 7167, AR",,
-2804:662d::,2804:6633:ffff:ffff:ffff:ffff:ffff:ffff,2800::-280F:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF,LACNIC Whois Info,abuse@lacnic.net,+598-2604-2222,UY,"Potosi 1517, Montevideo, 11500",1,
-2a02:7b61::,2a02:7b7f:ffff:ffff:ffff:ffff:ffff:ffff,2a00::/11,RIPE NCC Operations,abuse@ripe.net,,EU,"Stationsplein 11, 1012 AB, Amsterdam, NETHERLANDS",,
-2a05:d740:7174::,2a05:d740:7174:ffff:ffff:ffff:ffff:ffff,2a05:d740:7174::/48,Abuse contact role object,abuse@ipv4center.com,,TR,"Turk Telekomunikasyon A.S Turgut Ozal Blv. Aydinlikevler, 06103, Ankara, TURKEY",,
-2a05:d741:1732::,2a05:d741:1732:ffff:ffff:ffff:ffff:ffff,2a05:d741:1732::/48,Abuse contact role object,abuse@ipv4center.com,,TR,"Turk Telekomunikasyon A.S Turgut Ozal Blv. Aydinlikevler, 06103, Ankara, TURKEY",,
-2a05:d741:bcf0::,2a05:d741:bcf0:ffff:ffff:ffff:ffff:ffff,2a05:d741:bcf0::/48,Abuse contact role object,abuse@ipv4center.com,,TR,"Turk Telekomunikasyon A.S Turgut Ozal Blv. Aydinlikevler, 06103, Ankara, TURKEY",,
-2a05:d742:62ae::,2a05:d742:62ae:ffff:ffff:ffff:ffff:ffff,2a05:d742:62ae::/48,Abuse contact role object,abuse@ipv4center.com,,TR,"Turk Telekomunikasyon A.S Turgut Ozal Blv. Aydinlikevler, 06103, Ankara, TURKEY",,
-2a05:d743:86c::,2a05:d743:86c:ffff:ffff:ffff:ffff:ffff,2a05:d743:86c::/48,Abuse contact role object,abuse@ipv4center.com,,TR,"Turk Telekomunikasyon A.S Turgut Ozal Blv. Aydinlikevler, 06103, Ankara, TURKEY",,
-2a05:d743:ae2a::,2a05:d743:ae2a:ffff:ffff:ffff:ffff:ffff,2a05:d743:ae2a::/48,Abuse contact role object,abuse@ipv4center.com,,TR,"Turk Telekomunikasyon A.S Turgut Ozal Blv. Aydinlikevler, 06103, Ankara, TURKEY",,
-2a05:d744:53e8::,2a05:d744:53e8:ffff:ffff:ffff:ffff:ffff,2a05:d744:53e8::/48,Abuse contact role object,abuse@ipv4center.com,,TR,"Turk Telekomunikasyon A.S Turgut Ozal Blv. Aydinlikevler, 06103, Ankara, TURKEY",,
-2a05:d744:f9a6::,2a05:d744:f9a6:ffff:ffff:ffff:ffff:ffff,2a05:d744:f9a6::/48,Abuse contact role object,abuse@ipv4center.com,,TR,"Turk Telekomunikasyon A.S Turgut Ozal Blv. Aydinlikevler, 06103, Ankara, TURKEY",,
-2a05:d745:9f64::,2a05:d745:9f64:ffff:ffff:ffff:ffff:ffff,2a05:d745:9f64::/48,Abuse contact role object,abuse@ipv4center.com,,TR,"Turk Telekomunikasyon A.S Turgut Ozal Blv. Aydinlikevler, 06103, Ankara, TURKEY",,
-2a05:d746:4522::,2a05:d746:4522:ffff:ffff:ffff:ffff:ffff,2a05:d746:4522::/48,Abuse contact role object,abuse@ipv4center.com,,TR,"Turk Telekomunikasyon A.S Turgut Ozal Blv. Aydinlikevler, 06103, Ankara, TURKEY",,
-2a05:d746:eae0::,2a05:d746:eae0:ffff:ffff:ffff:ffff:ffff,2a05:d746:eae0::/48,Abuse contact role object,abuse@ipv4center.com,,TR,"Turk Telekomunikasyon A.S Turgut Ozal Blv. Aydinlikevler, 06103, Ankara, TURKEY",,
-2a05:d747:909e::,2a05:d747:909e:ffff:ffff:ffff:ffff:ffff,2a05:d747:909e::/48,Abuse contact role object,abuse@ipv4center.com,,TR,"Turk Telekomunikasyon A.S Turgut Ozal Blv. Aydinlikevler, 06103, Ankara, TURKEY",,
-2a07:d887:8800::,2a07:d887:88ff:ffff:ffff:ffff:ffff:ffff,2a07:d887:8800::/40,Owl Limited NOC,abuse@owl.net,,MA,"c/o Owl Limited, First Floor B&P House, 000000, Lini Highway, Port Vila, VANUATU",,
-2a0d:88c1:ba00::,2a0d:88c1:baff:ffff:ffff:ffff:ffff:ffff,2a0d:88c1:ba00::/40,Abuse contact role object,abuse@ipv4center.com,,TR,"Turk Telekomunikasyon A.S Turgut Ozal Blv. Aydinlikevler, 06103, Ankara, TURKEY",,
-2a10:24c4:2380::,2a10:24c4:23af:ffff:ffff:ffff:ffff:ffff,2a10:24c0::/29,Abuse-C Role,abuse@fibertelecom.cz,,AL,"Skuteckého 1705/3a, 16300, Praha, CZECH REPUBLIC",,
+start_ip,end_ip,network,name,email,phone,country,address,validated,unvalidated_since,kind
+1.0.64.0,1.0.127.255,1.0.64.0-1.0.127.255,"Enecom,Inc.",abuse@ene.megaegg.ne.jp,+81-50-8201-2351,JP,"3-5-1, Futabanosato, Higashi-ku, Hiroshima-shi, Hiroshima 732-0057, Japan",,,
+12.17.161.0,12.17.161.255,12.17.161.0-12.17.161.255,Network Administration,netadmin@heartlandexpress.com,+1-319-626-3600,US,"901 Heartland Way, North Liberty, IA, 52317",1,,role
+12.164.170.16,12.164.170.23,12.164.170.16-12.164.170.23,Varian Associates Inc,network.support@varian.com,+1-650-424-5770,US,"3100 Hansen Way M/S E-123, Palo Alto, CA, 94304",1,,role
+13.140.32.0,13.140.47.255,13.140.32.0-13.140.47.255,CONTABO ABUSE DEPARTMENT,abuse@contabo.de,,DE,"Welfenstrasse 22, 81541, Munchen, GERMANY",,,role
+23.153.210.0,23.153.211.255,23.0.0.0-23.255.255.255,Registration Services Department,hostmaster@arin.net,+1-703-227-0660,US,"P.O. Box 232290, Centreville, VA, 20120",1,,registry
+36.50.16.0,36.50.17.255,36.50.16.0-36.50.17.255,BIM VIETNAM COMMUNITY COMPANY LIMITED,tech@bimvietnam.org,,VN,"358/2B, Dien Bien Phu, Ward 11, District 10, Ho Chi Minh City, Vietnam",,,
+38.127.147.0,38.127.147.255,38.127.147.0-38.127.147.255,Abuse Department,abuse@siber.com,+1-703-218-1851,US,"3701 Pender Dr, Ste 400, Fairfax, VA, 22030",1,,role
+45.66.61.0,45.66.61.255,45.66.61.0-45.66.61.255,Punto de Intercambio de Trafico Dominicano PIT DOMINICANO. S. R. L.,report@abuseradar.com,,DO,"C/ cuba no. 60, 51000, Santiago",,,role
+49.236.208.0,49.236.211.255,49.236.208.0-49.236.211.255,VIET DIGITAL TECHNOLOGY LIABILITY COMPANY,support@isvc.vn,,VN,"257 Le Duan, Tan Chinh Ward, Thanh Khe District, Da Nang",,,
+58.70.0.0,58.70.255.255,58.70.0.0-58.70.255.255,OPTAGE Inc.,abuse@optage.co.jp,+81-6-7501-8648,JP,"OPTAGE BLDG.,2-1-5 Shiromi,chuo-ku,Osaka 540-8622, Japan",,,
+58.186.0.0,58.186.15.255,58.186.0.0-58.186.15.255,FPT Telecom Company,abuse@fpt.net,,VN,"2nd floor FPT Building, Pham Hung Road, Cau Giay District, Hanoi",,,
+61.5.240.0,61.5.241.255,61.5.240.0-61.5.241.255,"NTT DOCOMO BUSINESS,Inc.",abuse@ocn.ad.jp,+81-3-6700-8760,JP,"OTEMACHI PLACE WEST TOWER 2-3-1 Otemachi Chiyoda-ku, Tokyo 100-8019 Japan",,,
+61.245.32.0,61.245.63.255,61.245.32.0-61.245.63.255,HIMEJI CABLE TELEVISION CORPORATION,abuse@winknet.ne.jp,,JP,"Himeji-Daidoseimei Bldg.7F,135,Toyosawa-cho,Himeji-shi,Hyogo 670-0964,Japan",,,
+62.122.184.0,62.122.184.254,62.122.184.0-62.122.184.254,IntellectMoney LLC,info@intellectmoney.ru,,RU,"ul. Maksima Gorkogo, d. 31, korp. 2, et. 1, pom. 4, 392036 Tambov, Russia",,,role
+63.235.52.32,63.235.52.47,63.235.52.32-63.235.52.47,Customer Care Department,support@broadband.com,+1-800-808-5150,US,"900 Main Campus Drive, Raleigh, NC, 27606",,2016-03-16,role
+65.108.0.0,65.108.16.31,65.108.0.0-65.109.255.255,Hetzner Online GmbH - Contact Role,abuse@hetzner.com,,FI,"Industriestrasse 25, D-91710, Gunzenhausen, GERMANY",,,role
+65.158.42.32,65.158.42.39,65.158.42.32-65.158.42.39,GTT Abuse Department,abuse@gtt.net,+1-703-442-5500,US,"4201 Wilson Blvd., Suite 504 North Tower, Arlington, VA, 22203",1,,role
+67.133.101.184,67.133.101.191,67.133.101.184-67.133.101.191,GTT Abuse Department,abuse@gtt.net,+1-703-442-5500,US,"4201 Wilson Blvd., Suite 504 North Tower, Arlington, VA, 22203",1,,role
+72.165.170.120,72.165.170.127,72.165.170.120-72.165.170.127,GTT Abuse Department,abuse@gtt.net,+1-703-442-5500,US,"4201 Wilson Blvd., Suite 504 North Tower, Arlington, VA, 22203",1,,role
+80.249.116.0,80.249.119.255,80.249.116.0-80.249.119.255,desaNet Telekommunikation GmbH,ripe-abuse@isp-desanet.de,,DE,"Friedrich-List-Platz 2, D-01069, Dresden, GERMANY",,,role
+84.51.192.0,84.51.223.255,84.51.192.0-84.51.223.255,PJSC Rostelecom Technical Team,abuse@rt.ru,,RU,"14 A, Sinopskaya nabereznaya, 191167, S.Peterburg, RUSSIAN FEDERATION",,,role
+89.150.40.0,89.150.40.255,89.150.40.0-89.150.40.255,ABUSE DEPARTMENT,abuse@hostzealot.com,,BG,"59 Iztochen Blvd. - Kamenitsa Park, 4000, Plovdiv, BULGARIA",,,role
+93.105.170.64,93.105.170.127,93.105.170.64-93.105.170.127,Blue Services Sp. Z o. o. abuse team.,info@blueservices.pl,,PL,"ul. Haffnera 6, 81-717 Sopot, Poland",,,role
+102.0.0.0,102.0.45.255,102.0.0.0-102.255.255.255,Airtel Networks Kenya Limited,hostmaster@airtel.africa,,KE,,,,
+103.189.188.0,103.189.188.255,103.189.188.0-103.189.188.255,Nekojarashi Inc.,abuse@nekojarashi.com,+81-50-1725-4002,JP,"TSUKIJI GRANDE 2F, 3-7-1, Tsukiji, Chuo-ku, Tokyo, Japan",,,
+109.176.28.0,109.176.28.255,109.176.28.0-109.176.28.255,Fiberocity LTD,report@abuseradar.com,,GB,"71-75 Shelton St, WC2H 9JQ, London",,,role
+115.162.0.0,115.163.255.255,115.162.0.0-115.163.255.255,Sony Network Communications Inc.,abuse@so-net.ne.jp,+81-120-80-7761,JP,"4-12-3, Higashishinagawa, Shinagawa-ku, Tokyo, 140-0002, Japan",,,
+117.53.0.0,117.53.31.255,117.53.0.0-117.53.31.255,"JCOM Co., Ltd.",abuse@home.ne.jp,+81-3-6765-8000,JP,"Daiwa Tower,, 1-2-1 kamiogi,Suginami-ku,Tokyo,Japan",,,
+119.104.0.0,119.107.255.255,119.104.0.0-119.107.255.255,KDDI CORPORATION,abuse@dion.ne.jp,+81-3-6369-6756,JP,"Garden Air Tower,3-10-10,Iidabashi,Chiyoda-ku,Tokyo,102-8460,Japan",,,
+121.101.64.0,121.101.127.255,121.101.64.0-121.101.127.255,Sony Network Communications Inc.,abuse@so-net.ne.jp,+81-120-80-7761,JP,"4-12-3, Higashishinagawa, Shinagawa-ku, Tokyo, 140-0002, Japan",,,
+122.16.0.0,122.31.255.255,122.16.0.0-122.31.255.255,"NTT DOCOMO BUSINESS,Inc.",abuse@ocn.ad.jp,+81-3-6700-8760,JP,"OTEMACHI PLACE WEST TOWER 2-3-1 Otemachi Chiyoda-ku, Tokyo 100-8019 Japan",,,
+122.99.104.0,122.99.111.255,122.99.104.0-122.99.111.255,"cross-connect niigata co.,ltd.",info@xcon.jp,+81-25-276-5324,JP,"2-17-10, Higashinakajima, Higashi-ku, Niigata-city, Niigata, 950-0823 Japan",,,
+122.196.0.0,122.197.255.255,122.196.0.0-122.197.255.255,"JCOM Co., Ltd.",abuse@home.ne.jp,+81-3-6765-8000,JP,"Daiwa Tower,, 1-2-1 kamiogi,Suginami-ku,Tokyo,Japan",,,
+123.242.232.0,123.242.239.255,123.242.232.0-123.242.239.255,"Suzuka Cable Co.,Ltd",abuse@mecha.ne.jp,+81-59-388-3415,JP,"Kishioka-cho, Suzuka-shi, Mie, Japan",,,
+124.108.192.0,124.108.255.255,124.108.192.0-124.108.255.255,EDION Corporation,abuse@enjoy.ad.jp,,JP,"Osaka Mitsui Bussan Bldg., 2-3-33,  Nakanoshima, Kita-ku, Osaka 530-0005, Japan",,,
+124.109.128.0,124.109.255.255,124.109.128.0-124.109.255.255,KDDI CORPORATION,abuse@dion.ne.jp,+81-3-6369-6756,JP,"Garden Air Tower,3-10-10,Iidabashi,Chiyoda-ku,Tokyo,102-8460,Japan",,,
+125.28.0.0,125.29.255.255,125.28.0.0-125.29.255.255,KDDI CORPORATION,abuse@dion.ne.jp,+81-3-6369-6756,JP,"Garden Air Tower,3-10-10,Iidabashi,Chiyoda-ku,Tokyo,102-8460,Japan",,,
+133.7.0.0,133.8.255.255,133.0.0.0-133.255.255.255,"Research Organization of Information and Systems, National Institute of Informatics",abuse@sinet.ad.jp,+81-3-4212-2265,JP,"2-1-2 Hitotsubashi, Chiyoda-ku, Tokyo 101-8430, Japan",,,
+146.66.211.0,146.66.211.255,146.66.211.0-146.66.211.255,Inteli Tech Development SRL,abuse@inteltechdev.ro,,RO,"Sos. Iancului , Nr.128, Bl.G, Sc.B, Et.5-6, Ap.28, Sector 2, Bucuresti",,,role
+152.160.146.192,152.160.146.207,152.160.146.192-152.160.146.207,RackGenius Abuse Department,abuse@rackgenius.com,+1-309-777-6253,US,"1887 Holton Rd STE D PMB 171, Muskegon, MI, 49445",1,,role
+160.193.0.0,160.193.255.255,160.193.0.0-160.193.255.255,"Research Organization of Information and Systems, National Institute of Informatics",abuse@sinet.ad.jp,+81-3-4212-2265,JP,"2-1-2 Hitotsubashi, Chiyoda-ku, Tokyo 101-8430, Japan",,,
+170.37.100.0,170.37.110.255,170.0.0.0-170.255.255.255,STAPLES IP ADMINISTRATION,ipadmin@staples.com,+1-508-253-8990,US,"128 FIRST AVENUE, NEEDHAM, MA, 02494",1,,role
+176.241.64.0,176.241.71.255,176.241.64.0-176.241.71.255,abuse department,abuse-ripe@vtel.jo,,JO,"Wadi Saqra, Arar Street, Building 244, P.O Box 2833, Amman 11181, JORDAN",,,role
+178.16.80.0,178.16.87.255,178.16.80.0-178.16.87.255,LLC Korad Plus NOC,abuse@koradplus.com,,RU,"Korchagina 52-40, Sevastopol, 299059, RUSSIAN FEDERATION",,,role
+180.196.0.0,180.199.255.255,180.196.0.0-180.199.255.255,"Chubu Telecommunications Co.,Inc.",abuse@commufa.jp,+81-52-740-8992,JP,"Nishiki 1-10-1, Naka-ku, Nagoya-shi, 460-0003 JAPAN",,,
+181.214.10.0,181.214.10.255,181.214.10.0-181.214.10.255,SERVERWALA CLOUD DATACENTERS PRIVATE LIMITED,report@abuseradar.com,,IN,"517, 5th Floor, Jaipur Electronic Market, Ridhi Sidhi, Gopalpura Bypass, 302018, Jaipur",,,role
+182.93.96.0,182.93.127.255,182.93.96.0-182.93.127.255,OTSUKA CORPORATION,noc@aics.ad.jp,+81-3-6701-4229,JP,"13-1,Nishigoken-cyou,Shinjyuku-ku,Tokyo 162-0812,Japan",,,
+182.255.0.0,182.255.7.255,182.255.0.0-182.255.7.255,Universitas Diponegoro,abuse@undip.ac.id,+62-24-7465401,ID,"Universitas Diponegoro, Jl. Prof. H. Soedharto, S.H., Tembalang, Semarang",,,
+185.112.192.0,185.112.195.255,185.112.192.0-185.112.195.255,Alfanet LLC Network Operations,noc@alfanet.az,,AZ,"N. Rafiev, 49, AZ1025, Baku, AZERBAIJAN",,,role
+186.240.176.0,186.240.176.255,186.240.176.0-186.240.176.255,IT Hostline Ltd,abuse@ithostline.com,,US,"Achaion 35, 5th floor, office 17, CY-1101 Nicosia, Cyprus",,,role
+187.13.120.0,187.13.120.255,187.13.120.0-187.13.120.255,IT Hostline Ltd,abuse@ithostline.com,,US,"Achaion 35, 5th floor, office 17, CY-1101 Nicosia, Cyprus",,,role
+189.24.118.0,189.24.119.255,189.24.118.0-189.24.119.255,Akari Networks Limited Abuse,abuse+ripe@akari.hk,,DE,"Unit 2702, 27/F, Goodman Global Gateway, 168 Yeung Uk Rd, Tsuen Wan",,,role
+190.105.157.0,190.105.157.255,190.0.0.0-190.255.255.255,ABUSE department,abuse@fdcservers.net,+1-855-311-1555,UY,"175 Main St. #1363, Destin, FL, 32540",1,,role
+191.0.83.0,191.0.83.255,191.0.83.0-191.0.83.255,NETWORK EXPRESS TECHNOLOGY LIMITED,report@abuseradar.com,,HK,"ROOM 1450, 14/F, ETON TOWER, 8 HYSAN AVENUE, CAUSEWAY BAY, HONG KONG, 999077, hongkong",,,role
+191.0.84.0,191.0.84.255,191.0.84.0-191.0.84.255,SERVERCOMP INC.,report@abuseradar.com,,US,"5648 FIELDSPRING AVE, 34655, NEW PORT RICHEY",,,role
+191.101.24.0,191.101.24.255,191.101.24.0-191.101.24.255,Octaplus Networks Ltd,report@abuseradar.com,,US,"KEMP HOUSE 152 - 160, EC1V 2NX, London",,,role
+193.115.222.216,193.115.222.223,193.115.222.216-193.115.222.223,Lombard Medical Ltd,noc@comtec.com,,GB,2a Trident Park Didcot(Oxfordshire(OX11 7HJ,,,role
+194.147.88.0,194.147.88.255,194.147.88.0-194.147.88.255,Host Telecom Ltd,abuse-team@iwihost.net,,GB,"Achaion 35, 5th floor, office 17, CY-1101 Nicosia, Cyprus",,,role
+195.214.236.0,195.214.239.255,195.214.236.0-195.214.239.255,Interphone Ltd. Abuse Contact,noc@interphone.net.ru,,RU,"Apatova str. 136a, 287591, Mariupol, RUSSIAN FEDERATION",,,role
+199.88.244.0,199.88.244.255,199.0.0.0-199.255.255.255,Registration Services Department,hostmaster@arin.net,+1-703-227-0660,US,"P.O. Box 232290, Centreville, VA, 20120",1,,registry
+200.102.81.0,200.102.81.255,200.102.81.0-200.102.81.255,Beijing Leyou Pioneer Network Technology Co. Ltd,report@abuseradar.com,,CN,"????????????9?1?2?6??207-1, 100089, BeiJing",,,role
+200.169.176.0,200.169.176.255,200.169.176.0-200.169.176.255,"JSC ""TIMEWEB"" Role Account",abuse@timeweb.ru,,RU,"22/2 lit.A, Zastavskaya str., 196006, Saint-Petersburg, RUSSIAN FEDERATION",,,role
+200.225.160.0,200.225.160.255,200.225.160.0-200.225.160.255,IT Hostline Ltd,abuse@ithostline.com,,US,"Achaion 35, 5th floor, office 17, CY-1101 Nicosia, Cyprus",,,role
+202.3.144.0,202.3.148.255,202.3.144.0-202.3.159.255,Cable TV Corporation,abuse@cc9.ne.jp,,JP,"43-5,Hinokuchimachi,Tochigi City,Tochigi Pref,328-0024,Japan",,,
+202.57.224.0,202.57.239.255,202.57.224.0-202.57.239.255,"JCOM Co., Ltd.",abuse@home.ne.jp,+81-3-6765-8000,JP,"Daiwa Tower,, 1-2-1 kamiogi,Suginami-ku,Tokyo,Japan",,,
+203.112.0.0,203.112.31.255,203.112.0.0-203.112.31.255,"ASAHI Net,Inc.",security-info@asahi-net.jp,+81-3-3541-1900,JP,"KABUKIZA TOWER 21F, Ginza 4-12-15 Chuo-ku, Tokyo",,,
+203.223.80.0,203.223.87.255,203.223.80.0-203.223.87.255,"MITSUI KNOWLEDGE INDUSTRY CO., LTD.",abuse@mki-net.co.jp,+81-3-3227-5726,JP,"Omotesando Grid Tower,3-8-35,Minamiaoyama,Minato-ku,Tokyo,107-0062,Japan",,,
+207.88.55.0,207.88.55.255,207.88.55.0-207.88.55.255,Abuse Department,abuse@chinetworks.com,+1-312-756-1500,US,"233 S. Wacker Dr., Suite 4400, Wheaton, IL, 60606",1,,role
+209.73.128.0,209.73.128.255,209.73.128.0-209.73.159.255,Abuse Department,abuse@egihosting.com,+1-888-808-8806,US,"3223 Kenneth St, Santa Clara, CA, 95054",1,,role
+210.176.128.0,210.176.128.255,210.176.128.0-210.176.128.255,PT Reach Network Services Indonesia administrator,abuse@intl.telstra.com,+62-21-5740777,ID,"Wisma GKBI, Floor 17th, Suite 1701, JaIan Jend. Sudirman, Kel. Bendungan Hilir, No. 28 Bendungan Hilir, Tanah Abang, Tanah Abang Jakarta Pusat 10210",,,role
+212.212.24.0,212.212.24.255,212.212.24.0-212.212.24.255,Etheroute Ltd,report@abuseradar.com,,GB,"14, Merryhills Enterprise Park, Park Lane, Wolverhampton, WV10 9TJ, UNITED KINGDOM",,,role
+216.7.189.0,216.7.189.255,216.7.189.0-216.7.189.255,EZ Web Hosting Abuse Department,abuse@ez-web-hosting.com,+1-704-883-7631,US,"356 Bethlehem Rd., Statesville, NC, 28877",1,,role
+217.112.16.0,217.112.31.255,217.112.16.0-217.112.31.255,PJSC Moscow City Telephone Network NOC,abuse@spd-mgts.ru,,RU,"ul. Bolshja Ordynka, d.25, str.1, 119991, Moscow, RUSSIAN FEDERATION",,,role
+221.12.192.0,221.12.255.255,221.12.192.0-221.12.255.255,"Enecom,Inc.",abuse@ene.megaegg.ne.jp,+81-50-8201-2351,JP,"3-5-1, Futabanosato, Higashi-ku, Hiroshima-shi, Hiroshima 732-0057, Japan",,,
+2001:b10:10::,2001:b10:10:ffff:ffff:ffff:ffff:ffff,2001:b10:10::/48,University of Lodz ABUSE,oper@uni.lodz.pl,,PL,University of Lodz,,,role
+2001:1899::,2001:189f:ffff:ffff:ffff:ffff:ffff:ffff,2001:1800::-2001:19FF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF,Registration Services Department,hostmaster@arin.net,+1-703-227-0660,US,"P.O. Box 232290, Centreville, VA, 20120",1,,registry
+2001:18a1::,2001:18af:ffff:ffff:ffff:ffff:ffff:ffff,2001:1800::-2001:19FF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF,Registration Services Department,hostmaster@arin.net,+1-703-227-0660,US,"P.O. Box 232290, Centreville, VA, 20120",1,,registry
+2001:4460::,2001:4460:ffff:ffff:ffff:ffff:ffff:ffff,2001:4460::/32,Great Internet and Cyber World Association,abuse@inet6.jp,+81-3-3270-7288,JP,"5-5-7-1002 Harumi, Chuo, Tokyo 104-0053",,,
+2001:44a0::,2001:44a0:ffff:ffff:ffff:ffff:ffff:ffff,2001:44a0::/32,NTT BUSINESS SOLUTIONS CORPORATION,net-support@supercsi.jp,+81-82-226-3335,JP,,,,
+2401:ee0::,2401:ee0:ffff:ffff:ffff:ffff:ffff:ffff,2401:ee0::/32,DXT DIGITAL TRANSFORMATION TECHNOLOGY JOINT STOCK COMPANY,contact@dxtgroup.vn,,VN,"38 Nguyen Chi Thanh, Thach Thang Ward, Hai Chau District, Da Nang City, Vietnam",,,
+2401:48a0::,2401:48a0:ffff:ffff:ffff:ffff:ffff:ffff,2401:48a0::/32,VIETNAM DIGITAL INFRASTRUCTURE JOINT STOCK COMPANY,info@idconline.com,,VN,"No. 2, Lane 2 Nguyen Hoang, Nam Tu Liem, Hanoi, Vietnam",,,
+2406:600::,2406:600:ffff:ffff:ffff:ffff:ffff:ffff,2406:600::/32,IDC Frontier Inc.,abuse@idc.jp,+81-3-6778-1432,JP,"Hibiya Park Front 18F, 2-1-6 Uchisaiwai-cho, Chiyoda-ku, Tokyo, 100-0011, Japan",,,
+2804:20e0::,2804:20e0:ffff:ffff:ffff:ffff:ffff:ffff,2800::-280F:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF,CONECTMAIS COMUNICAÇOES LTDA,noc@nex3.com.br,,BR,,,,
+2804:6f14::,2804:6f14:ffff:ffff:ffff:ffff:ffff:ffff,2800::-280F:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF,NetPurus Servicos de Telecomunicaces LTDA,noc@netpurus.net.br,,BR,,,,
+2a02:ef00::,2a02:ef07:ffff:ffff:ffff:ffff:ffff:ffff,2a02:ef00::/29,LLC 1C Abuse Department,abuse@1c.ru,,RU,"Dmitrovskoye sh. d.9,, 127434, Moscow, RUSSIAN FEDERATION",,,role
+2a05:dcc0::,2a05:dcc3:ffff:ffff:ffff:ffff:ffff:ffff,2a05:dcc0::/30,Quickline AG,abuse@qlgroup.ch,,CH,"C.-F. Ballystrasse 36, 5012, Schoenenwerd, SWITZERLAND",,,role
+2a05:dcc4::,2a05:dcc7:ffff:ffff:ffff:ffff:ffff:ffff,2a05:dcc4::/30,Quickline AG,abuse@qlgroup.ch,,CH,"C.-F. Ballystrasse 36, 5012, Schoenenwerd, SWITZERLAND",,,role
+2a05:dfc1::,2a05:dfc1:ff:ffff:ffff:ffff:ffff:ffff,2a05:dfc1::/32,"Cloudie Networks, LLC. MNTNER",admin@cloudie.sh,,US,"530-B HARKLE ROAD, STE 100, Santa Fe, NM, 87505, United States",,,role
+2a05:dfc1:100::,2a05:dfc1:1ff:ffff:ffff:ffff:ffff:ffff,2a05:dfc1:100::/40,AZ Abuse Department,abuse@azcom.dev,,US,HN,,,role
+2a05:dfc1:300::,2a05:dfc1:3ff:ffff:ffff:ffff:ffff:ffff,2a05:dfc1::/32,"Cloudie Networks, LLC. MNTNER",admin@cloudie.sh,,US,"530-B HARKLE ROAD, STE 100, Santa Fe, NM, 87505, United States",,,role
+2a05:dfc1:900::,2a05:dfc1:90f:ffff:ffff:ffff:ffff:ffff,2a05:dfc1::/32,"Cloudie Networks, LLC. MNTNER",admin@cloudie.sh,,US,"530-B HARKLE ROAD, STE 100, Santa Fe, NM, 87505, United States",,,role
+2a05:dfc1:910::,2a05:dfc1:910:ffff:ffff:ffff:ffff:ffff,2a05:dfc1:910::/48,Maintenance and Administration Team,noc@uhq.services,,EU,"30 N Gould St Ste R, Sheridan, WY 82801, USA",,,role
+2a05:dfc1:911::,2a05:dfc1:911:ffff:ffff:ffff:ffff:ffff,2a05:dfc1:911::/48,Maintenance and Administration Team,noc@uhq.services,,NL,"30 N Gould St Ste R, Sheridan, WY 82801, USA",,,role
+2a05:dfc1:912::,2a05:dfc1:912:ffff:ffff:ffff:ffff:ffff,2a05:dfc1:912::/48,Maintenance and Administration Team,noc@uhq.services,,EU,"30 N Gould St Ste R, Sheridan, WY 82801, USA",,,role
+2a05:dfc1:913::,2a05:dfc1:9ff:ffff:ffff:ffff:ffff:ffff,2a05:dfc1::/32,"Cloudie Networks, LLC. MNTNER",admin@cloudie.sh,,US,"530-B HARKLE ROAD, STE 100, Santa Fe, NM, 87505, United States",,,role
+2a05:dfc1:b00::,2a05:dfc1:bff:ffff:ffff:ffff:ffff:ffff,2a05:dfc1::/32,"Cloudie Networks, LLC. MNTNER",admin@cloudie.sh,,US,"530-B HARKLE ROAD, STE 100, Santa Fe, NM, 87505, United States",,,role
+2a05:dfc1:d00::,2a05:dfc1:fff:ffff:ffff:ffff:ffff:ffff,2a05:dfc1::/32,"Cloudie Networks, LLC. MNTNER",admin@cloudie.sh,,US,"530-B HARKLE ROAD, STE 100, Santa Fe, NM, 87505, United States",,,role
+2a07:98c0::,2a07:98c7:ffff:ffff:ffff:ffff:ffff:ffff,2a07:98c0::/29,LIR Limited,abuse@lir.ae,,GB,"Barsha Heights, Tameem House Building, 25 Floor, AE, Dubai, UNITED ARAB EMIRATES",,,role
+2a0d:5680::,2a0d:5687:ffff:ffff:ffff:ffff:ffff:ffff,2a0d:5680::/29,JN DATA A/S Abuse,abuse@jndata.dk,,DK,"Frichsvej 18, 8600, Silkeborg, DENMARK",,,role
+2a10:d00::,2a10:d07:ffff:ffff:ffff:ffff:ffff:ffff,2a10:d00::/29,ASK4 Abuse Department,abuse@ask4.com,,GB,"Devonshire Green House 14 Fitzwilliam Street, S1 4JL, SHEFFIELD, UNITED KINGDOM",,,role

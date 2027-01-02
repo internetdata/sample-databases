@@ -7,8 +7,8 @@ Who takes abuse reports for every address range, with the email, phone and addre
 | ID | `ip_abuse_contact_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 4,243,038 entries, 69.1 MB as CSV and 239 MB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 4,227,510 entries, 69.1 MB as CSV and 250 MB as MMDB, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=IP+Abuse+Contact+Database+evaluation&products=IP+Abuse+Contact+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-abuse-contact) |
 | Docs | [docs.internetdata.io/database/ip-abuse-contact](https://docs.internetdata.io/database/ip-abuse-contact?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=ip-abuse-contact) |
 
@@ -30,16 +30,17 @@ Registry placeholders, the masked or dummy emails, phone numbers and addresses, 
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `start_ip` | `ipaddress` | Start IP of the IP range. | `1.0.0.0` |
-| `end_ip` | `ipaddress` | End IP of the IP range. | `1.0.0.255` |
-| `network` | `string` | The original registry network block the contact was derived from. | `1.0.0.0-1.0.0.255` |
-| `name` | `string` | Abuse contact name (falls back to the holder organization name). | `Abuse` |
-| `email` | `string` | Abuse contact email address. | `abuse@cloudflare.com` |
-| `phone` | `string` | Abuse contact phone number, when published. | `+1-650-319-8930` |
-| `country` | `string` | ISO country code of the network. | `AU` |
-| `address` | `string` | Abuse contact postal address, when published. | `101 Townsend Street, San Francisco, CA, ...` |
+| `start_ip` | `ipaddress` | Start IP of the IP range. | `1.0.64.0` |
+| `end_ip` | `ipaddress` | End IP of the IP range. | `1.0.127.255` |
+| `network` | `string` | The original registry network block the contact was derived from. | `1.0.64.0-1.0.127.255` |
+| `name` | `string` | Abuse contact name (falls back to the holder organization name). | `Enecom,Inc.` |
+| `email` | `string` | Abuse contact email address. | `abuse@ene.megaegg.ne.jp` |
+| `phone` | `string` | Abuse contact phone number, when published. | `+81-50-8201-2351` |
+| `country` | `string` | ISO country code of the network. | `JP` |
+| `address` | `string` | Abuse contact postal address, when published. | `3-5-1, Futabanosato, Higashi-ku, Hiroshi...` |
 | `validated` | `boolean` | 1 when ARIN reports that the contact answered its yearly validation, else empty. The other registries publish no such state. | `1` |
-| `unvalidated_since` | `date` | The date since which the contact has not answered ARIN's yearly validation; empty when it has, or where the registry does not say. | `2025-09-04` |
+| `unvalidated_since` | `date` | The date since which the contact has not answered ARIN's yearly validation; empty when it has, or where the registry does not say. | `2016-03-16` |
+| `kind` | `string` | What the abuse contact is: role (a role account), irt (an incident response team), person (one person), or registry (an RIR or NIR's own desk, where the holder publishes no contact). LACNIC registers every contact as a person, so about one in six of its person rows is really a team or a company. Empty where the source does not state a kind. | `role` |
 
 ### MMDB (`mmdb`)
 
@@ -47,14 +48,15 @@ Each record is looked up by IP address and holds:
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `network` | `string` | The original registry network block the contact was derived from. | `1.0.0.0-1.0.0.255` |
-| `name` | `string` | Abuse contact name (falls back to the holder organization name). | `Abuse` |
-| `email` | `string` | Abuse contact email address. | `abuse@cloudflare.com` |
-| `phone` | `string` | Abuse contact phone number, when published. | `+1-650-319-8930` |
-| `country` | `string` | ISO country code of the network. | `AU` |
-| `address` | `string` | Abuse contact postal address, when published. | `101 Townsend Street, San Francisco, CA, ...` |
+| `network` | `string` | The original registry network block the contact was derived from. | `1.0.64.0-1.0.127.255` |
+| `name` | `string` | Abuse contact name (falls back to the holder organization name). | `Enecom,Inc.` |
+| `email` | `string` | Abuse contact email address. | `abuse@ene.megaegg.ne.jp` |
+| `phone` | `string` | Abuse contact phone number, when published. | `+81-50-8201-2351` |
+| `country` | `string` | ISO country code of the network. | `JP` |
+| `address` | `string` | Abuse contact postal address, when published. | `3-5-1, Futabanosato, Higashi-ku, Hiroshi...` |
 | `validated` | `boolean` | 1 when ARIN reports that the contact answered its yearly validation, else empty. The other registries publish no such state. | `1` |
-| `unvalidated_since` | `date` | The date since which the contact has not answered ARIN's yearly validation; empty when it has, or where the registry does not say. | `2025-09-04` |
+| `unvalidated_since` | `date` | The date since which the contact has not answered ARIN's yearly validation; empty when it has, or where the registry does not say. | `2016-03-16` |
+| `kind` | `string` | What the abuse contact is: role (a role account), irt (an incident response team), person (one person), or registry (an RIR or NIR's own desk, where the holder publishes no contact). LACNIC registers every contact as a person, so about one in six of its person rows is really a team or a company. Empty where the source does not state a kind. | `role` |
 
 ## The full database
 

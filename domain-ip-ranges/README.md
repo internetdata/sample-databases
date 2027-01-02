@@ -7,8 +7,8 @@ Every IP range an organization owns or uses, keyed by its domain, with the name 
 | ID | `domain_ip_ranges_v1` |
 | Formats | `csvgz` |
 | Update frequency | Daily |
-| Full database | 9,995,365 entries, 73.7 MB as CSV, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 10,392,572 entries, 78.2 MB as CSV, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Domain+IP+Ranges+Database+evaluation&products=Domain+IP+Ranges+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=domain-ip-ranges) |
 | Docs | [docs.internetdata.io/database/domain-ip-ranges/domain-ip-ranges](https://docs.internetdata.io/database/domain-ip-ranges/domain-ip-ranges?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=domain-ip-ranges) |
 
@@ -33,10 +33,10 @@ To look a company up by another of its domains, read [Domain IP Ranges Alias](ht
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `range` | `string` | An IPv4 or IPv6 range the organization behind the domain owns or uses, as a CIDR. | `199.242.132.0/24` |
-| `domain` | `string` | The organization's own registrable domain, lowercase, shared by every row of its ranges. Internationalized names in punycode (xn--). | `0-1.com` |
-| `name` | `string` | Name of the organization registered as using the range: the company itself, or one of its subsidiaries or offices. | `Zero & One Engineering, Inc.` |
-| `country` | `string` | ISO 3166 country code the organization using the range is registered in; empty where none is known. | `US` |
+| `range` | `string` | An IPv4 or IPv6 range the organization behind the domain owns or uses, as a CIDR. | `61.204.227.0/24` |
+| `domain` | `string` | The organization's own registrable domain, lowercase, shared by every row of its ranges. Internationalized names in punycode (xn--). | `0101.co.jp` |
+| `name` | `string` | Name of the organization registered as using the range: the company itself, or one of its subsidiaries or offices. | `MARUI CO., LTD.` |
+| `country` | `string` | ISO 3166 country code the organization using the range is registered in; empty where none is known. | `JP` |
 
 ## The full database
 

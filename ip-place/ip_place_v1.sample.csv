@@ -1,101 +1,101 @@
 start_ip,end_ip,category,name,brand,latitude,longitude,coord_precision,city,region,country,iata,confidence
 1.1.176.89,1.1.176.89,government_office,Office of Transport and Traffic Policy and Planning (OTP),,13.75398,100.50144,city,Bangkok,Bangkok,TH,,high
-12.8.0.248,12.8.0.255,bank,COMMERCIAL BANK TRUST CO,,36.41352,-89.04869,place,Union City,Tennessee,US,,high
-12.37.253.36,12.37.253.39,business_services,TOKIO MARINE,,41.88471,-87.63744,place,Chicago,Illinois,US,,high
-12.116.98.60,12.116.98.63,bank,KEYBANK NATIONAL ASSOCIATION,KeyBank,41.54577,-83.62087,place,Perrysburg,Ohio,US,,high
-12.173.128.184,12.173.128.191,hospital,ORLANDO HEALTH R,,28.51122,-81.39172,place,Orlando,Florida,US,,high
-12.209.91.104,12.209.91.111,bank,Lake Michigan Credit Union,,42.9076,-85.53247,place,Grand Rapids,Michigan,US,,high
-23.24.131.32,23.24.131.39,retail,COLORADO CANNABIS CO,,39.7878,-104.8288,postal_code,Denver,Colorado,US,,high
-24.103.189.0,24.103.189.7,home_improvement,FALMOUTH ACE HARDWARE,,44.66978,-74.98131,city,Potsdam,New York,US,,high
-31.149.174.252,31.149.174.255,bakery,Bakkerij Enes,,51.99893,4.35436,place,Delft,South Holland,NL,,high
-37.74.141.136,37.74.141.139,government_office,Centraal bureau coa,,52.03634,4.32501,city,Rijswijk,South Holland,NL,,high
-40.130.232.52,40.130.232.55,school,CHMS LILLINGTON,,35.40947,-78.77142,address,Lillington,North Carolina,US,,high
-40.136.195.228,40.136.195.231,retail,BED BATH AND BEYOND 810 / GTT,,42.39472,-71.08276,place,Somerville,Massachusetts,US,,high
-41.63.48.128,41.63.48.255,hospital,CANCER DISEASE HOSPITAL,,-15.40669,28.28713,city,Lusaka,Lusaka Province,ZM,,high
-47.21.142.104,47.21.142.111,clinic,NYS OMH - SYCAMORE SO,,40.6685,-73.5536,postal_code,Merrick,New York,US,,high
-50.74.189.232,50.74.189.239,dentist,OMNI DENTAL,,40.6483,-74.02032,place,Brooklyn,New York,US,,high
-50.196.207.64,50.196.207.79,clinic,CORE ORTHOPEDICS AND SPOR,,42.0428,-88.0798,postal_code,Hoffman Estates,Illinois,US,,high
-60.190.157.48,60.190.157.51,car_dealer,"Zhejiang kangqiao Kangjia Auto Sales Co.,LTD",,31.22222,121.45806,city,Shanghai,Shanghai,CN,,high
-62.22.120.224,62.22.120.231,retail,APPLE RETAIL SPAIN SL,Apple,40.29901,-3.92667,place,Arroyomolinos,Madrid,ES,,high
-62.254.93.80,62.254.93.87,school,BLESSED PETER SNOW CATHOLIC ACADEMY TRUST,,51.45625,-0.97113,city,Reading,England,GB,,medium
-63.231.215.128,63.231.215.135,clinic,COLORADO REHABILITATION,,39.58208,-104.99301,address,Littleton,Colorado,US,,high
-64.73.227.24,64.73.227.27,car_dealer,Conant Auto Retail,,32.78285,-117.10042,address,San Diego,California,US,,high
-64.197.79.72,64.197.79.75,restaurant,PETER PIPER PIZZA STORE #052,Peter Piper Pizza,33.57815,-112.12969,place,Phoenix,Arizona,US,,high
-65.82.62.32,65.82.62.63,retail,Bills Dollar Store,,31.26559,-89.83594,address,Columbia,Mississippi,US,,high
-65.222.122.248,65.222.122.255,retail,048 NAPA ATLANTA GA,,34.09,-84.01685,address,Buford,Georgia,US,,high
-66.57.3.64,66.57.3.71,clinic,RALEIGH CAPITOL EAR NOSE AND THROAT,,35.6335,-78.83375,place,Holly Springs,North Carolina,US,,high
-66.196.251.64,66.196.251.95,school,EAGLE CHARTER SCHOOLS,,32.78306,-96.80667,city,Dallas,Texas,US,,medium
-67.64.191.160,67.64.191.167,golf_course,Houston Country Club,,30.09716,-95.61605,city,Tomball,Texas,US,,high
-68.21.252.184,68.21.252.191,church,St Josaphat,,42.35638,-83.0528,place,Detroit,Michigan,US,,high
-69.26.231.146,69.26.231.146,hotel,,,39.44956,-75.71632,city,Middletown,Delaware,US,,medium
-69.195.44.10,69.195.44.11,clinic,Community Mental Health Affiliates,,41.59026,-72.88945,address,Plantsville,Connecticut,US,,high
-70.89.112.168,70.89.112.175,convenience_store,Fuel Stop Express,,47.9447,-122.09996,place,Snohomish,Washington,US,,high
-70.255.19.232,70.255.19.239,bank,FIRST NATIONAL BANK OF,,37.21533,-93.29824,city,Springfield,Missouri,US,,high
-71.246.51.224,71.246.51.231,school,MONTESSORI SCHOOL OF,,33.8896,-118.3996,postal_code,Manhattan Beach,California,US,,high
-74.9.26.80,74.9.26.81,clinic,Respiratory Specialists,,40.34376,-75.98863,place,Wyomissing,Pennsylvania,US,,high
-74.212.253.128,74.212.253.135,personal_care,Karen Allen Salon & Spa,Salon Plaza,33.95527,-117.39284,place,Riverside,California,US,,high
-75.59.194.152,75.59.194.159,clinic,DYNAMIC MEDICAL CENTER,,37.36209,-121.84738,place,San Jose,California,US,,high
-76.53.133.208,76.53.133.215,military_base,MCAGCC MARINE CORPS COMMUNITY SERVICES,,34.238,-116.0604,postal_code,Twentynine Palms,California,US,,high
-76.224.84.208,76.224.84.208,bank,THE FOUNTAIN TRUST COMPANY,,32.78306,-96.80667,city,Dallas,Texas,US,,high
-77.135.169.80,77.135.169.95,school,OGEC ROCROY SAINT VINCENT DE PAUL J4600,,48.85341,2.3488,city,Paris,Île-de-France,FR,,high
-80.122.72.48,80.122.72.51,hotel,Aktiv Hotel Oetztalerhof GmbH,,47.24165,10.86665,postal_code,Haiming,Tyrol,AT,,high
-81.187.120.64,81.187.120.95,car_dealer,STEVE WILLIS PORTSMOUTH LIMITED,,50.84838,-1.11978,place,Fareham,England,GB,,high
-82.189.126.208,82.189.126.223,government_office,COMUNE DI LECCE,,40.35481,18.17244,city,Lecce,Apulia,IT,,medium
-85.36.203.216,85.36.203.223,hotel,RESIDENCE PUNTA SPIN S.R.L.,,45.69483,13.45255,place,Grado,Friuli Venezia Giulia,IT,,high
-87.129.199.152,87.129.199.159,police_station,Polizeipraesidium Main,,49.98185,8.28008,city,Mainz,Rheinland-Pfalz,DE,,medium
-88.58.241.192,88.58.241.199,university,FONDAZIONE COLLEGIO SAN CARLO,,41.89193,12.51133,city,Rome,Lazio,IT,,high
-90.82.73.216,90.82.73.223,car_services,KERLYS PIECES AUTO MARTINIQUE,,48.85341,2.3488,city,Paris,Île-de-France,FR,,high
-90.147.69.128,90.147.69.143,university,Conservatorio Statale di Musica 'Egidio R. Duni',,40.66582,16.60988,address,Matera,Basilicate,IT,,high
-92.68.22.72,92.68.22.79,university,Noorderpoortcollege,,53.21787,6.52782,place,Groningen,Groningen,NL,,high
-93.42.150.160,93.42.150.167,dentist,HDENTAL 1,,45.46138,9.19936,place,Milan,Lombardy,IT,,high
-95.60.253.208,95.60.253.215,government_office,AYUNTAMIENTODESORIA Service Network,,41.38879,2.15899,city,Barcelona,Catalonia,ES,,high
-97.75.124.32,97.75.124.35,grocery_store,LEWIS FOOD TOWN INC dba FOOD TOWN,Food Town,30.15582,-95.21298,place,New Caney,Texas,US,,high
-99.11.74.16,99.11.74.23,retail,DOLLAR TREE 4978,,38.5788,-122.57971,city,Calistoga,California,US,,high
-99.73.54.8,99.73.54.15,restaurant,RUBY S TUESDAY RESTAURANT,,37.21533,-93.29824,city,Springfield,Missouri,US,,high
-99.162.135.72,99.162.135.79,government_office,CITY OF SPARKS,,32.78306,-96.80667,city,Dallas,Texas,US,,medium
-107.7.181.92,107.7.181.103,retail,RANA FURNITURE-MASTER,,25.83489,-80.32495,address,Miami,Florida,US,,high
-109.168.72.104,109.168.72.111,dentist,CENTRO ODONTOIATRICO EDEOS,,45.46427,9.18951,city,Milan,Lombardy,IT,,high
-119.93.87.93,119.93.87.93,retail,N.A.J AUTO SUPPLY,,14.6488,121.0509,city,Quezon City,National Capital Region,PH,,high
-122.225.112.188,122.225.112.191,coffee_shop,Wuxing Supersonic cafes,,31.22222,121.45806,city,Shanghai,Shanghai,CN,,high
-128.92.99.192,128.92.99.199,bank,Blackhawk Community Credit Union,Blackhawk Community Credit Union,42.50046,-89.03308,place,Beloit,Wisconsin,US,,high
-142.54.110.216,142.54.110.223,grocery_store,STOP&SHO P AKA AHOLD,,40.92195,-73.77342,address,New Rochelle,New York,US,,high
-152.179.198.142,152.179.198.142,hotel,,,39.04372,-77.48749,city,Ashburn,Virginia,US,,medium
-162.244.194.152,162.244.194.153,hospital,SELECT MEDICAL - OCORP ZIP17055,,33.42679,-94.1063,city,Wake Village,Texas,US,,medium
-172.254.92.248,172.254.92.255,real_estate,Halstead Property,,40.80514,-73.95509,place,New York City,New York,US,,high
-173.165.83.88,173.165.83.95,clinic,Jasmine Wang Chao D.o. Ltd,,42.07807,-87.79883,place,Glenview,Illinois,US,,high
-175.176.166.232,175.176.166.239,hotel,Hotel Grand Savero,,-6.23898,106.8246,address,Jakarta,Jakarta,ID,,high
-181.212.55.96,181.212.55.103,clinic,CONSULTA MEDICA TERMINAL PLAZA PUENTE ALTO LIMITAD,,-33.60926,-70.57648,place,Puente Alto,Santiago Metropolitan,CL,,high
-184.81.231.176,184.81.231.183,bank,Zia Credit Union,,35.88104,-106.29619,place,Los Alamos,New Mexico,US,,high
-188.201.3.212,188.201.3.215,church,Hervormde Kerk Aalburg,,51.75181,5.13501,place,Aalburg,North Brabant,NL,,high
-190.12.70.168,190.12.70.171,hotel,Hotel Prince,,-12.04318,-77.02824,city,Lima,Lima Province,PE,,high
-192.236.0.249,192.236.0.249,clinic,Radiology Consultants of Iowa,,41.9946,-91.64264,place,Cedar Rapids,Iowa,US,,high
-194.51.147.122,194.51.147.122,nursing_home,MAISON RETRAITE HOSTACHY,,48.85341,2.3488,city,Paris,Île-de-France,FR,,high
-194.249.232.64,194.249.232.159,school,OSNOVNA SOLA OB RINZI KOCEVJE,,45.6433,14.8633,postal_code,Kočevje,Municipality of Kočevje,SI,,high
-195.120.241.196,195.120.241.199,retail,ANGELO AREZZO DI SUCCHIARELLI ANGELO E C SAS,,43.46276,11.88068,city,Arezzo,Tuscany,IT,,high
-197.156.213.224,197.156.213.231,bank,JAIZ BANK WUSE2,,6.45407,3.39467,city,Lagos,Lagos,NG,,high
-199.249.165.0,199.249.169.255,university,Northwestern University,,42.05447,-87.68794,place,Evanston,Illinois,US,,high
-201.245.183.176,201.245.183.183,school,COLEGIO SAN CARLOS,,4.60971,-74.08175,city,Bogotá,Bogota D.C.,CO,,high
-204.77.241.30,204.77.241.30,hotel,,,33.749,-84.38798,city,Atlanta,Georgia,US,,medium
-206.246.224.187,206.246.224.187,clinic,USPI SRG CTR- QHSC,,39.62465,-77.67234,address,Hagerstown,Maryland,US,,high
-207.235.138.192,207.235.138.223,school,Mabank ISD,Mabank High School,32.36528,-96.09664,place,Mabank,Texas,US,,high
-209.2.22.240,209.2.22.247,clinic,FIRST UROLOGY PSC,,38.23085,-85.63294,place,Louisville,Kentucky,US,,high
-209.160.211.192,209.160.211.199,university,THOMAS JEFFERSON UNIVERSITY,,39.94893,-75.15596,place,Philadelphia,Pennsylvania,US,,high
-210.60.160.0,210.60.160.255,school,CHENG KUNG VOCATIONAL HIGH SCHOOL,,24.99368,121.29696,city,Taoyuan,Taoyuan,TW,,high
-212.161.107.248,212.161.107.255,university,cannington college,,51.15185,-3.06381,place,Bridgwater,England,GB,,high
-213.61.250.112,213.61.250.119,university,MEDIADESIGN HOCHSCHULE für Design und Informatik GmbH,,51.21708,6.80405,place,Düsseldorf,North Rhine-Westphalia,DE,,high
-216.12.35.224,216.12.35.231,nursing_home,Richfield Retirement Community,,37.27911,-80.12532,place,Salem,Virginia,US,,high
-216.170.240.108,216.170.240.111,church,HOLY COMMUNION CHURC,,44.0355,-121.30523,address,Bend,Oregon,US,,high
-217.109.188.64,217.109.188.71,government_office,MAIRIE,,48.85341,2.3488,city,Paris,Île-de-France,FR,,high
-218.56.156.208,218.56.156.223,government_office,Rizhao government office block,,35.41414,119.52908,city,Rizhao,Shandong,CN,,high
-221.186.111.0,221.186.111.7,hospital,imizu pablic hospital,,36.76835,137.12572,city,Imizu,Toyama,JP,,high
-2001:a17:1900:a00::,2001:a17:1900:aff:ffff:ffff:ffff:ffff,school,SZKO?A PODSTAWOWA NR 2 W BE YCACH,,52.22977,21.01178,city,Warsaw,Mazovia,PL,,high
-2001:a17:6940::,2001:a17:6940:ff:ffff:ffff:ffff:ffff,school,NIEPUBLICZNA SZKO?A PODSTAWOWA W STARACHOWICACH,,51.0374,21.07126,city,Starachowice,Świętokrzyskie,PL,,high
-2001:1890:1489:5300::,2001:1890:1489:53ff:ffff:ffff:ffff:ffff,bank,CITIZENS STATE BANK,,39.09973,-94.57857,city,Kansas City,Missouri,US,,high
-2001:1890:18ee:6c00::,2001:1890:18ee:6cff:ffff:ffff:ffff:ffff,clinic,NORTH SHORE HEALTHCARE,,43.11064,-87.91593,place,Milwaukee,Wisconsin,US,,high
-2001:1890:1e8b:1900::,2001:1890:1e8b:19ff:ffff:ffff:ffff:ffff,hospital,ADVENTIST HEALTH SYSTEM WEST,,35.37329,-119.01871,city,Bakersfield,California,US,,medium
-2001:1890:2040:3300::,2001:1890:2040:33ff:ffff:ffff:ffff:ffff,nursing_home,INDEPENDENCE HILL ASSISTED LIVIN,,29.6562,-98.4967,postal_code,San Antonio,Texas,US,,high
-2003:e7:781a::,2003:e7:781a:ffff:ffff:ffff:ffff:ffff,nursing_home,Advent-Wohlfahrtswerk Seniorenheim Neandertal gGmbH,,51.23428,6.97022,place,Mettmann,North Rhine-Westphalia,DE,,high
-2600:5c01:802::,2600:5c01:802:ffff:ffff:ffff:ffff:ffff,prison,SOO STAR COMMUNITY JUSTICE CENTER,,38.62729,-82.8435,place,Franklin Furnace,Ohio,US,,high
-2600:6c14:818::,2600:6c14:818:ffff:ffff:ffff:ffff:ffff,retail,GOODWILL INDUSTRIES,Goodwill,34.64292,-82.7959,place,Pendleton,South Carolina,US,,high
-2605:a40a:19f::,2605:a40a:19f:ffff:ffff:ffff:ffff:ffff,government_office,CITY OF BESSEMER AL,,33.40178,-86.95444,city,Bessemer,Alabama,US,,medium
-2a00:14d8:1001:bf6::,2a00:14d8:1001:bf6:ffff:ffff:ffff:ffff,sports_center,Bergen Nord Taekwondo Klubb,,60.47459,5.3425,place,Nyborg,Vestland,NO,,high
+12.4.10.40,12.4.10.47,school,ANDERSON VALLEY UNIFIED SCHOO,,39.00907,-123.36612,city,Boonville,California,US,,medium
+12.31.86.128,12.31.86.135,home_improvement,Bates Ace Hardware,,33.80091,-84.41525,place,Atlanta,Georgia,US,,high
+12.104.177.232,12.104.177.239,government_office,DEPARTMENT OF INDUSTRIAL RELA,,37.80618,-122.27315,address,Oakland,California,US,,high
+12.161.215.120,12.161.215.127,business_services,New York Life Insurance Company,,40.74324,-73.98606,place,New York City,New York,US,,medium
+12.200.40.112,12.200.40.119,government_office,DEPARTMENT OF JUSTICE,,41.30618,-72.92352,address,New Haven,Connecticut,US,,high
+12.234.164.32,12.234.164.39,clinic,NEWSOUTHNEUROSPINE,,32.32256,-90.11026,place,Flowood,Mississippi,US,,high
+24.43.113.152,24.43.113.159,hotel,DAYS INN GARDEN GROVE,,33.77725,-117.91465,place,Garden Grove,California,US,,high
+24.236.34.164,24.236.34.167,hotel,Karbani Inn,,32.35077,-104.24299,place,Carlsbad,New Mexico,US,,high
+37.49.143.64,37.49.143.95,government_office,Beredskabsstyrelsen,,55.67938,12.53463,city,Frederiksberg,Capital Region,DK,,high
+40.130.88.56,40.130.88.59,university,FLORIDA TECHNICAL COLLEGE,,28.57316,-81.19609,place,Orlando,Florida,US,,high
+40.136.188.216,40.136.188.219,retail,ETHAN ALLEN GLOBAL INC - DC- UT,Ethan Allen,40.56266,-111.89163,place,Sandy,Utah,US,,high
+41.215.7.92,41.215.7.95,hospital,Meridian Medical Centre,,-1.29496,36.80541,place,Nairobi,Nairobi County,KE,,high
+47.23.58.192,47.23.58.199,hotel,ECONOLOD GE BAY SHR,,40.72827,-73.2318,address,Bay Shore,New York,US,,high
+50.77.159.160,50.77.159.167,nursing_home,Miller's Merry Manor,,41.09705,-85.07039,place,Fort Wayne,Indiana,US,,high
+58.23.97.21,58.23.97.21,school,XC-SHIYANXIAOXUE,,24.51333,117.65556,city,Zhangzhou,Fujian,CN,,high
+60.216.100.224,60.216.100.239,government_office,Shandong Provincial traffic communications information center,,31.22222,121.45806,city,Shanghai,Shanghai,CN,,high
+62.27.81.32,62.27.81.39,hotspot,,,50.11552,8.68417,city,Frankfurt am Main,Hesse,DE,,medium
+62.207.40.88,62.207.40.95,nursing_home,St Zorginstellingen 't Gooregt,,53.17209,6.60931,city,Haren,Groningen,NL,,high
+63.200.218.152,63.200.218.159,pharmacy,ALVARDO MEDICAL PHARMACY,,32.71571,-117.16472,city,San Diego,California,US,,high
+64.60.198.44,64.60.198.47,retail,Custom Comfort Mattress,Custom Comfort Mattress,33.80945,-117.85445,place,Orange,California,US,,high
+64.197.202.232,64.197.202.233,bank,FNB FAIRLAWN,,41.13206,-81.61951,address,Fairlawn,Ohio,US,,high
+65.117.162.144,65.117.162.151,campground,"YOUNG LIFE, INC.",,44.41894,-85.21758,place,Lake City,Michigan,US,,high
+66.6.172.104,66.6.172.111,community_center,Lakewood Senior Center (FVS),,41.48424,-81.778,place,Lakewood,Ohio,US,,high
+66.115.217.160,66.115.217.175,hospital,Sioux Falls Specialty Hospital,,43.53498,-96.71407,place,Sioux Falls,South Dakota,US,,high
+66.248.124.248,66.248.124.249,nursing_home,BROOKDALE - 24187 BKD HOLLYWOOD PARK,Brookdale Senior Living,29.59575,-98.47301,place,Hollywood Park,Texas,US,,high
+67.148.22.80,67.148.22.87,hotel,MALONES MOTEL,,36.99614,-91.703,place,Mountain View,Missouri,US,,high
+68.233.203.12,68.233.203.15,sports_center,Earl Anthonys Dublin Bowl,,37.70091,-121.93376,place,Dublin,California,US,,high
+69.170.15.192,69.170.15.195,car_services,Master Tech,,38.67765,-121.78635,place,Woodland,California,US,,high
+70.63.223.136,70.63.223.143,nursing_home,CALHOUN CONVALESCENT CTR,,33.65811,-80.76767,place,Saint Matthews,South Carolina,US,,high
+71.6.39.100,71.6.39.103,business_services,Lindquist Llp,,37.76903,-121.96676,place,San Ramon,California,US,,high
+72.17.62.80,72.17.62.87,bank,BAYFIRST FINANCIAL,BayFirst,27.92045,-82.81477,place,Belleair Bluffs,Florida,US,,high
+74.43.173.244,74.43.173.247,car_dealer,Niello Company,,38.4081,-121.4294,postal_code,Elk Grove,California,US,,high
+75.13.105.40,75.13.105.47,bar,R R SPORTS BAR,,29.76328,-95.36327,city,Houston,Texas,US,,high
+75.144.31.224,75.144.31.231,government_office,ALAMEDA COUNTY WASTE MNGMT,,37.8085,-122.2668,postal_code,Oakland,California,US,,high
+76.190.126.16,76.190.126.23,government_office,BRATENAHL CITY HALL,,41.5462,-81.61488,place,Bratenahl,Ohio,US,,high
+77.60.162.152,77.60.162.159,pharmacy,Apotheek Riddderkerk Luyken,,51.8725,4.60278,city,Ridderkerk,South Holland,NL,,high
+80.19.224.40,80.19.224.47,hospital,azienda unita' sanitaria 7 ancona,,43.60717,13.5103,city,Ancona,The Marches,IT,,medium
+81.74.196.56,81.74.196.63,library,BIBLIOTECA CIVICA L M,,41.89193,12.51133,city,Rome,Lazio,IT,,high
+81.255.220.8,81.255.220.15,retail,LE PALAIS DES THES,,48.85341,2.3488,city,Paris,Île-de-France,FR,,high
+82.219.30.240,82.219.30.255,school,Ruthin School,,53.11624,-3.299,place,Ruthin,Wales,GB,,high
+85.37.51.24,85.37.51.31,embassy,AMBASCIATA DELLA CIAMAHIRIAH,,41.89193,12.51133,city,Rome,Lazio,IT,,high
+87.126.65.224,87.126.65.231,school,SOU Jordan Jovkov Tervel,,42.69751,23.32415,city,Sofia,Sofia-Capital,BG,,high
+88.56.247.248,88.56.247.255,restaurant,""" TRATTORIA EMILIANA S.N.C. DI BOZZETTI RENATO E C.""",,41.89193,12.51133,city,Rome,Lazio,IT,,high
+89.218.237.68,89.218.237.71,community_center,KGKP DOMKULTURY RAIONAMUSREPOVA,,54.87343,69.15065,city,Petropavl,North Kazakhstan,KZ,,high
+90.102.66.125,90.102.66.125,event_venue,Festival Interceltique de Lorient,,47.74832,-3.3681,place,Lorient,Brittany,FR,,high
+92.47.106.124,92.47.106.127,government_office,OtdObrazBayzak,,43.25249,76.9115,city,Almaty,Almaty,KZ,,high
+92.103.239.180,92.103.239.183,government_office,CAISSE DES ECOLES,,48.88227,2.3824,address,Paris,Île-de-France,FR,,high
+93.84.120.229,93.84.120.229,clinic,MIR MEDITSINY,,53.90019,27.56653,city,Minsk,Minsk City,BY,,high
+96.10.43.96,96.10.43.103,church,Forest Hill Church,Forest Hill Waxhaw,35.13474,-80.85668,place,Charlotte,North Carolina,US,,high
+97.105.90.96,97.105.90.103,car_dealer,Rush Truck Centers,Rush Truck Centers,31.36574,-94.7049,place,Lufkin,Texas,US,,high
+99.35.138.112,99.35.138.119,retail,AUTOZONE STORE 4209,,35.222,-101.8313,city,Amarillo,Texas,US,,high
+99.121.242.112,99.121.242.119,government_office,MIDLAND COUNTY ESA,,43.41947,-83.95081,city,Saginaw,Michigan,US,,high
+103.209.131.0,103.209.131.255,university,Politeknik Negeri Bandung,,-6.87223,107.57374,place,Cimahi,West Java,ID,,high
+108.216.252.0,108.216.252.7,restaurant,SOLITA TACOS & MARGARITAS,,32.78306,-96.80667,city,Dallas,Texas,US,,high
+117.238.240.8,117.238.240.15,government_office,ZP KHAMMAM,Kotak Mahindra Bank,17.24776,80.14806,place,Khammam,Telangana,IN,,high
+122.52.235.41,122.52.235.41,internet_cafe,BOZ JOY CYBERNET INTERNET CAFE,,10.31672,123.89071,city,Cebu City,Central Visayas,PH,,high
+124.33.177.96,124.33.177.103,temple,MEIJI-JINGU MEIJIKINENKAN SHINTO SHRINE,,35.6895,139.69171,city,Tokyo,Tokyo,JP,,high
+131.221.229.64,131.221.229.71,university,Faculdade de Ciencias do Tocantins LTDA - FACIT,,-7.19864,-48.27102,place,Araguaína,Tocantins,BR,,high
+146.155.0.0,146.155.255.255,university,Pontificia Universidad Catolica de Chile,,-33.49896,-70.61553,place,Santiago,Santiago Metropolitan,CL,,high
+156.110.192.152,156.110.192.159,retail,DPS Radio Shop,,35.46756,-97.51643,city,Oklahoma City,Oklahoma,US,,high
+168.90.15.82,168.90.15.82,car_services,CENTRO DE INSPECCION TOTAL BOYACA SAS,,4.71638,-74.21195,city,Funza,Cundinamarca,CO,,high
+173.14.139.112,173.14.139.119,home_services,AA Cleaning Company,,42.32968,-71.54212,place,Marlborough,Massachusetts,US,,medium
+173.211.255.232,173.211.255.233,clinic,Sarapath Diagnostics,,27.30863,-82.52929,place,Sarasota,Florida,US,,high
+178.89.233.92,178.89.233.99,government_office,"GU Munailinski raionnyi otdel zaniatosti i socialnyh programm, Aktau city",,43.66105,51.17392,city,Aktau,Mangystau,KZ,,high
+183.134.213.173,183.134.213.173,bank,浙江金华成泰农村商业银行股份有限公司,,30.29365,120.16142,city,Hangzhou,Zhejiang,CN,,high
+186.103.134.160,186.103.134.167,school,FUND EDUCACIONAL SAN MARCOS DE ARICA,,-18.47552,-70.30058,city,Arica,Arica y Parinacota Region,CL,,high
+188.204.28.172,188.204.28.175,car_dealer,Automobielbedrijf Ypenburg,,52.30083,4.86389,city,Amstelveen,North Holland,NL,,high
+190.140.43.4,190.140.43.7,pharmacy,FARMACIAS LEE N°6,,8.9936,-79.51973,city,Panama City,Panamá,PA,,high
+193.89.104.184,193.89.104.191,hotel,Hotel Tre Roser Kolding ApS,,55.49521,9.48184,address,Kolding,South Denmark,DK,,high
+194.75.76.208,194.75.76.215,police_station,Northamptonshire County Council Fire and Rescue Service,,51.50853,-0.12574,city,London,England,GB,,medium
+194.250.11.2,194.250.11.2,government_office,AGENCE REGIONALE SANTE ILE DE FRANCE,,48.1582,-1.57915,city,Fouillard,Brittany,FR,,high
+195.101.237.172,195.101.237.175,hospital,CHI COMPIEGNE NOYON,,49.41794,2.82606,city,Compiègne,Hauts-de-France,FR,,high
+196.1.224.112,196.1.224.113,bank,ISLAMIC-BANK,,15.55177,32.53241,city,Khartoum,Khartoum,SD,,high
+199.203.172.189,199.203.172.189,hotel,,,32.33294,34.85917,city,Netanya,Central District,IL,,medium
+201.28.42.80,201.28.42.95,school,SECRETARIA DE ESTADO DA EDUCACAO,,-23.5475,-46.63611,city,São Paulo,São Paulo,BR,,medium
+203.126.141.0,203.126.141.15,training_center,EAST ASIA INSTITUTE OF MANAGEMENT PTE LTD,,1.32811,103.84571,place,Singapore,,SG,,high
+206.78.30.65,206.78.30.94,school,Palo Verde Union Elementary,,36.14495,-119.35706,address,Tulare,California,US,,high
+207.190.244.152,207.190.244.159,government_office,FederalMilkMktAdministrator,,42.35182,-71.05758,address,Boston,Massachusetts,US,,high
+208.223.21.196,208.223.21.199,bank,JPMORGAN CHASE BANK,,38.90058,-76.98069,address,Washington,District of Columbia,US,,high
+209.160.190.16,209.160.190.31,retail,EvensonBest,,40.741,-73.99468,place,New York City,New York,US,,high
+210.125.144.0,210.125.157.255,university,Korean Education Network,,37.55894,126.92604,place,Seoul,Seoul,KR,,high
+212.146.91.108,212.146.91.111,police_station,Politia Locala Sector 2,,44.43225,26.10626,city,Bucharest,Bucharest,RO,,medium
+213.42.70.192,213.42.70.207,embassy,CGIDUBAICONS EMIRNET,,25.07725,55.30927,city,Dubai,Dubai,AE,,high
+213.199.13.248,213.199.13.255,research_institute,FONDAZIONE ENI ENRICO MATTEI,,36.95151,14.52788,city,Vittoria,Sicily,IT,,high
+216.130.125.168,216.130.125.175,bank,Prince Charitable,,38.90073,-77.03862,place,Washington,District of Columbia,US,,high
+217.100.56.104,217.100.56.111,business_services,Finitouch Interieurbouw,,52.17527,5.41547,place,Amersfoort,Utrecht,NL,,medium
+218.7.159.208,218.7.159.223,government_office,Agricultural net--Ming Sui county agriculture committee,,36.71667,117.5,city,Mingshui,Shandong,CN,,high
+220.68.9.0,220.68.10.255,university,Korean Education Network,,37.55894,126.92604,place,Seoul,Seoul,KR,,high
+222.186.65.80,222.186.65.95,government_office,ZHENJIANG DANYANG BUILD BUREAU,,32.21086,119.45508,city,Zhenjiang,Jiangsu,CN,,high
+2001:a17:51c0::,2001:a17:51c0:ff:ffff:ffff:ffff:ffff,school,VI Liceum Ogolnoksztalcace im. Krola Zygmunta Augusta w Bialymstoku,,53.13505,23.16735,place,Białystok,Podlasie,PL,,high
+2001:1890:13bc:1e00::,2001:1890:13bc:1eff:ffff:ffff:ffff:ffff,bank,SWITCH-TRUSTMARK BRANDON MS,Trustmark,32.28299,-90.02757,place,Brandon,Mississippi,US,,high
+2001:1890:1860:7800::,2001:1890:1860:79ff:ffff:ffff:ffff:ffff,hotel,ROYAL SONESTA HOTEL,,32.78306,-96.80667,city,Dallas,Texas,US,,high
+2001:1890:1e3b:9d00::,2001:1890:1e3b:9dff:ffff:ffff:ffff:ffff,government_office,US DEPARTMENT OF JUSTICE - JU,,27.85413,-82.48711,address,Tampa,Florida,US,,high
+2001:1890:2020:6f00::,2001:1890:2020:6fff:ffff:ffff:ffff:ffff,restaurant,GRANVILLE RESTAURANT PARTNERTS,Granville,34.07702,-118.38064,place,West Hollywood,California,US,,high
+2003:ca:e027::,2003:ca:e027:ffff:ffff:ffff:ffff:ffff,government_office,Bezirksamt Treptow-Koepenick von Berlin,,52.52437,13.41053,city,Berlin,State of Berlin,DE,,high
+2600:5c00:4f47::,2600:5c00:4f47:ffff:ffff:ffff:ffff:ffff,school,ARCHDIOCESE LOS ANGELES SCHOOLS,,34.16028,-118.65231,city,Hidden Hills,California,US,,medium
+2600:6c10:43::,2600:6c10:43:ffff:ffff:ffff:ffff:ffff,restaurant,COOK OUT MAIN,Cook Out,36.14957,-81.20006,place,Wilkesboro,North Carolina,US,,high
+2605:a40a:76::,2605:a40a:76:ffff:ffff:ffff:ffff:ffff,hotel,BESSEMER HOTEL,,33.36518,-87.00477,address,Bessemer,Alabama,US,,high
+2a00:14d8:4ca7::,2a00:14d8:4ca7:ffff:ffff:ffff:ffff:ffff,clinic,Behandling for Alle AS,,60.35645,5.35957,place,Bergen,Vestland,NO,,high

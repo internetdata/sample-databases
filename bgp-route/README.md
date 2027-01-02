@@ -7,8 +7,8 @@ Every announced BGP prefix with its origin AS, collector visibility and RPKI sta
 | ID | `bgp_route_v1` |
 | Formats | `csvgz` |
 | Update frequency | Daily |
-| Full database | 1,469,394 entries, 6.09 MB as CSV, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 1,470,367 entries, 6.10 MB as CSV, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=BGP+Route+Database+evaluation&products=BGP+Route+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bgp-route) |
 | Docs | [docs.internetdata.io/database/bgp-route](https://docs.internetdata.io/database/bgp-route?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bgp-route) |
 

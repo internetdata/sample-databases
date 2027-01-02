@@ -7,8 +7,8 @@ IPs bots use, from search and AI crawlers to monitors, scanners and webhook send
 | ID | `bot_ip_v1` |
 | Formats | `csvgz`, `mmdb` |
 | Update frequency | Daily |
-| Full database | 59,208 entries, 577 KB as CSV and 1.91 MB as MMDB, on 2026-12-25 |
-| This sample | 100 rows from the 2026-12-25 build |
+| Full database | 78,551 entries, 725 KB as CSV and 2.10 MB as MMDB, on 2027-01-01 |
+| This sample | 100 rows from the 2027-01-01 build |
 | License | This sample: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full database: licensed per database, [request an evaluation](https://internetdata.io/contact?purpose=evaluation&subject=Bot+IP+Database+evaluation&products=Bot+IP+Database&utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bot-ip) |
 | Docs | [docs.internetdata.io/database/bot-ip/bot-ip](https://docs.internetdata.io/database/bot-ip/bot-ip?utm_source=github&utm_medium=referral&utm_campaign=sample-databases&utm_content=bot-ip) |
 
@@ -30,14 +30,14 @@ For letting a verified crawler through bot rules by the operator that vouches fo
 | --- | --- | --- | --- |
 | `start_ip` | `ipaddress` | Start IP of the IP range. | `1.12.70.96` |
 | `end_ip` | `ipaddress` | End IP of the IP range. | `1.12.70.96` |
-| `provider` | `string` | The bot operator's ID in the bot_provider catalog, or for an unverified range the operator its claim named, empty where no operator is known. | `amazon` |
-| `agents` | `string` | The bots the range serves, or for an unverified one the bots it claimed to be, as their user agents name them, joined by \|. | `Amzn-User` |
-| `categories` | `string` | What those bots do, joined by \|, empty where unknown. | `ai_assistant` |
+| `provider` | `string` | The bot operator's ID in the bot_provider catalog, or for an unverified range the operator its claim named, empty where no operator is known. | `pingwatch` |
+| `agents` | `string` | The bots the range serves, or for an unverified one the bots it claimed to be, as their user agents name them, joined by \|. | `PingWatch` |
+| `categories` | `string` | What those bots do, joined by \|, empty where unknown. | `monitoring` |
 | `identity` | `string` | How we know the range is a bot's. | `undeclared` |
 | `verified_by` | `string` | How a verified range verified, empty for any other identity. | `list` |
 | `confidence` | `string` | How sure we are the range is what the row says: high or medium. | `high` |
 | `first_seen` | `date` | The first day the range was seen as such. | `2026-11-21` |
-| `last_seen` | `date` | The last day the range was seen as such. | `2026-12-23` |
+| `last_seen` | `date` | The last day the range was seen as such. | `2026-12-26` |
 
 `categories` is one of:
 
@@ -82,14 +82,14 @@ Each record is looked up by IP address and holds:
 
 | Name | Type | Description | Example |
 | --- | --- | --- | --- |
-| `provider` | `string` | The bot operator's ID in the bot_provider catalog, or for an unverified range the operator its claim named, empty where no operator is known. | `amazon` |
-| `agents` | `string` | The bots the range serves, or for an unverified one the bots it claimed to be, as their user agents name them, joined by \|. | `Amzn-User` |
-| `categories` | `string` | What those bots do, joined by \|, empty where unknown. | `ai_assistant` |
+| `provider` | `string` | The bot operator's ID in the bot_provider catalog, or for an unverified range the operator its claim named, empty where no operator is known. | `pingwatch` |
+| `agents` | `string` | The bots the range serves, or for an unverified one the bots it claimed to be, as their user agents name them, joined by \|. | `PingWatch` |
+| `categories` | `string` | What those bots do, joined by \|, empty where unknown. | `monitoring` |
 | `identity` | `string` | How we know the range is a bot's. | `undeclared` |
 | `verified_by` | `string` | How a verified range verified, empty for any other identity. | `list` |
 | `confidence` | `string` | How sure we are the range is what the row says: high or medium. | `high` |
 | `first_seen` | `date` | The first day the range was seen as such. | `2026-11-21` |
-| `last_seen` | `date` | The last day the range was seen as such. | `2026-12-23` |
+| `last_seen` | `date` | The last day the range was seen as such. | `2026-12-26` |
 
 ## The full database
 
